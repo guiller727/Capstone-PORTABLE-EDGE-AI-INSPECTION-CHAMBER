@@ -1,0 +1,344 @@
+{
+  "schema_version": 2,
+  "profile": "pcb_x_public_demo",
+  "board": "PCB X",
+  "board_size_mm": [
+    115.0,
+    45.0
+  ],
+  "canvas": {
+    "px_per_mm": 10.0,
+    "margin_mm": 2.5
+  },
+  "coordinate_system": "mm on the board; origin = top-left corner of the identified, orientation-corrected side; x right, y down",
+  "_comment": "DEMO ONLY. Positions and sizes were measured BY HAND on the straightened canvas of ONE phone photo per side (hand-marked board corners: v3_work/test_images/corners.json). Not derived from several known-good boards. Build the production golden reference with tools/build_golden_reference.py on chamber images.",
+  "revision": 1,
+  "sides": {
+    "top": {
+      "label": "FRONT - Side A",
+      "thresholds": {
+        "t_low": 0.25,
+        "t_high": 0.5
+      },
+      "default_tolerance": {
+        "tol_mm": 2.0,
+        "tol_x_mm": null,
+        "tol_y_mm": null
+      },
+      "class_tolerance": {
+        "transformer": {
+          "tol_mm": 2.5
+        }
+      },
+      "components": [
+        {
+          "id": "F1",
+          "class": "fuse",
+          "x_mm": 23.0,
+          "y_mm": 5.0,
+          "w_mm": 23.0,
+          "h_mm": 7.0
+        },
+        {
+          "id": "L2",
+          "class": "inductor",
+          "x_mm": 46.5,
+          "y_mm": 4.5,
+          "w_mm": 6.0,
+          "h_mm": 7.0
+        },
+        {
+          "id": "C2",
+          "class": "electrolytic_cap",
+          "x_mm": 58.0,
+          "y_mm": 11.5,
+          "w_mm": 10.5,
+          "h_mm": 13.0
+        },
+        {
+          "id": "C1",
+          "class": "electrolytic_cap",
+          "x_mm": 46.0,
+          "y_mm": 17.0,
+          "w_mm": 11.5,
+          "h_mm": 13.0
+        },
+        {
+          "id": "T1",
+          "class": "transformer",
+          "x_mm": 80.5,
+          "y_mm": 19.0,
+          "w_mm": 27.0,
+          "h_mm": 22.0
+        },
+        {
+          "id": "C6",
+          "class": "electrolytic_cap",
+          "x_mm": 103.0,
+          "y_mm": 8.0,
+          "w_mm": 11.0,
+          "h_mm": 12.0
+        },
+        {
+          "id": "C5",
+          "class": "electrolytic_cap",
+          "x_mm": 109.5,
+          "y_mm": 17.0,
+          "w_mm": 12.0,
+          "h_mm": 11.0
+        },
+        {
+          "id": "C13",
+          "class": "film_capacitor",
+          "x_mm": 9.0,
+          "y_mm": 21.5,
+          "w_mm": 13.0,
+          "h_mm": 14.0
+        },
+        {
+          "id": "VAR1",
+          "class": "varistor",
+          "x_mm": 18.0,
+          "y_mm": 22.0,
+          "w_mm": 8.0,
+          "h_mm": 10.5
+        },
+        {
+          "id": "L1",
+          "class": "inductor",
+          "x_mm": 32.0,
+          "y_mm": 23.0,
+          "w_mm": 14.0,
+          "h_mm": 18.0
+        },
+        {
+          "id": "C3",
+          "class": "electrolytic_cap",
+          "x_mm": 49.5,
+          "y_mm": 36.0,
+          "w_mm": 5.5,
+          "h_mm": 6.5
+        },
+        {
+          "id": "C10",
+          "class": "ceramic_capacitor",
+          "x_mm": 80.5,
+          "y_mm": 37.5,
+          "w_mm": 11.0,
+          "h_mm": 5.0
+        },
+        {
+          "id": "C12",
+          "class": "electrolytic_cap",
+          "x_mm": 101.5,
+          "y_mm": 35.0,
+          "w_mm": 7.0,
+          "h_mm": 7.0
+        },
+        {
+          "id": "CN1",
+          "class": "connector",
+          "x_mm": 111.5,
+          "y_mm": 28.5,
+          "w_mm": 5.5,
+          "h_mm": 7.5
+        },
+        {
+          "id": "PWR1",
+          "class": "connector",
+          "x_mm": 16.5,
+          "y_mm": 38.5,
+          "w_mm": 15.0,
+          "h_mm": 9.0
+        }
+      ]
+    },
+    "bottom": {
+      "label": "BACK - Side B",
+      "thresholds": {
+        "t_low": 0.25,
+        "t_high": 0.5
+      },
+      "default_tolerance": {
+        "tol_mm": 1.5,
+        "tol_x_mm": null,
+        "tol_y_mm": null
+      },
+      "class_tolerance": {
+        "ic8": {
+          "tol_mm": 2.0
+        }
+      },
+      "components": [
+        {
+          "id": "R4",
+          "class": "resistor",
+          "x_mm": 40.5,
+          "y_mm": 2.2,
+          "w_mm": 2.0,
+          "h_mm": 4.5
+        },
+        {
+          "id": "R3",
+          "class": "resistor",
+          "x_mm": 45.6,
+          "y_mm": 2.2,
+          "w_mm": 2.0,
+          "h_mm": 4.5
+        },
+        {
+          "id": "C11",
+          "class": "smd_capacitor",
+          "x_mm": 51.0,
+          "y_mm": 2.2,
+          "w_mm": 4.0,
+          "h_mm": 1.8
+        },
+        {
+          "id": "R10",
+          "class": "resistor",
+          "x_mm": 16.0,
+          "y_mm": 15.0,
+          "w_mm": 3.5,
+          "h_mm": 1.6
+        },
+        {
+          "id": "R1",
+          "class": "resistor",
+          "x_mm": 67.0,
+          "y_mm": 10.7,
+          "w_mm": 4.5,
+          "h_mm": 2.0
+        },
+        {
+          "id": "D5",
+          "class": "diode",
+          "x_mm": 40.5,
+          "y_mm": 12.5,
+          "w_mm": 2.8,
+          "h_mm": 6.5
+        },
+        {
+          "id": "IC1",
+          "class": "ic8",
+          "x_mm": 52.0,
+          "y_mm": 23.7,
+          "w_mm": 5.5,
+          "h_mm": 5.5
+        },
+        {
+          "id": "C8",
+          "class": "smd_capacitor",
+          "x_mm": 61.7,
+          "y_mm": 26.7,
+          "w_mm": 1.6,
+          "h_mm": 3.0
+        },
+        {
+          "id": "RSENSE",
+          "class": "resistor",
+          "x_mm": 65.8,
+          "y_mm": 26.5,
+          "w_mm": 2.0,
+          "h_mm": 4.5
+        },
+        {
+          "id": "D2",
+          "class": "diode",
+          "x_mm": 74.0,
+          "y_mm": 19.0,
+          "w_mm": 2.8,
+          "h_mm": 6.5
+        },
+        {
+          "id": "D1",
+          "class": "diode",
+          "x_mm": 82.5,
+          "y_mm": 14.7,
+          "w_mm": 2.8,
+          "h_mm": 6.5
+        },
+        {
+          "id": "D4",
+          "class": "diode",
+          "x_mm": 74.5,
+          "y_mm": 29.5,
+          "w_mm": 2.8,
+          "h_mm": 6.5
+        },
+        {
+          "id": "D3",
+          "class": "diode",
+          "x_mm": 83.0,
+          "y_mm": 32.7,
+          "w_mm": 2.8,
+          "h_mm": 6.5
+        },
+        {
+          "id": "D8",
+          "class": "diode",
+          "x_mm": 15.8,
+          "y_mm": 23.7,
+          "w_mm": 6.5,
+          "h_mm": 9.5
+        },
+        {
+          "id": "R9",
+          "class": "resistor",
+          "x_mm": 23.0,
+          "y_mm": 33.2,
+          "w_mm": 1.6,
+          "h_mm": 3.0
+        },
+        {
+          "id": "C4",
+          "class": "smd_capacitor",
+          "x_mm": 23.0,
+          "y_mm": 39.7,
+          "w_mm": 1.6,
+          "h_mm": 3.0
+        },
+        {
+          "id": "C7",
+          "class": "smd_capacitor",
+          "x_mm": 51.8,
+          "y_mm": 32.0,
+          "w_mm": 4.0,
+          "h_mm": 1.6
+        },
+        {
+          "id": "RFB2",
+          "class": "resistor",
+          "x_mm": 51.8,
+          "y_mm": 34.8,
+          "w_mm": 4.5,
+          "h_mm": 1.6
+        },
+        {
+          "id": "RFB1",
+          "class": "resistor",
+          "x_mm": 51.8,
+          "y_mm": 38.5,
+          "w_mm": 4.5,
+          "h_mm": 1.8
+        },
+        {
+          "id": "R6",
+          "class": "resistor",
+          "x_mm": 51.8,
+          "y_mm": 41.2,
+          "w_mm": 4.0,
+          "h_mm": 1.6
+        },
+        {
+          "id": "D7",
+          "class": "diode",
+          "x_mm": 45.6,
+          "y_mm": 38.5,
+          "w_mm": 2.2,
+          "h_mm": 5.5
+        }
+      ]
+    }
+  }
+}

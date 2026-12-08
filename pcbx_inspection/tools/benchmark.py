@@ -57,7 +57,7 @@ def main():
                                                 if args.compare_pt else [])
     for side, ncnn in runs:
         path, fmt, imgsz = prof.model_info(side, prefer_ncnn=ncnn)
-        det = Detector(path, imgsz, prof.classes(side))
+        det = Detector(path, imgsz, prof.classes(side), class_map=prof.class_map(side))
         det.warmup((geo.h, geo.w, 3))
         times = []
         for _ in range(args.n):

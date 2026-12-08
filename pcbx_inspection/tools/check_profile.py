@@ -109,12 +109,16 @@ def main():
             continue
         try:
             t0 = time.perf_counter()
-            d = Detector(Path(info["path"]), info["imgsz"], prof.classes(side))
+            d = Detector(Path(info["path"]), info["imgsz"], prof.classes(side),
+                         class_map=prof.class_map(side))
             load_s = time.perf_counter() - t0
             d.warmup((geo.h, geo.w, 3))
             d.detect(np.zeros((geo.h, geo.w, 3), np.uint8), conf=0.25)
             ok(f"{side}: loaded in {load_s:.1f} s, classes match, dummy inference "
                f"{d.last_ms:.0f} ms")
+            if d.class_map is not None:
+                print(f"  [WARN] {side}: class_map in use - classes the model cannot detect are reported "
+                     f"NOT_CHECKED (REVIEW): {sorted(d.uncovered) or 'none'}")
             dets[side] = d
         except Exception as exc:
             bad(f"{side}: {exc}", problems)

@@ -1,0 +1,68 @@
+=== pcbx_front_sideA.png pcbx_back_sideB.png
+
+VERDICT: PASS   (20261207_110642_0001, 0.488 s)
+  FRONT - Side A: PASS  file=pcbx_front_sideA.png  rotation=0  holes=3/3
+  BACK - Side B: PASS  file=pcbx_back_sideB.png  rotation=0  holes=4/4
+  note: pcbx_front_sideA.png: image quality warning - over-exposed (2.8% saturated)
+  note: pcbx_front_sideA.png: board corners marked by hand
+  note: pcbx_back_sideB.png: board corners marked by hand
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110642_0001
+=== pcbx_front_sideA_ROT180.png pcbx_back_sideB_ROT180.png
+
+VERDICT: PASS   (20261207_110646_0001, 0.498 s)
+  FRONT - Side A: PASS  file=pcbx_front_sideA_ROT180.png  rotation=180  holes=3/3
+  BACK - Side B: PASS  file=pcbx_back_sideB_ROT180.png  rotation=180  holes=4/4
+  note: pcbx_front_sideA_ROT180.png: image quality warning - over-exposed (2.8% saturated)
+  note: pcbx_front_sideA_ROT180.png: board corners marked by hand
+  note: pcbx_back_sideB_ROT180.png: board corners marked by hand
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110646_0001
+=== pcbx_back_sideB_ROT180.png pcbx_front_sideA.png
+
+VERDICT: PASS   (20261207_110650_0001, 0.478 s)
+  FRONT - Side A: PASS  file=pcbx_front_sideA.png  rotation=0  holes=3/3
+  BACK - Side B: PASS  file=pcbx_back_sideB_ROT180.png  rotation=180  holes=4/4
+  note: pcbx_back_sideB_ROT180.png: board corners marked by hand
+  note: pcbx_front_sideA.png: image quality warning - over-exposed (2.8% saturated)
+  note: pcbx_front_sideA.png: board corners marked by hand
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110650_0001
+=== EDITED_back_R1_removed.png
+
+VERDICT: FAIL   (20261207_110654_0001, 0.25 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=EDITED_back_R1_removed.png  rotation=0  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] R1 missing
+  note: EDITED_back_R1_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110654_0001
+=== EDITED_back_R1_removed_ROT180.png
+
+VERDICT: FAIL   (20261207_110658_0001, 0.249 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=EDITED_back_R1_removed_ROT180.png  rotation=180  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] R1 missing
+  note: EDITED_back_R1_removed_ROT180.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110658_0001
+=== EDITED_back_IC1_removed.png
+
+VERDICT: FAIL   (20261207_110702_0001, 0.247 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=EDITED_back_IC1_removed.png  rotation=0  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] IC1 missing
+  note: EDITED_back_IC1_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110702_0001
+=== EDITED_front_C3_removed.png
+
+VERDICT: FAIL   (20261207_110706_0001, 0.259 s)
+  FRONT - Side A: FAIL  file=EDITED_front_C3_removed.png  rotation=0  holes=3/3
+  BACK - Side B: REVIEW  file=-  rotation=-  holes=-
+   - [FRONT - Side A] C3 missing
+   - [BACK - Side B] S2: side not captured
+  note: EDITED_front_C3_removed.png: image quality warning - over-exposed (2.8% saturated)
+  note: EDITED_front_C3_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only FRONT - Side A. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_110706_0001

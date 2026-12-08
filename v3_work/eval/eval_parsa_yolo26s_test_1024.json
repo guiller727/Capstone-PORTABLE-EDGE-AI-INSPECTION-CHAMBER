@@ -1,0 +1,231 @@
+{
+  "model": "data_raw/parsa/weights/fine_best.pt",
+  "data": "datasets/public_std/data.yaml",
+  "split": "test",
+  "images": 67,
+  "instances": 389,
+  "model_classes": [
+    "Resistor",
+    "Capacitor",
+    "Electrolytic Capacitor",
+    "IC",
+    "Inductor",
+    "Diode",
+    "LED",
+    "Transistor",
+    "Oscillator",
+    "Connector",
+    "Switch/Button",
+    "Other",
+    "Marker"
+  ],
+  "class_map": {
+    "Resistor": "resistor",
+    "Capacitor": "capacitor",
+    "Electrolytic Capacitor": "capacitor",
+    "IC": "ic",
+    "Diode": "diode",
+    "LED": "led",
+    "Oscillator": "crystal",
+    "Connector": "connector",
+    "Switch/Button": "switch"
+  },
+  "classes_covered": [
+    "capacitor",
+    "connector",
+    "crystal",
+    "diode",
+    "ic",
+    "led",
+    "resistor",
+    "switch"
+  ],
+  "overall_all_classes": {
+    "P": 0.256,
+    "R": 0.327,
+    "mAP50": 0.21,
+    "mAP50-95": 0.108
+  },
+  "overall_covered_classes": {
+    "P": 0.256,
+    "R": 0.327,
+    "mAP50": 0.21,
+    "mAP50-95": 0.108
+  },
+  "per_class": {
+    "resistor": {
+      "instances": 119,
+      "P": 0.233,
+      "R": 0.378,
+      "mAP50": 0.13,
+      "mAP50-95": 0.03
+    },
+    "capacitor": {
+      "instances": 159,
+      "P": 0.459,
+      "R": 0.597,
+      "mAP50": 0.402,
+      "mAP50-95": 0.113
+    },
+    "diode": {
+      "instances": 2,
+      "P": 0.0,
+      "R": 0.0,
+      "mAP50": 0.0,
+      "mAP50-95": 0.0
+    },
+    "led": {
+      "instances": 7,
+      "P": 0.09,
+      "R": 0.143,
+      "mAP50": 0.048,
+      "mAP50-95": 0.019
+    },
+    "ic": {
+      "instances": 51,
+      "P": 0.59,
+      "R": 0.588,
+      "mAP50": 0.556,
+      "mAP50-95": 0.372
+    },
+    "connector": {
+      "instances": 36,
+      "P": 0.241,
+      "R": 0.361,
+      "mAP50": 0.195,
+      "mAP50-95": 0.129
+    },
+    "switch": {
+      "instances": 8,
+      "P": 0.0,
+      "R": 0.0,
+      "mAP50": 0.014,
+      "mAP50-95": 0.007
+    },
+    "crystal": {
+      "instances": 7,
+      "P": 0.435,
+      "R": 0.552,
+      "mAP50": 0.337,
+      "mAP50-95": 0.192
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "resistor",
+      "capacitor",
+      "diode",
+      "led",
+      "ic",
+      "connector",
+      "switch",
+      "crystal",
+      "background"
+    ],
+    "rows_predicted_cols_true": [
+      [
+        47,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        120
+      ],
+      [
+        6,
+        90,
+        2,
+        0,
+        0,
+        0,
+        2,
+        1,
+        90
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        6
+      ],
+      [
+        0,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        29,
+        4,
+        0,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        10,
+        1,
+        0,
+        26
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        66,
+        49,
+        0,
+        6,
+        13,
+        17,
+        5,
+        3,
+        0
+      ]
+    ],
+    "conf": 0.25,
+    "iou": 0.45
+  },
+  "speed_ms_per_image_this_machine": 608.6,
+  "imgsz": 1024
+}

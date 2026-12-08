@@ -1,0 +1,1362 @@
+[
+ {
+  "data": {
+   "image": "/data/local-files/?d=pcbx_v5/canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "capture_id": "phone_2026-11-29_board1"
+  },
+  "predictions": [
+   {
+    "model_version": "claude-draft-v5 (NOT team-reviewed)",
+    "result": [
+     {
+      "id": "top_F1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 10.583333333333334,
+       "y": 8.4,
+       "width": 21.25,
+       "height": 15.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "fuse"
+       ]
+      }
+     },
+     {
+      "id": "top_F1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 10.583333333333334,
+       "y": 8.4,
+       "width": 21.25,
+       "height": 15.2,
+       "rotation": 0,
+       "text": [
+        "F1"
+       ]
+      }
+     },
+     {
+      "id": "top_L2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 38.0,
+       "y": 6.4,
+       "width": 7.0,
+       "height": 16.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "inductor"
+       ]
+      }
+     },
+     {
+      "id": "top_L2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 38.0,
+       "y": 6.4,
+       "width": 7.0,
+       "height": 16.6,
+       "rotation": 0,
+       "text": [
+        "L2"
+       ]
+      }
+     },
+     {
+      "id": "top_C2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 45.833333333333336,
+       "y": 14.4,
+       "width": 9.833333333333334,
+       "height": 28.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 45.833333333333336,
+       "y": 14.4,
+       "width": 9.833333333333334,
+       "height": 28.0,
+       "rotation": 0,
+       "text": [
+        "C2"
+       ]
+      }
+     },
+     {
+      "id": "top_C1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 35.166666666666664,
+       "y": 25.4,
+       "width": 10.916666666666666,
+       "height": 28.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 35.166666666666664,
+       "y": 25.4,
+       "width": 10.916666666666666,
+       "height": 28.2,
+       "rotation": 0,
+       "text": [
+        "C1"
+       ]
+      }
+     },
+     {
+      "id": "top_T1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 57.916666666666664,
+       "y": 18.4,
+       "width": 23.333333333333332,
+       "height": 46.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "transformer"
+       ]
+      }
+     },
+     {
+      "id": "top_T1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 57.916666666666664,
+       "y": 18.4,
+       "width": 23.333333333333332,
+       "height": 46.6,
+       "rotation": 0,
+       "text": [
+        "T1"
+       ]
+      }
+     },
+     {
+      "id": "top_C6",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 81.0,
+       "y": 9.0,
+       "width": 13.0,
+       "height": 24.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C6",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 81.0,
+       "y": 9.0,
+       "width": 13.0,
+       "height": 24.6,
+       "rotation": 0,
+       "text": [
+        "C6"
+       ]
+      }
+     },
+     {
+      "id": "top_C5",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 86.41666666666667,
+       "y": 28.0,
+       "width": 13.333333333333334,
+       "height": 22.4,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C5",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 86.41666666666667,
+       "y": 28.0,
+       "width": 13.333333333333334,
+       "height": 22.4,
+       "rotation": 0,
+       "text": [
+        "C5"
+       ]
+      }
+     },
+     {
+      "id": "top_C13",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 4.166666666666667,
+       "y": 34.0,
+       "width": 10.833333333333334,
+       "height": 28.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "film_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "top_C13",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 4.166666666666667,
+       "y": 34.0,
+       "width": 10.833333333333334,
+       "height": 28.0,
+       "rotation": 0,
+       "text": [
+        "C13"
+       ]
+      }
+     },
+     {
+      "id": "top_VAR1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 13.75,
+       "y": 38.0,
+       "width": 6.916666666666667,
+       "height": 22.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "varistor"
+       ]
+      }
+     },
+     {
+      "id": "top_VAR1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 13.75,
+       "y": 38.0,
+       "width": 6.916666666666667,
+       "height": 22.0,
+       "rotation": 0,
+       "text": [
+        "VAR1"
+       ]
+      }
+     },
+     {
+      "id": "top_L1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 22.916666666666668,
+       "y": 33.0,
+       "width": 11.666666666666666,
+       "height": 36.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "inductor"
+       ]
+      }
+     },
+     {
+      "id": "top_L1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 22.916666666666668,
+       "y": 33.0,
+       "width": 11.666666666666666,
+       "height": 36.0,
+       "rotation": 0,
+       "text": [
+        "L1"
+       ]
+      }
+     },
+     {
+      "id": "top_C3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 40.583333333333336,
+       "y": 69.4,
+       "width": 5.25,
+       "height": 14.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 40.583333333333336,
+       "y": 69.4,
+       "width": 5.25,
+       "height": 14.6,
+       "rotation": 0,
+       "text": [
+        "C3"
+       ]
+      }
+     },
+     {
+      "id": "top_C10",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 64.58333333333333,
+       "y": 76.0,
+       "width": 10.416666666666666,
+       "height": 9.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "ceramic_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "top_C10",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 64.58333333333333,
+       "y": 76.0,
+       "width": 10.416666666666666,
+       "height": 9.6,
+       "rotation": 0,
+       "text": [
+        "C10"
+       ]
+      }
+     },
+     {
+      "id": "top_C12",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 83.33333333333333,
+       "y": 70.4,
+       "width": 8.5,
+       "height": 12.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "electrolytic_cap"
+       ]
+      }
+     },
+     {
+      "id": "top_C12",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 83.33333333333333,
+       "y": 70.4,
+       "width": 8.5,
+       "height": 12.6,
+       "rotation": 0,
+       "text": [
+        "C12"
+       ]
+      }
+     },
+     {
+      "id": "top_CN1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 91.83333333333333,
+       "y": 53.0,
+       "width": 5.666666666666667,
+       "height": 17.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "connector"
+       ]
+      }
+     },
+     {
+      "id": "top_CN1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 91.83333333333333,
+       "y": 53.0,
+       "width": 5.666666666666667,
+       "height": 17.0,
+       "rotation": 0,
+       "text": [
+        "CN1"
+       ]
+      }
+     },
+     {
+      "id": "top_PWR1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 9.666666666666666,
+       "y": 73.0,
+       "width": 12.416666666666666,
+       "height": 19.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "connector"
+       ]
+      }
+     },
+     {
+      "id": "top_PWR1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 9.666666666666666,
+       "y": 73.0,
+       "width": 12.416666666666666,
+       "height": 19.0,
+       "rotation": 0,
+       "text": [
+        "PWR1"
+       ]
+      }
+     },
+     {
+      "id": "top_JMP02",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 49.083333333333336,
+       "y": 49.6,
+       "width": 0.9166666666666666,
+       "height": 27.4,
+       "rotation": 0,
+       "rectanglelabels": [
+        "jumper"
+       ]
+      }
+     },
+     {
+      "id": "top_JMP02",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 49.083333333333336,
+       "y": 49.6,
+       "width": 0.9166666666666666,
+       "height": 27.4,
+       "rotation": 0,
+       "text": [
+        "JMP02 (ADDED V5)"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "data": {
+   "image": "/data/local-files/?d=pcbx_v5/canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "capture_id": "phone_2026-11-29_board1"
+  },
+  "predictions": [
+   {
+    "model_version": "claude-draft-v5 (NOT team-reviewed)",
+    "result": [
+     {
+      "id": "bottom_R4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 35.0,
+       "y": 7.2,
+       "width": 1.6666666666666667,
+       "height": 6.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 35.0,
+       "y": 7.2,
+       "width": 1.6666666666666667,
+       "height": 6.8,
+       "rotation": 0,
+       "text": [
+        "R4 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 39.25,
+       "y": 7.2,
+       "width": 1.6666666666666667,
+       "height": 6.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 39.25,
+       "y": 7.2,
+       "width": 1.6666666666666667,
+       "height": 6.8,
+       "rotation": 0,
+       "text": [
+        "R3 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C11",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 44.25,
+       "y": 7.6,
+       "width": 2.0,
+       "height": 3.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "smd_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C11",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 44.25,
+       "y": 7.6,
+       "width": 2.0,
+       "height": 3.6,
+       "rotation": 0,
+       "text": [
+        "C11 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R10",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 14.916666666666666,
+       "y": 33.8,
+       "width": 2.0,
+       "height": 2.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R10",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 14.916666666666666,
+       "y": 33.8,
+       "width": 2.0,
+       "height": 2.8,
+       "rotation": 0,
+       "text": [
+        "R10"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 56.416666666666664,
+       "y": 24.4,
+       "width": 4.0,
+       "height": 4.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 56.416666666666664,
+       "y": 24.4,
+       "width": 4.0,
+       "height": 4.0,
+       "rotation": 0,
+       "text": [
+        "R1 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D5",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 34.666666666666664,
+       "y": 23.6,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D5",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 34.666666666666664,
+       "y": 23.6,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "text": [
+        "D5"
+       ]
+      }
+     },
+     {
+      "id": "bottom_IC1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 43.333333333333336,
+       "y": 45.6,
+       "width": 4.5,
+       "height": 14.4,
+       "rotation": 0,
+       "rectanglelabels": [
+        "ic8"
+       ]
+      }
+     },
+     {
+      "id": "bottom_IC1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 43.333333333333336,
+       "y": 45.6,
+       "width": 4.5,
+       "height": 14.4,
+       "rotation": 0,
+       "text": [
+        "IC1"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C8",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 52.833333333333336,
+       "y": 56.4,
+       "width": 1.3333333333333333,
+       "height": 4.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "smd_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C8",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 52.833333333333336,
+       "y": 56.4,
+       "width": 1.3333333333333333,
+       "height": 4.6,
+       "rotation": 0,
+       "text": [
+        "C8 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RSENSE",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 56.083333333333336,
+       "y": 53.6,
+       "width": 1.6666666666666667,
+       "height": 8.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RSENSE",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 56.083333333333336,
+       "y": 53.6,
+       "width": 1.6666666666666667,
+       "height": 8.8,
+       "rotation": 0,
+       "text": [
+        "RSENSE"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 62.583333333333336,
+       "y": 36.4,
+       "width": 2.3333333333333335,
+       "height": 13.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 62.583333333333336,
+       "y": 36.4,
+       "width": 2.3333333333333335,
+       "height": 13.2,
+       "rotation": 0,
+       "text": [
+        "D2"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 69.66666666666667,
+       "y": 28.0,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 69.66666666666667,
+       "y": 28.0,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "text": [
+        "D1"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 63.0,
+       "y": 57.6,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 63.0,
+       "y": 57.6,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "text": [
+        "D4"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 70.08333333333333,
+       "y": 64.0,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D3",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 70.08333333333333,
+       "y": 64.0,
+       "width": 2.3333333333333335,
+       "height": 12.8,
+       "rotation": 0,
+       "text": [
+        "D3"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D8",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 12.5,
+       "y": 42.8,
+       "width": 5.5,
+       "height": 19.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D8",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 12.5,
+       "y": 42.8,
+       "width": 5.5,
+       "height": 19.2,
+       "rotation": 0,
+       "text": [
+        "D8"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R9",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 20.583333333333332,
+       "y": 70.8,
+       "width": 1.3333333333333333,
+       "height": 3.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R9",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 20.583333333333332,
+       "y": 70.8,
+       "width": 1.3333333333333333,
+       "height": 3.6,
+       "rotation": 0,
+       "text": [
+        "R9 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 20.583333333333332,
+       "y": 81.4,
+       "width": 1.3333333333333333,
+       "height": 6.0,
+       "rotation": 0,
+       "rectanglelabels": [
+        "smd_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C4",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 20.583333333333332,
+       "y": 81.4,
+       "width": 1.3333333333333333,
+       "height": 6.0,
+       "rotation": 0,
+       "text": [
+        "C4"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C7",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 44.75,
+       "y": 67.4,
+       "width": 1.8333333333333333,
+       "height": 3.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "smd_capacitor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_C7",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 44.75,
+       "y": 67.4,
+       "width": 1.8333333333333333,
+       "height": 3.2,
+       "rotation": 0,
+       "text": [
+        "C7 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RFB2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 44.5,
+       "y": 73.0,
+       "width": 1.8333333333333333,
+       "height": 3.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RFB2",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 44.5,
+       "y": 73.0,
+       "width": 1.8333333333333333,
+       "height": 3.2,
+       "rotation": 0,
+       "text": [
+        "RFB2 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RFB1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 43.333333333333336,
+       "y": 80.2,
+       "width": 3.8333333333333335,
+       "height": 3.6,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_RFB1",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 43.333333333333336,
+       "y": 80.2,
+       "width": 3.8333333333333335,
+       "height": 3.6,
+       "rotation": 0,
+       "text": [
+        "RFB1"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R6",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 44.166666666666664,
+       "y": 85.8,
+       "width": 2.25,
+       "height": 3.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "resistor"
+       ]
+      }
+     },
+     {
+      "id": "bottom_R6",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 44.166666666666664,
+       "y": 85.8,
+       "width": 2.25,
+       "height": 3.2,
+       "rotation": 0,
+       "text": [
+        "R6 (CHANGED V5)"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D7",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "label",
+      "type": "rectanglelabels",
+      "value": {
+       "x": 39.166666666666664,
+       "y": 76.4,
+       "width": 1.8333333333333333,
+       "height": 11.2,
+       "rotation": 0,
+       "rectanglelabels": [
+        "diode"
+       ]
+      }
+     },
+     {
+      "id": "bottom_D7",
+      "to_name": "image",
+      "original_width": 1200,
+      "original_height": 500,
+      "from_name": "refdes",
+      "type": "textarea",
+      "value": {
+       "x": 39.166666666666664,
+       "y": 76.4,
+       "width": 1.8333333333333333,
+       "height": 11.2,
+       "rotation": 0,
+       "text": [
+        "D7"
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+]

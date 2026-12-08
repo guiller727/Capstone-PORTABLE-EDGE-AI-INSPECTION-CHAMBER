@@ -1,0 +1,100 @@
+{
+  "board": "PCB X",
+  "sides": {
+    "top": {
+      "min_markers": 1,
+      "template": "templates/top_whole.png",
+      "markers": [
+        {
+          "name": "sharp_logo",
+          "type": "template",
+          "x_mm": 29.5,
+          "y_mm": 42.0,
+          "w_mm": 9.0,
+          "h_mm": 3.5,
+          "min_score": 0.6,
+          "search_mm": 4.0,
+          "template": "templates/top_sharp_logo.png"
+        },
+        {
+          "name": "ul_mark_EP08_94V0",
+          "type": "template",
+          "x_mm": 101.5,
+          "y_mm": 25.5,
+          "w_mm": 6.0,
+          "h_mm": 4.5,
+          "min_score": 0.6,
+          "search_mm": 4.0,
+          "template": "templates/top_ul_mark_EP08_94V0.png"
+        }
+      ],
+      "fiducials_mm": [
+        [
+          4.967,
+          4.653,
+          3.726
+        ],
+        [
+          4.771,
+          39.803,
+          3.822
+        ],
+        [
+          109.589,
+          39.841,
+          3.674
+        ]
+      ]
+    },
+    "bottom": {
+      "min_markers": 1,
+      "template": "templates/bottom_whole.png",
+      "markers": [
+        {
+          "name": "rsense_label",
+          "type": "template",
+          "x_mm": 68.7,
+          "y_mm": 26.5,
+          "w_mm": 2.5,
+          "h_mm": 8.0,
+          "min_score": 0.6,
+          "search_mm": 4.0,
+          "template": "templates/bottom_rsense_label.png"
+        },
+        {
+          "name": "jmp02_label",
+          "type": "template",
+          "x_mm": 58.0,
+          "y_mm": 32.0,
+          "w_mm": 2.5,
+          "h_mm": 8.0,
+          "min_score": 0.6,
+          "search_mm": 4.0,
+          "template": "templates/bottom_jmp02_label.png"
+        }
+      ],
+      "fiducials_mm": [
+        [
+          110.439,
+          4.58,
+          3.851
+        ],
+        [
+          5.187,
+          4.62,
+          3.622
+        ],
+        [
+          5.027,
+          39.973,
+          3.884
+        ],
+        [
+          112.09,
+          39.122,
+          3.235
+        ]
+      ]
+    }
+  }
+}

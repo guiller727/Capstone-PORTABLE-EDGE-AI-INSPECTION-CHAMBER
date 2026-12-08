@@ -125,6 +125,10 @@ class Profile:
     def classes(self, side):
         return list(self.meta["sides"][side]["classes"])
 
+    def class_map(self, side):
+        """Optional model-class -> profile-class map (V3, general/public models)."""
+        return self.meta["sides"][side].get("model", {}).get("class_map") or None
+
     def classes_by_side(self):
         return {s: self.classes(s) for s in self.sides()}
 
@@ -188,7 +192,12 @@ class Profile:
         path, fmt, imgsz = self.model_info(side, prefer_ncnn)
         if fmt == "ncnn":
             names = _ncnn_names(path)
-            if names is not None and names != self.classes(side):
+            cmap = self.class_map(side)
+            if cmap and names is not None:
+                if [n for n in names if n not in cmap]:
+                    raise ModelError(f"{side} NCNN model classes {names} are not all listed in "
+                                     "class_map (metadata.json)")
+            elif names is not None and names != self.classes(side):
                 raise ModelError(f"{side} NCNN model classes {names} differ from metadata "
                                  f"classes {self.classes(side)} - wrong model or wrong side?")
         return {"path": str(path), "format": fmt, "imgsz": imgsz}

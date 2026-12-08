@@ -1,0 +1,13 @@
+resistor
+smd_capacitor
+diode
+ic8
+electrolytic_cap
+film_capacitor
+ceramic_capacitor
+varistor
+fuse
+inductor
+transformer
+connector
+jumper

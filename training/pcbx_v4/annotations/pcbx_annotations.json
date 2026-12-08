@@ -1,0 +1,329 @@
+{
+ "schema": "PCB X V4 annotations (canvas coordinates, 10 px/mm, 2.5 mm margin)",
+ "classes": [
+  "resistor",
+  "smd_capacitor",
+  "diode",
+  "ic8",
+  "electrolytic_cap",
+  "film_capacitor",
+  "ceramic_capacitor",
+  "varistor",
+  "fuse",
+  "inductor",
+  "transformer",
+  "connector"
+ ],
+ "annotator": "drafted by Claude by visual inspection of the straightened photo (2x zoom), each box checked against the part body incl. terminations/leads seen from above; MUST be reviewed by the team in Label Studio before production use",
+ "box_convention": "tight box around the visible component body seen from above, including SMD end terminations and the metal tab (D8) / pins (IC1); excluding bare solder pads and silkscreen outlines",
+ "images": [
+  {
+   "file": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "capture_id": "phone_2026-11-29_board1",
+   "source_photo": "9ed3b94f-image.png (front, phone photo, hand-marked corners)",
+   "width": 1200,
+   "height": 500,
+   "boxes": [
+    {
+     "id": "F1",
+     "class": "fuse",
+     "x1": 127,
+     "y1": 42,
+     "x2": 382,
+     "y2": 118
+    },
+    {
+     "id": "L2",
+     "class": "inductor",
+     "x1": 456,
+     "y1": 32,
+     "x2": 540,
+     "y2": 115
+    },
+    {
+     "id": "C2",
+     "class": "electrolytic_cap",
+     "x1": 550,
+     "y1": 72,
+     "x2": 668,
+     "y2": 212
+    },
+    {
+     "id": "C1",
+     "class": "electrolytic_cap",
+     "x1": 422,
+     "y1": 127,
+     "x2": 553,
+     "y2": 268
+    },
+    {
+     "id": "T1",
+     "class": "transformer",
+     "x1": 695,
+     "y1": 92,
+     "x2": 975,
+     "y2": 325
+    },
+    {
+     "id": "C6",
+     "class": "electrolytic_cap",
+     "x1": 972,
+     "y1": 45,
+     "x2": 1128,
+     "y2": 168
+    },
+    {
+     "id": "C5",
+     "class": "electrolytic_cap",
+     "x1": 1037,
+     "y1": 140,
+     "x2": 1197,
+     "y2": 252
+    },
+    {
+     "id": "C13",
+     "class": "film_capacitor",
+     "x1": 50,
+     "y1": 170,
+     "x2": 180,
+     "y2": 310
+    },
+    {
+     "id": "VAR1",
+     "class": "varistor",
+     "x1": 165,
+     "y1": 190,
+     "x2": 248,
+     "y2": 300
+    },
+    {
+     "id": "L1",
+     "class": "inductor",
+     "x1": 275,
+     "y1": 165,
+     "x2": 415,
+     "y2": 345
+    },
+    {
+     "id": "C3",
+     "class": "electrolytic_cap",
+     "x1": 487,
+     "y1": 347,
+     "x2": 550,
+     "y2": 420
+    },
+    {
+     "id": "C10",
+     "class": "ceramic_capacitor",
+     "x1": 775,
+     "y1": 380,
+     "x2": 900,
+     "y2": 428
+    },
+    {
+     "id": "C12",
+     "class": "electrolytic_cap",
+     "x1": 1000,
+     "y1": 352,
+     "x2": 1102,
+     "y2": 415
+    },
+    {
+     "id": "CN1",
+     "class": "connector",
+     "x1": 1102,
+     "y1": 265,
+     "x2": 1170,
+     "y2": 350
+    },
+    {
+     "id": "PWR1",
+     "class": "connector",
+     "x1": 116,
+     "y1": 365,
+     "x2": 265,
+     "y2": 460
+    }
+   ]
+  },
+  {
+   "file": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "capture_id": "phone_2026-11-29_board1",
+   "source_photo": "aa8bcc1b-image.png (back, phone photo, hand-marked corners)",
+   "width": 1200,
+   "height": 500,
+   "boxes": [
+    {
+     "id": "R4",
+     "class": "resistor",
+     "x1": 420,
+     "y1": 24,
+     "x2": 440,
+     "y2": 70
+    },
+    {
+     "id": "R3",
+     "class": "resistor",
+     "x1": 471,
+     "y1": 24,
+     "x2": 491,
+     "y2": 70
+    },
+    {
+     "id": "C11",
+     "class": "smd_capacitor",
+     "x1": 515,
+     "y1": 38,
+     "x2": 555,
+     "y2": 56
+    },
+    {
+     "id": "R10",
+     "class": "resistor",
+     "x1": 179,
+     "y1": 169,
+     "x2": 203,
+     "y2": 183
+    },
+    {
+     "id": "R1",
+     "class": "resistor",
+     "x1": 672,
+     "y1": 122,
+     "x2": 718,
+     "y2": 142
+    },
+    {
+     "id": "D5",
+     "class": "diode",
+     "x1": 416,
+     "y1": 118,
+     "x2": 444,
+     "y2": 182
+    },
+    {
+     "id": "IC1",
+     "class": "ic8",
+     "x1": 520,
+     "y1": 228,
+     "x2": 574,
+     "y2": 300
+    },
+    {
+     "id": "C8",
+     "class": "smd_capacitor",
+     "x1": 634,
+     "y1": 277,
+     "x2": 650,
+     "y2": 307
+    },
+    {
+     "id": "RSENSE",
+     "class": "resistor",
+     "x1": 673,
+     "y1": 268,
+     "x2": 693,
+     "y2": 312
+    },
+    {
+     "id": "D2",
+     "class": "diode",
+     "x1": 751,
+     "y1": 182,
+     "x2": 779,
+     "y2": 248
+    },
+    {
+     "id": "D1",
+     "class": "diode",
+     "x1": 836,
+     "y1": 140,
+     "x2": 864,
+     "y2": 204
+    },
+    {
+     "id": "D4",
+     "class": "diode",
+     "x1": 756,
+     "y1": 288,
+     "x2": 784,
+     "y2": 352
+    },
+    {
+     "id": "D3",
+     "class": "diode",
+     "x1": 841,
+     "y1": 320,
+     "x2": 869,
+     "y2": 384
+    },
+    {
+     "id": "D8",
+     "class": "diode",
+     "x1": 150,
+     "y1": 214,
+     "x2": 216,
+     "y2": 310
+    },
+    {
+     "id": "R9",
+     "class": "resistor",
+     "x1": 247,
+     "y1": 342,
+     "x2": 263,
+     "y2": 372
+    },
+    {
+     "id": "C4",
+     "class": "smd_capacitor",
+     "x1": 247,
+     "y1": 407,
+     "x2": 263,
+     "y2": 437
+    },
+    {
+     "id": "C7",
+     "class": "smd_capacitor",
+     "x1": 523,
+     "y1": 337,
+     "x2": 563,
+     "y2": 353
+    },
+    {
+     "id": "RFB2",
+     "class": "resistor",
+     "x1": 520,
+     "y1": 365,
+     "x2": 566,
+     "y2": 381
+    },
+    {
+     "id": "RFB1",
+     "class": "resistor",
+     "x1": 520,
+     "y1": 401,
+     "x2": 566,
+     "y2": 419
+    },
+    {
+     "id": "R6",
+     "class": "resistor",
+     "x1": 523,
+     "y1": 429,
+     "x2": 563,
+     "y2": 445
+    },
+    {
+     "id": "D7",
+     "class": "diode",
+     "x1": 470,
+     "y1": 382,
+     "x2": 492,
+     "y2": 438
+    }
+   ]
+  }
+ ]
+}

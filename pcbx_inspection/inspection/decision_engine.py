@@ -44,10 +44,11 @@ from dataclasses import dataclass, field, asdict
 OK, MISSING, WRONG_TYPE, MISPLACED, UNCERTAIN, EXTRA, DUPLICATE, NOISE = (
     "OK", "MISSING", "WRONG_TYPE", "MISPLACED", "UNCERTAIN", "EXTRA", "DUPLICATE", "NOISE")
 MISSING_OPT, AMBIGUOUS = "MISSING_OPTIONAL", "AMBIGUOUS"
+NOT_CHECKED = "NOT_CHECKED"          # V3: the loaded model cannot detect this class
 PASS, FAIL, REVIEW = "PASS", "FAIL", "REVIEW"
 
 FAIL_STATUSES = {MISSING, WRONG_TYPE, MISPLACED}
-REVIEW_STATUSES = {UNCERTAIN, EXTRA, MISSING_OPT, AMBIGUOUS}
+REVIEW_STATUSES = {UNCERTAIN, EXTRA, MISSING_OPT, AMBIGUOUS, NOT_CHECKED}
 
 # side-level REVIEW reasons (S2)
 R_CAPTURE = "capture unusable"
@@ -212,6 +213,25 @@ def evaluate_side(side, components, observed, matches, t_high, duplicate_iou=0.4
         if verdict == PASS:
             verdict = REVIEW
     return SideResult(side, verdict, results, extras, flags, camera=camera)
+
+
+def add_not_checked(side_result, components):
+    """R10 (V3): golden parts whose class the loaded model cannot detect (e.g. a
+    public-dataset model without 'varistor') are reported NOT_CHECKED. They are
+    never counted MISSING (no false FAIL) and a side with any of them can never
+    PASS (REVIEW at best), so an unverified part is always shown to a person."""
+    for c in components:
+        side_result.components.append(ComponentResult(
+            id=c["id"], expected_class=c["class"], status=NOT_CHECKED, rule="R10",
+            ref_x_mm=c["x_mm"], ref_y_mm=c["y_mm"], ref_w_mm=c.get("w_mm"),
+            ref_h_mm=c.get("h_mm"), tol_mm=c.get("tol_mm"),
+            message=f"{c['id']} not checked - model cannot detect '{c['class']}'"))
+    if components:
+        side_result.flags.append(f"R10: {len(components)} part(s) not checked by the model "
+                                 f"({', '.join(sorted({c['class'] for c in components}))})")
+        if side_result.verdict == PASS:
+            side_result.verdict = REVIEW
+    return side_result
 
 
 def review_side(side, reason, detail="", camera=None):

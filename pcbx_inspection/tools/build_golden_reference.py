@@ -51,7 +51,7 @@ def main():
     prof = Profile(C.MODELS_DIR, args.profile)
     geo = make_canvas(prof)
     path, fmt, imgsz = prof.model_info(args.side, C.PREFER_NCNN)
-    det = Detector(path, imgsz, prof.classes(args.side))
+    det = Detector(path, imgsz, prof.classes(args.side), class_map=prof.class_map(args.side))
     files = sorted(p for p in args.images.glob("*") if p.suffix.lower() in (".jpg", ".png"))
     if not files:
         sys.exit(f"No images in {args.images}")

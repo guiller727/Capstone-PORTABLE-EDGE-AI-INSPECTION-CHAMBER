@@ -1,5 +1,54 @@
 # Changelog
 
+## V5 — JMP02 jumper + model update
+
+Details: `docs/V5_PCBX_JMP02_AND_MODEL_IMPROVEMENT.md`; capture/annotation guide: `docs/V5_PCBX_IMAGE_CAPTURE_AND_ANNOTATION_GUIDE.md`.
+
+### New
+- `training/pcbx_v5/` — 13-class annotations (9 back boxes tightened, JMP02 added, review log), Label Studio review config/tasks, `build_v5_dataset.py` (jumper class + focus crops), `train_v5.py`, `eval_pcbx.py`.
+- `pcbx_inspection/models/pcb_x_v5/` — V5 NCNN model, class_map, golden reference with JMP02 (tolerance 1.5 mm).
+- `v5_work/` — weights, runs (incl. the discarded leaky fold run, labeled), evaluations, test images, Test Program records.
+- `tests/test_v5_jumper.py` (7 tests).
+
+### Modified
+- `test_program.py` — default profile pcb_x_v5, else pcb_x_v4.
+
+### Unchanged on purpose
+- Thresholds, tolerances (except the new jumper entry), matching/decision code, GUI, `main.py` default profile, V3/V4 profiles and weights.
+
+## V4 — PCB X-specific dataset and model
+
+Details and all measurements: `docs/V4_PCBX_DATASET_AND_RETRAINING.md`; capture plan: `docs/V4_PCBX_IMAGE_CAPTURE_PLAN.md`.
+
+### New
+- `training/pcbx_v4/` — PCB X annotations (36 boxes, 12 classes), Label Studio config + pre-filled review tasks, `build_v4_dataset.py` (capture-id split, 2-fold spatial hold-out, realistic augmentation, public-data merge), `train_v4.py`, `eval_pcbx.py` (component-level PCB X evaluation).
+- `pcbx_inspection/models/pcb_x_v4/` — V4 profile: 12-class YOLO26n NCNN for both sides via per-side class_map; golden reference from the reviewed annotations.
+- `v4_work/` — weights (final, fold A, fold B), runs, evaluations, test images, Test Program results.
+- `tests/test_v4_pcbx.py` (4 tests).
+
+### Modified
+- `test_program.py` — defaults to `pcb_x_v4` when installed (`--profile` still overrides).
+
+### Unchanged on purpose
+- Decision rules, thresholds, tolerances, golden-matching code, GUI, `main.py` default profile, V3 demo profile and weights.
+
+## V3 — public-dataset model, NCNN integration, Test Program
+
+Details and all measured results: `docs/V3_DATASETS_MODEL_AND_TEST_PROGRAM.md`.
+
+### New
+- `pcbx_inspection/test_program.py`, `inspection/file_inspection.py`, `gui/test_interface.py`, `gui/corner_dialog.py`, `run_test_program.sh/.bat`, `requirements_pc.txt` — Test Program: same window and pipeline as `main.py`, images from the file manager, hand-marked corners when the outline is not found, records in `logs/test_program/`.
+- `training/public_data/` — `prepare_public_dataset.py` (standardize + tile + split), `evaluate_mapped.py` (P/R/mAP/confusion/speed for any model via class map), `check_ncnn_parity.py`.
+- `models/pcb_x_public_demo/` — DEMO profile built from two phone photos, with the trained YOLO26n NCNN model.
+- `v3_work/` — weights (`best.pt`, `last.pt`, SHA-256), training config/logs/plots, evaluation JSON, test images (incl. digitally EDITED defect images), Test Program results.
+- Tests: `tests/test_v3_test_program.py` (15), `tests/test_v3_gui_test_program.py` (1).
+
+### Modified (additive, V2 behaviour unchanged without `class_map`)
+- `vision/component_detection.py`, `inspection/profile.py`, `inspection/runner.py` — optional `class_map` in metadata.json.
+- `inspection/decision_engine.py` — `NOT_CHECKED` status, rule R10 (REVIEW, never FAIL; a side with unchecked parts cannot PASS).
+- `gui/overlay.py`, `gui/interface.py` — NOT_CHECKED display.
+- `tools/check_profile.py`, `tools/benchmark.py`, `tools/build_golden_reference.py` — class_map aware; `tools/build_board_profile.py` — `--corners`.
+
 ## V2 — two Camera Module 3, PCB identification, profiles, tolerance UI
 
 Base: the V1 `PCBX_Capstone_Package.zip`. Capstone title, objectives, scope,

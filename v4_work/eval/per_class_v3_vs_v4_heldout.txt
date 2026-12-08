@@ -1,0 +1,13 @@
+class              n  | V3 det>=0.25 (OK)  | V4 held-out det>=0.25 (OK) | V4 notes
+ceramic_capacitor   1 |  0 (0)            |  0 (0)  wrong=0 missed=1
+connector           2 |  0 (0)            |  1 (1)  wrong=0 missed=1
+diode               7 |  0 (0)            |  6 (5)  wrong=1 missed=0
+electrolytic_cap    6 |  0 (0)            |  4 (3)  wrong=1 missed=1
+film_capacitor      1 |  0 (0)            |  0 (0)  wrong=0 missed=1
+fuse                1 |  0 (0)            |  0 (0)  wrong=0 missed=1
+ic8                 1 |  1 (1)            |  0 (0)  wrong=1 missed=0
+inductor            2 |  0 (0)            |  0 (0)  wrong=0 missed=2
+resistor            9 |  2 (1)            |  2 (2)  wrong=0 missed=7
+smd_capacitor       4 |  1 (0)            |  1 (0)  wrong=0 missed=3
+transformer         1 |  0 (0)            |  0 (0)  wrong=0 missed=1
+varistor            1 |  0 (0)            |  0 (0)  wrong=0 missed=1

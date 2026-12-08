@@ -1,0 +1,470 @@
+{
+ "model": "v4_work/weights/v4_pcbx_yolo26n.pt",
+ "fold": "all",
+ "region": "all",
+ "imgsz": [
+  512,
+  1216
+ ],
+ "components": 36,
+ "summary": {
+  "n": 36,
+  "OK": 36,
+  "UNCERTAIN": 0,
+  "WRONG": 0,
+  "MISSED": 0
+ },
+ "coverage_conf>=0.25": 1.0,
+ "coverage_conf>=0.5": 1.0,
+ "false_positives_conf>=0.25": 0,
+ "ms_per_canvas_this_machine": 657.9,
+ "per_class": {
+  "fuse": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "inductor": {
+   "n": 2,
+   "OK": 2,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "electrolytic_cap": {
+   "n": 6,
+   "OK": 6,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "transformer": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "film_capacitor": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "varistor": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "ceramic_capacitor": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "connector": {
+   "n": 2,
+   "OK": 2,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "resistor": {
+   "n": 9,
+   "OK": 9,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "smd_capacitor": {
+   "n": 4,
+   "OK": 4,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "diode": {
+   "n": 7,
+   "OK": 7,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  },
+  "ic8": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  }
+ },
+ "components_detail": [
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "F1",
+   "class": "fuse",
+   "status": "OK",
+   "conf": 0.933,
+   "iou": 0.947,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "L2",
+   "class": "inductor",
+   "status": "OK",
+   "conf": 0.956,
+   "iou": 0.987,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C2",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.947,
+   "iou": 0.957,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C1",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.934,
+   "iou": 0.956,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "T1",
+   "class": "transformer",
+   "status": "OK",
+   "conf": 0.95,
+   "iou": 0.971,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C6",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.951,
+   "iou": 0.959,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C5",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.924,
+   "iou": 0.923,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C13",
+   "class": "film_capacitor",
+   "status": "OK",
+   "conf": 0.995,
+   "iou": 0.979,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "VAR1",
+   "class": "varistor",
+   "status": "OK",
+   "conf": 0.982,
+   "iou": 0.958,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "L1",
+   "class": "inductor",
+   "status": "OK",
+   "conf": 0.976,
+   "iou": 0.975,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C3",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.971,
+   "iou": 0.968,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C10",
+   "class": "ceramic_capacitor",
+   "status": "OK",
+   "conf": 0.94,
+   "iou": 0.924,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C12",
+   "class": "electrolytic_cap",
+   "status": "OK",
+   "conf": 0.933,
+   "iou": 0.958,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "CN1",
+   "class": "connector",
+   "status": "OK",
+   "conf": 0.925,
+   "iou": 0.92,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "PWR1",
+   "class": "connector",
+   "status": "OK",
+   "conf": 0.947,
+   "iou": 0.969,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R4",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.864,
+   "iou": 0.942,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R3",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.945,
+   "iou": 0.894,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C11",
+   "class": "smd_capacitor",
+   "status": "OK",
+   "conf": 0.915,
+   "iou": 0.913,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R10",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.583,
+   "iou": 0.943,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R1",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.84,
+   "iou": 0.971,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D5",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.923,
+   "iou": 0.918,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "IC1",
+   "class": "ic8",
+   "status": "OK",
+   "conf": 0.931,
+   "iou": 0.933,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C8",
+   "class": "smd_capacitor",
+   "status": "OK",
+   "conf": 0.77,
+   "iou": 0.955,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "RSENSE",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.881,
+   "iou": 0.951,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D2",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.948,
+   "iou": 0.938,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D1",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.886,
+   "iou": 0.898,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D4",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.93,
+   "iou": 0.94,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D3",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.913,
+   "iou": 0.93,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D8",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.881,
+   "iou": 0.961,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R9",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.706,
+   "iou": 0.919,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C4",
+   "class": "smd_capacitor",
+   "status": "OK",
+   "conf": 0.781,
+   "iou": 0.929,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C7",
+   "class": "smd_capacitor",
+   "status": "OK",
+   "conf": 0.845,
+   "iou": 0.96,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "RFB2",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.884,
+   "iou": 0.945,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "RFB1",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.907,
+   "iou": 0.931,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R6",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.887,
+   "iou": 0.952,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D7",
+   "class": "diode",
+   "status": "OK",
+   "conf": 0.927,
+   "iou": 0.91,
+   "wrong_as": null
+  }
+ ],
+ "false_positives": []
+}

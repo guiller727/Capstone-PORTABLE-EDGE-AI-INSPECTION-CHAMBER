@@ -1,0 +1,15 @@
+# Test Program on a laptop/PC (Windows, Linux, macOS) - no camera/LED/GPIO packages.
+#   python -m venv venv && venv\Scripts\activate   (Windows)   or   source venv/bin/activate
+#   pip install -r requirements_pc.txt
+#   python test_program.py
+# tkinter comes with the python.org installer (Windows/macOS); on Linux: sudo apt install python3-tk
+# Keep ultralytics IDENTICAL to the version used for training/export.
+ultralytics==8.4.218
+ncnn
+opencv-python
+numpy
+scipy
+pillow
+pyyaml
+psutil
+pytest

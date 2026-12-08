@@ -1,0 +1,160 @@
+[
+ {
+  "side": "top",
+  "id": "JMP02",
+  "change": "ADDED: bare wire link between its two holes (x 589-600, y 248-385 canvas px = 1.1 x 13.7 mm), box follows the wire incl. both solder ends"
+ },
+ {
+  "side": "bottom",
+  "id": "R4",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   420,
+   24,
+   440,
+   70
+  ],
+  "new": [
+   420,
+   36,
+   440,
+   70
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "R3",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   471,
+   24,
+   491,
+   70
+  ],
+  "new": [
+   471,
+   36,
+   491,
+   70
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "C11",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   515,
+   38,
+   555,
+   56
+  ],
+  "new": [
+   531,
+   38,
+   555,
+   56
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "R1",
+  "change": "re-fitted to the chip incl. both end terminations",
+  "old": [
+   672,
+   122,
+   718,
+   142
+  ],
+  "new": [
+   677,
+   122,
+   725,
+   142
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "C8",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   634,
+   277,
+   650,
+   307
+  ],
+  "new": [
+   634,
+   282,
+   650,
+   305
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "R9",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   247,
+   342,
+   263,
+   372
+  ],
+  "new": [
+   247,
+   354,
+   263,
+   372
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "C7",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   523,
+   337,
+   563,
+   353
+  ],
+  "new": [
+   537,
+   337,
+   559,
+   353
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "RFB2",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   520,
+   365,
+   566,
+   381
+  ],
+  "new": [
+   534,
+   365,
+   556,
+   381
+  ]
+ },
+ {
+  "side": "bottom",
+  "id": "R6",
+  "change": "tightened (box included bare solder pad / lead)",
+  "old": [
+   523,
+   429,
+   563,
+   445
+  ],
+  "new": [
+   530,
+   429,
+   557,
+   445
+  ]
+ }
+]
