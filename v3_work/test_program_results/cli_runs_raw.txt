@@ -1,0 +1,122 @@
+=== pcbx_front_sideA.png pcbx_back_sideB.png
+
+VERDICT: FAIL   (20261207_081332_0001, 1.478 s)
+  FRONT - Side A: REVIEW  file=pcbx_front_sideA.png  rotation=0  holes=3/3
+  BACK - Side B: FAIL  file=pcbx_back_sideB.png  rotation=0  holes=4/4
+   - [FRONT - Side A] R10: 15 part(s) not checked by the model (ceramic_capacitor, connector, electrolytic_cap, film_capacitor, fuse, inductor, transformer, varistor)
+   - [FRONT - Side A] F1 not checked - model cannot detect 'fuse'
+   - [FRONT - Side A] L2 not checked - model cannot detect 'inductor'
+   - [FRONT - Side A] C2 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C1 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] T1 not checked - model cannot detect 'transformer'
+   - [FRONT - Side A] C6 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C5 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C13 not checked - model cannot detect 'film_capacitor'
+   - [FRONT - Side A] VAR1 not checked - model cannot detect 'varistor'
+   - [FRONT - Side A] L1 not checked - model cannot detect 'inductor'
+   - [FRONT - Side A] C3 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C10 not checked - model cannot detect 'ceramic_capacitor'
+   - [FRONT - Side A] C12 not checked - model cannot detect 'electrolytic_cap'
+   - ... 20 more
+  note: pcbx_front_sideA.png: image quality warning - over-exposed (2.8% saturated)
+  note: pcbx_front_sideA.png: board corners marked by hand
+  note: pcbx_back_sideB.png: board corners marked by hand
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_081332_0001
+{"timing": {"inference_ms_top": 97.1, "inference_ms_bottom": 108.4, "align_s": 1.168, "total_s": 1.478}}
+=== pcbx_back_sideB.png
+
+VERDICT: FAIL   (20261207_081338_0001, 0.309 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=pcbx_back_sideB.png  rotation=0  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] C11 missing
+   - [BACK - Side B] R10 missing
+   - [BACK - Side B] R1 uncertain (resistor 0.29)
+   - [BACK - Side B] D5 uncertain (ic8 0.47)
+   - [BACK - Side B] C8 uncertain (smd_capacitor 0.44)
+   - [BACK - Side B] RSENSE uncertain (resistor 0.33)
+   - [BACK - Side B] D2 uncertain (ic8 0.47)
+   - [BACK - Side B] D1 uncertain (ic8 0.46)
+   - [BACK - Side B] D4 uncertain (resistor 0.49)
+   - [BACK - Side B] D3 uncertain (ic8 0.29)
+   - [BACK - Side B] D8 uncertain (ic8 0.33)
+   - [BACK - Side B] R9 missing
+   - [BACK - Side B] C4 missing
+   - ... 5 more
+  note: pcbx_back_sideB.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_081338_0001
+{"timing": {"inference_ms_bottom": 97.3, "align_s": 0.141, "total_s": 0.309}}
+=== EDITED_back_R1_removed.png
+
+VERDICT: FAIL   (20261207_081342_0001, 0.744 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=EDITED_back_R1_removed.png  rotation=0  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] C11 missing
+   - [BACK - Side B] R10 missing
+   - [BACK - Side B] R1 missing
+   - [BACK - Side B] D5 uncertain (ic8 0.48)
+   - [BACK - Side B] C8 uncertain (smd_capacitor 0.45)
+   - [BACK - Side B] RSENSE uncertain (resistor 0.33)
+   - [BACK - Side B] D2 uncertain (ic8 0.47)
+   - [BACK - Side B] D1 uncertain (ic8 0.46)
+   - [BACK - Side B] D4 uncertain (resistor 0.49)
+   - [BACK - Side B] D3 uncertain (ic8 0.30)
+   - [BACK - Side B] D8 uncertain (ic8 0.34)
+   - [BACK - Side B] R9 missing
+   - [BACK - Side B] C4 missing
+   - ... 5 more
+  note: EDITED_back_R1_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_081342_0001
+{"timing": {"inference_ms_bottom": 106.0, "align_s": 0.573, "total_s": 0.744}}
+=== EDITED_back_IC1_removed.png
+
+VERDICT: FAIL   (20261207_081348_0001, 0.585 s)
+  FRONT - Side A: REVIEW  file=-  rotation=-  holes=-
+  BACK - Side B: FAIL  file=EDITED_back_IC1_removed.png  rotation=0  holes=4/4
+   - [FRONT - Side A] S2: side not captured
+   - [BACK - Side B] C11 missing
+   - [BACK - Side B] R10 missing
+   - [BACK - Side B] R1 uncertain (resistor 0.29)
+   - [BACK - Side B] D5 uncertain (ic8 0.42)
+   - [BACK - Side B] IC1 missing
+   - [BACK - Side B] C8 uncertain (smd_capacitor 0.37)
+   - [BACK - Side B] RSENSE uncertain (resistor 0.30)
+   - [BACK - Side B] D2 uncertain (ic8 0.48)
+   - [BACK - Side B] D1 uncertain (ic8 0.46)
+   - [BACK - Side B] D4 uncertain (resistor 0.46)
+   - [BACK - Side B] D3 uncertain (ic8 0.28)
+   - [BACK - Side B] D8 uncertain (ic8 0.32)
+   - [BACK - Side B] R9 missing
+   - ... 6 more
+  note: EDITED_back_IC1_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only BACK - Side B. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_081348_0001
+{"timing": {"inference_ms_bottom": 92.1, "align_s": 0.425, "total_s": 0.585}}
+=== EDITED_front_C3_removed.png
+
+VERDICT: REVIEW   (20261207_081352_0001, 0.299 s)
+  FRONT - Side A: REVIEW  file=EDITED_front_C3_removed.png  rotation=0  holes=3/3
+  BACK - Side B: REVIEW  file=-  rotation=-  holes=-
+   - [FRONT - Side A] R10: 15 part(s) not checked by the model (ceramic_capacitor, connector, electrolytic_cap, film_capacitor, fuse, inductor, transformer, varistor)
+   - [FRONT - Side A] F1 not checked - model cannot detect 'fuse'
+   - [FRONT - Side A] L2 not checked - model cannot detect 'inductor'
+   - [FRONT - Side A] C2 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C1 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] T1 not checked - model cannot detect 'transformer'
+   - [FRONT - Side A] C6 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C5 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C13 not checked - model cannot detect 'film_capacitor'
+   - [FRONT - Side A] VAR1 not checked - model cannot detect 'varistor'
+   - [FRONT - Side A] L1 not checked - model cannot detect 'inductor'
+   - [FRONT - Side A] C3 not checked - model cannot detect 'electrolytic_cap'
+   - [FRONT - Side A] C10 not checked - model cannot detect 'ceramic_capacitor'
+   - [FRONT - Side A] C12 not checked - model cannot detect 'electrolytic_cap'
+   - ... 3 more
+  note: EDITED_front_C3_removed.png: image quality warning - over-exposed (2.8% saturated)
+  note: EDITED_front_C3_removed.png: board corners marked by hand
+  note: Single-side test: the verdict covers only FRONT - Side A. The other side was not provided.
+  record: /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/logs/test_program/2026-12-07/20261207_081352_0001
+{"timing": {"inference_ms_top": 96.0, "align_s": 0.137, "total_s": 0.299}}

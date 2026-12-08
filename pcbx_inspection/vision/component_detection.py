@@ -46,7 +46,7 @@ class Detector:
     (same names, same order) to the profile's metadata.json."""
 
     def __init__(self, model_path: Path, imgsz, expected_classes=None,
-                 iou: float = 0.5, max_det: int = 300):
+                 iou: float = 0.5, max_det: int = 300, class_map: dict = None):
         model_path = Path(model_path)
         if not model_path.exists():
             raise ModelLoadError(f"Model not found: {model_path}. Copy the trained model into "
@@ -60,7 +60,22 @@ class Detector:
         self.imgsz = list(imgsz) if isinstance(imgsz, (list, tuple)) else int(imgsz)
         self.iou, self.max_det = iou, max_det
         self.names = self.model.names            # {id: name}
-        if expected_classes:
+        self.class_map = dict(class_map) if class_map else None
+        self.uncovered = set()                   # profile classes this model cannot detect
+        if self.class_map and expected_classes:
+            # V3: a general (e.g. public-dataset) model whose class names differ from
+            # the profile. Every model class must be listed (strict, so a wrong model
+            # is still refused); a value of null drops that class.
+            got = [self.names[i] for i in sorted(self.names)]
+            unlisted = [n for n in got if n not in self.class_map]
+            bad = [v for v in self.class_map.values() if v is not None and v not in expected_classes]
+            if unlisted or bad:
+                raise ModelLoadError(
+                    f"class_map does not fit: model classes not in class_map {unlisted}; "
+                    f"class_map targets not in profile classes {bad} (metadata.json).")
+            produced = {v for v in self.class_map.values() if v is not None}
+            self.uncovered = set(expected_classes) - produced
+        elif expected_classes:
             got = [self.names[i] for i in sorted(self.names)]
             if got != list(expected_classes):
                 raise ModelLoadError(f"Model classes {got} differ from profile classes "
@@ -85,6 +100,11 @@ class Detector:
             cls = res.boxes.cls.cpu().numpy().astype(int)
             cf = res.boxes.conf.cpu().numpy()
             for (x1, y1, x2, y2), c, p in zip(xyxy, cls, cf):
-                out.append(Detection(self.names[int(c)], float(p), float(x1), float(y1),
+                name = self.names[int(c)]
+                if self.class_map is not None:
+                    name = self.class_map.get(name)
+                    if name is None:
+                        continue
+                out.append(Detection(name, float(p), float(x1), float(y1),
                                      float(x2), float(y2)))
         return out

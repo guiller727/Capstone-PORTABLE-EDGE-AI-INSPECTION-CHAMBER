@@ -91,3 +91,15 @@ boards, then follow `docs/D_Testing_and_Validation.md`.
 
 A second PCB type = a second profile folder with its own metadata, models,
 golden reference and markers; select it in Settings.
+
+
+## 8. V3: a model whose classes differ from the profile (`class_map`)
+
+A general model, such as the public-data YOLO26n in `models/pcb_x_public_demo`, has class names that differ from
+the profile. Add a `class_map` under `sides.<side>.model` in `metadata.json`:
+- list **every** model class;
+- map each one to a profile class, or to `null` to ignore it.
+
+Profile classes that no model class maps to are reported **NOT_CHECKED** (rule R10 → REVIEW, never FAIL).
+`tools/check_profile.py` prints which classes are not covered. Models trained on your own labels with the profile's
+class names need no class_map. Full details: `V3_DATASETS_MODEL_AND_TEST_PROGRAM.md` §6.

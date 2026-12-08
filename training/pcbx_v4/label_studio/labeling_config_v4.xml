@@ -1,0 +1,18 @@
+<View>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="resistor" background="#e53935"/>
+    <Label value="smd_capacitor" background="#fb8c00"/>
+    <Label value="diode" background="#fdd835"/>
+    <Label value="ic8" background="#43a047"/>
+    <Label value="electrolytic_cap" background="#1e88e5"/>
+    <Label value="film_capacitor" background="#8e24aa"/>
+    <Label value="ceramic_capacitor" background="#00acc1"/>
+    <Label value="varistor" background="#6d4c41"/>
+    <Label value="fuse" background="#d81b60"/>
+    <Label value="inductor" background="#7cb342"/>
+    <Label value="transformer" background="#3949ab"/>
+    <Label value="connector" background="#546e7a"/>
+  </RectangleLabels>
+  <TextArea name="refdes" toName="image" perRegion="true" placeholder="reference designator, e.g. R1" maxSubmissions="1"/>
+</View>

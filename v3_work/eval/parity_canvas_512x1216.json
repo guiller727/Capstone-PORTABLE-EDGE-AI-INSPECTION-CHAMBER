@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "images": 22,
+    "pt_boxes": 32,
+    "ncnn_boxes": 31,
+    "matched": 29,
+    "match_rate_vs_pt": 0.9062,
+    "max_conf_diff": 0.1131,
+    "pt_ms_per_image_this_machine": 68.0,
+    "ncnn_ms_per_image_this_machine": 108.8,
+    "imgsz": [
+      512,
+      1216
+    ],
+    "conf": 0.25
+  },
+  "images": [
+    {
+      "image": "top_canvas.jpg",
+      "pt_boxes": 2,
+      "ncnn_boxes": 2,
+      "matched": 2,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "bottom_canvas.jpg",
+      "pt_boxes": 8,
+      "ncnn_boxes": 8,
+      "matched": 8,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "IMG_20260529_163058_t00.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163058_t03.jpg",
+      "pt_boxes": 1,
+      "ncnn_boxes": 1,
+      "matched": 1,
+      "mean_iou": 0.9912,
+      "max_conf_diff": 0.0655
+    },
+    {
+      "image": "IMG_20260529_163058_t04.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163058_t08.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163058_t10.jpg",
+      "pt_boxes": 4,
+      "ncnn_boxes": 6,
+      "matched": 4,
+      "mean_iou": 0.9793,
+      "max_conf_diff": 0.1061
+    },
+    {
+      "image": "IMG_20260529_163058_t12.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163058_t16.jpg",
+      "pt_boxes": 4,
+      "ncnn_boxes": 3,
+      "matched": 3,
+      "mean_iou": 0.9417,
+      "max_conf_diff": 0.0886
+    },
+    {
+      "image": "IMG_20260529_163058_t17.jpg",
+      "pt_boxes": 6,
+      "ncnn_boxes": 6,
+      "matched": 6,
+      "mean_iou": 0.9841,
+      "max_conf_diff": 0.1131
+    },
+    {
+      "image": "IMG_20260529_163058_t20.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163058_t23.jpg",
+      "pt_boxes": 3,
+      "ncnn_boxes": 3,
+      "matched": 3,
+      "mean_iou": 0.9715,
+      "max_conf_diff": 0.0617
+    },
+    {
+      "image": "IMG_20260529_163058_t24.jpg",
+      "pt_boxes": 4,
+      "ncnn_boxes": 2,
+      "matched": 2,
+      "mean_iou": 0.9765,
+      "max_conf_diff": 0.0597
+    },
+    {
+      "image": "IMG_20260529_163112_t00.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t04.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t08.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t12.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t16.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t20.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_163112_t24.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_164422_t00.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    },
+    {
+      "image": "IMG_20260529_164422_t04.jpg",
+      "pt_boxes": 0,
+      "ncnn_boxes": 0,
+      "matched": 0,
+      "mean_iou": null,
+      "max_conf_diff": null
+    }
+  ]
+}

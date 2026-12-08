@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "images": 10,
+    "pt_boxes": 146,
+    "ncnn_boxes": 146,
+    "matched": 146,
+    "match_rate_vs_pt": 1.0,
+    "max_conf_diff": 0,
+    "pt_ms_per_image_this_machine": 136.1,
+    "ncnn_ms_per_image_this_machine": 115.1,
+    "imgsz": [
+      512,
+      1216
+    ],
+    "conf": 0.1
+  },
+  "images": [
+    {
+      "image": "EDITED_back_IC1_removed.png",
+      "pt_boxes": 20,
+      "ncnn_boxes": 20,
+      "matched": 20,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "EDITED_back_IC1_removed_rot180.png",
+      "pt_boxes": 21,
+      "ncnn_boxes": 21,
+      "matched": 21,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "EDITED_back_R1_removed.png",
+      "pt_boxes": 20,
+      "ncnn_boxes": 20,
+      "matched": 20,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "EDITED_back_R1_removed_rot180.png",
+      "pt_boxes": 21,
+      "ncnn_boxes": 21,
+      "matched": 21,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "EDITED_front_C3_removed.png",
+      "pt_boxes": 4,
+      "ncnn_boxes": 4,
+      "matched": 4,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "EDITED_front_C3_removed_rot180.png",
+      "pt_boxes": 7,
+      "ncnn_boxes": 7,
+      "matched": 7,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "pcbx_back_sideB.png",
+      "pt_boxes": 20,
+      "ncnn_boxes": 20,
+      "matched": 20,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "pcbx_back_sideB_rot180.png",
+      "pt_boxes": 22,
+      "ncnn_boxes": 22,
+      "matched": 22,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "pcbx_front_sideA.png",
+      "pt_boxes": 4,
+      "ncnn_boxes": 4,
+      "matched": 4,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    },
+    {
+      "image": "pcbx_front_sideA_rot180.png",
+      "pt_boxes": 7,
+      "ncnn_boxes": 7,
+      "matched": 7,
+      "mean_iou": 1.0,
+      "max_conf_diff": 0.0
+    }
+  ]
+}

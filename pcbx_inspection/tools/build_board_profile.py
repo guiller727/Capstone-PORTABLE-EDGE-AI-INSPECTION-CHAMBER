@@ -104,6 +104,9 @@ def main():
     ap.add_argument("--clear-markers", action="store_true")
     ap.add_argument("--min-markers", type=int, default=1)
     ap.add_argument("--save-fixed-homography", action="store_true")
+    ap.add_argument("--corners", type=float, nargs=8, metavar="XY",
+                    help="V3: board corners x1 y1 ... x4 y4 in the image (any order) when the "
+                         "outline is not found automatically, e.g. a phone photo")
     args = ap.parse_args()
 
     prof = Profile(C.MODELS_DIR, args.profile)
@@ -120,7 +123,12 @@ def main():
     und = Undistorter(cal_path)
     base = BoardAligner(args.camera, geo, {}, C.ALIGN, und)
     img = und.apply(raw)
-    H, corners, how = base.coarse_homography(img)
+    if args.corners:
+        from vision.board_alignment import order_corners
+        q = order_corners(np.float32(args.corners).reshape(4, 2))
+        H, corners, how = cv2.getPerspectiveTransform(q, geo.board_corners_px()), q.tolist(), "manual"
+    else:
+        H, corners, how = base.coarse_homography(img)
     if H is None:
         sys.exit(f"Board outline not found ({how}). Improve contrast between the board and the "
                  "tray nest (matte black nest recommended) or check ALIGN outline_* settings.")

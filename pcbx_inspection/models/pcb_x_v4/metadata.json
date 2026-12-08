@@ -1,0 +1,96 @@
+{
+  "schema_version": 2,
+  "profile": "pcb_x_v4",
+  "board_name": "PCB X",
+  "description": "V4 PILOT - PCB X profile with the PCB X-specific 12-class YOLO26n (one model, used for both sides through a per-side class_map). Trained on ONE photo per side plus public SMD data; see docs/V4_PCBX_DATASET_AND_RETRAINING.md for what is and is not validated.",
+  "board_size_mm": [
+    115.0,
+    45.0
+  ],
+  "canvas": {
+    "px_per_mm": 10.0,
+    "margin_mm": 2.5
+  },
+  "files": {
+    "golden_reference": "golden_reference.json",
+    "board_profile": "board_profile.json"
+  },
+  "sides": {
+    "top": {
+      "label": "FRONT - Side A",
+      "classes": [
+        "electrolytic_cap",
+        "film_capacitor",
+        "ceramic_capacitor",
+        "varistor",
+        "fuse",
+        "inductor",
+        "transformer",
+        "connector"
+      ],
+      "model": {
+        "ncnn": "top/best_ncnn_model",
+        "pt": "top/best.pt",
+        "imgsz": [
+          512,
+          1216
+        ],
+        "pt_imgsz": 1216,
+        "class_map": {
+          "resistor": null,
+          "smd_capacitor": null,
+          "diode": null,
+          "ic8": null,
+          "electrolytic_cap": "electrolytic_cap",
+          "film_capacitor": "film_capacitor",
+          "ceramic_capacitor": "ceramic_capacitor",
+          "varistor": "varistor",
+          "fuse": "fuse",
+          "inductor": "inductor",
+          "transformer": "transformer",
+          "connector": "connector"
+        }
+      }
+    },
+    "bottom": {
+      "label": "BACK - Side B",
+      "classes": [
+        "resistor",
+        "smd_capacitor",
+        "diode",
+        "ic8"
+      ],
+      "model": {
+        "ncnn": "bottom/best_ncnn_model",
+        "pt": "bottom/best.pt",
+        "imgsz": [
+          512,
+          1216
+        ],
+        "pt_imgsz": 1216,
+        "class_map": {
+          "resistor": "resistor",
+          "smd_capacitor": "smd_capacitor",
+          "diode": "diode",
+          "ic8": "ic8",
+          "electrolytic_cap": null,
+          "film_capacitor": null,
+          "ceramic_capacitor": null,
+          "varistor": null,
+          "fuse": null,
+          "inductor": null,
+          "transformer": null,
+          "connector": null
+        }
+      }
+    }
+  },
+  "training": {
+    "ultralytics": "8.4.218",
+    "base_model": "V3 pcbgen_yolo26n best.pt (transfer), freeze=10",
+    "trained_on": "2026-12-07, CPU, 25 epochs, imgsz 640, batch 8",
+    "dataset": "PCB X annotations (1 photo per side, 36 parts, 90 augmented crops each) + 300 public SMD tiles (CC BY 4.0) - training/pcbx_v4/build_v4_dataset.py --fold all",
+    "validation": "2-fold spatial hold-out on PCB X (v4_work/eval/crossval_summary.txt); public test split v4_work/eval/v4_public_test.json",
+    "export": "NCNN FP32 [512,1216]; raw-output diff vs PyTorch: box <=0.004 px, score <=6e-6"
+  }
+}

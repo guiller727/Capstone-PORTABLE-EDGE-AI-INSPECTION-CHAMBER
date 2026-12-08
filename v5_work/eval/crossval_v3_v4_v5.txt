@@ -1,0 +1,23 @@
+2-fold spatial hold-out on the V5 annotations (37 PCB X parts incl. JMP02); each part tested once by a model that never saw it.
+V4/V5 fold models start from leak-free weights (V3 public model / V4 model of the same fold). det = same class, IoU>=0.5, conf>=0.25; OK = conf>=0.5
+
+Side A (front): V3 det 0/16 (OK 0, wrong 3)  V4 det 5/16 (OK 4, wrong 1)  V5 det 5/16 (OK 4, wrong 2)
+
+Side B (back): V3 det 4/21 (OK 3, wrong 5)  V4 det 11/21 (OK 9, wrong 2)  V5 det 12/21 (OK 8, wrong 2)
+
+ALL: V3 4/37 (OK 3)  V4 16/37 (OK 13)  V5 17/37 (OK 12)
+
+class              n   V3 det(OK)  V4 det(OK)  V5 det(OK)
+ceramic_capacitor   1   0 ( 0)      0 ( 0)      0 ( 0)   
+connector           2   0 ( 0)      1 ( 1)      1 ( 1)   
+diode               7   0 ( 0)      6 ( 5)      6 ( 5)   
+electrolytic_cap    6   0 ( 0)      4 ( 3)      4 ( 3)   
+film_capacitor      1   0 ( 0)      0 ( 0)      0 ( 0)   
+fuse                1   0 ( 0)      0 ( 0)      0 ( 0)   
+ic8                 1   1 ( 1)      0 ( 0)      0 ( 0)   
+inductor            2   0 ( 0)      0 ( 0)      0 ( 0)   
+jumper              1   0 ( 0)      0 ( 0)      0 ( 0)   
+resistor            9   3 ( 2)      5 ( 4)      4 ( 2)   
+smd_capacitor       4   0 ( 0)      0 ( 0)      2 ( 1)   
+transformer         1   0 ( 0)      0 ( 0)      0 ( 0)   
+varistor            1   0 ( 0)      0 ( 0)      0 ( 0)   

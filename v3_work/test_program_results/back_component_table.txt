@@ -1,0 +1,26 @@
+['side', 'verdict', 'components', 'extras', 'flags', 'camera', 'inspected', 'counts']
+part     good photo             R1 removed             IC1 removed           
+R4       OK                     OK                     OK                    
+R3       OK                     OK                     OK                    
+C11      MISSING                MISSING                MISSING               
+R10      MISSING                MISSING                MISSING               
+R1       UNCERTAIN              MISSING                UNCERTAIN             
+D5       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+IC1      OK                     OK                     MISSING               
+C8       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+RSENSE   UNCERTAIN              UNCERTAIN              UNCERTAIN             
+D2       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+D1       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+D4       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+D3       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+D8       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+R9       MISSING                MISSING                MISSING               
+C4       MISSING                MISSING                MISSING               
+C7       MISSING                MISSING                MISSING               
+RFB2     MISSING                MISSING                MISSING               
+RFB1     UNCERTAIN              UNCERTAIN              UNCERTAIN             
+R6       MISSING                MISSING                MISSING               
+D7       UNCERTAIN              UNCERTAIN              UNCERTAIN             
+good FAIL {'OK': 3, 'MISSING': 7, 'UNCERTAIN': 11}
+R1_removed FAIL {'OK': 3, 'MISSING': 8, 'UNCERTAIN': 10}
+IC1_removed FAIL {'OK': 2, 'MISSING': 8, 'UNCERTAIN': 11}

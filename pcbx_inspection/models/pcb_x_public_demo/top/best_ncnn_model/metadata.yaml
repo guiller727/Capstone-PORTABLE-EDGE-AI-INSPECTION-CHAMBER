@@ -1,0 +1,26 @@
+description: Ultralytics YOLO26n model trained on /home/claude/v3/datasets/public_std/data.yaml
+author: Ultralytics
+date: "2026-12-07T08:10:21.932573+08:00"
+version: "8.4.218"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 512
+- 1216
+names:
+  0: resistor
+  1: capacitor
+  2: diode
+  3: led
+  4: ic
+  5: connector
+  6: switch
+  7: crystal
+args:
+  quantize: null
+channels: 3
+end2end: false

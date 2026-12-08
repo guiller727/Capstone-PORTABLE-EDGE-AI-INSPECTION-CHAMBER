@@ -1,0 +1,90 @@
+{
+  "schema_version": 2,
+  "profile": "pcb_x_public_demo",
+  "board_name": "PCB X",
+  "description": "DEMO ONLY - PCB X profile built from two phone photos, using a public-dataset model through a class_map. For testing the Test Program and the model integration; NOT for production decisions. Production uses models/pcb_x with models trained on your own chamber images.",
+  "board_size_mm": [
+    115.0,
+    45.0
+  ],
+  "canvas": {
+    "px_per_mm": 10.0,
+    "margin_mm": 2.5
+  },
+  "files": {
+    "golden_reference": "golden_reference.json",
+    "board_profile": "board_profile.json"
+  },
+  "sides": {
+    "top": {
+      "label": "FRONT - Side A",
+      "classes": [
+        "electrolytic_cap",
+        "film_capacitor",
+        "ceramic_capacitor",
+        "varistor",
+        "fuse",
+        "inductor",
+        "transformer",
+        "connector"
+      ],
+      "model": {
+        "ncnn": "top/best_ncnn_model",
+        "pt": "top/best.pt",
+        "imgsz": [
+          512,
+          1216
+        ],
+        "pt_imgsz": 1216,
+        "class_map": {
+          "resistor": null,
+          "capacitor": null,
+          "diode": null,
+          "led": null,
+          "ic": null,
+          "connector": null,
+          "switch": null,
+          "crystal": null
+        },
+        "_class_map_note": "All null on purpose: on the real PCB X front photo this public model found 0 of 8 parts it could in principle map (capacitor->electrolytic_cap, connector->connector). Mapping them would cause false FAILs, so every front part is reported NOT_CHECKED (REVIEW). Train a front model on your own chamber images."
+      }
+    },
+    "bottom": {
+      "label": "BACK - Side B",
+      "classes": [
+        "resistor",
+        "smd_capacitor",
+        "diode",
+        "ic8"
+      ],
+      "model": {
+        "ncnn": "bottom/best_ncnn_model",
+        "pt": "bottom/best.pt",
+        "imgsz": [
+          512,
+          1216
+        ],
+        "pt_imgsz": 1216,
+        "class_map": {
+          "resistor": "resistor",
+          "capacitor": "smd_capacitor",
+          "diode": "diode",
+          "led": null,
+          "ic": "ic8",
+          "connector": null,
+          "switch": null,
+          "crystal": null
+        }
+      }
+    }
+  },
+  "training": {
+    "ultralytics": "8.4.218",
+    "base_model": "yolo26n.pt (COCO), freeze=10",
+    "trained_on": "2026-12-06, CPU, 12 epochs, imgsz 640, batch 8",
+    "dataset": "wangshnegqi/pcb-component-detection-dataset-yolo (CC BY 4.0), standardized to 8 classes, tiled 640 (training/public_data/prepare_public_dataset.py)",
+    "metrics_test_split": "P 0.730 R 0.554 mAP50 0.614 mAP50-95 0.337 (11 photos / 67 tiles; v3_work/eval/eval_ours_yolo26n_test.json)",
+    "export": "NCNN FP32, imgsz [512,1216]; raw outputs vs PyTorch: box diff <= 0.006 px, score diff <= 6e-6",
+    "notes": "Public-data model used through class_map (V3). Not trained on PCB X."
+  }
+}

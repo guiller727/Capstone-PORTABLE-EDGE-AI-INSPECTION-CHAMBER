@@ -1,0 +1,4 @@
+split  photos  tiles  boxes-per-class
+train     106    715  {'connector': 302, 'ic': 649, 'crystal': 43, 'capacitor': 1500, 'switch': 59, 'led': 92, 'resistor': 1047, 'diode': 66}
+val        13    142  {'connector': 17, 'switch': 6, 'ic': 31, 'led': 17, 'capacitor': 52, 'crystal': 4, 'resistor': 55, 'diode': 3}
+test       11     67  {'capacitor': 159, 'switch': 8, 'connector': 36, 'ic': 51, 'crystal': 7, 'led': 7, 'resistor': 119, 'diode': 2}

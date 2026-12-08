@@ -1,0 +1,3 @@
+49316aef5e9410dddeea77393d62f808b8ecd6ce9bbacddb4d2d27328b99ef39  weights/v4_foldA_last.pt
+eb8dfdf842c7ca9224dd0b55d4ba6a5255bbc959e41e3fca12e570a8126937da  weights/v4_foldB_last.pt
+8031aed17547ae0006fd6b044509a990c24e7f6091518161cd0bafe0256d8288  weights/v4_pcbx_yolo26n.pt

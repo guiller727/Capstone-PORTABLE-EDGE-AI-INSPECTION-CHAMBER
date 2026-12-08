@@ -142,7 +142,8 @@ class InspectionSystem:
             try:
                 path, fmt, imgsz = self.profile.model_info(side, C.PREFER_NCNN)
                 progress(f"Loading {C.SIDE_LABELS[side]} model ({fmt})...")
-                det = Detector(path, imgsz, self.profile.classes(side), C.YOLO_IOU, C.YOLO_MAX_DET)
+                det = Detector(path, imgsz, self.profile.classes(side), C.YOLO_IOU, C.YOLO_MAX_DET,
+                               class_map=self.profile.class_map(side))
                 det.format = fmt
                 det.warmup((self.canvas.h, self.canvas.w, 3))
                 self.detectors[side] = det
@@ -259,6 +260,9 @@ class InspectionSystem:
         ms = (time.perf_counter() - t0) * 1000
         observed = detections_to_mm(dets, self.canvas.ppm, self.canvas.m)
         comps = resolved_components(self.golden["sides"].get(side, {}))
+        uncovered = getattr(det, "uncovered", set())
+        unchecked = [c for c in comps if c["class"] in uncovered]
+        comps = [c for c in comps if c["class"] not in uncovered]
         matches = hungarian_match(comps, observed, gate_factor=C.MATCH["gate_factor"],
                                   gate_min_mm=C.MATCH["gate_min_mm"],
                                   class_penalty=C.MATCH["class_penalty"])
@@ -266,6 +270,8 @@ class InspectionSystem:
                               C.EXTRA_IS_FAIL,
                               a.align.status if C.ALIGN["review_if_coarse"] else "ok",
                               camera=a.camera)
+        if unchecked:
+            de.add_not_checked(sr, unchecked)
         return sr, canvas, round(ms, 1)
 
     @staticmethod

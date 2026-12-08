@@ -9,6 +9,24 @@ markings, automatic orientation correction, a PCB profile folder for trained
 models, and tolerance editing in the GUI. What changed and why:
 `docs/01_V2_Evaluation_and_Changes.md` and `CHANGELOG.md`.
 
+**V3 additions** (`docs/V3_DATASETS_MODEL_AND_TEST_PROGRAM.md`): public PCB
+dataset research and a trained YOLO26n (8 standard classes, test mAP50 0.614),
+NCNN export verified against PyTorch, `class_map` integration with a safe
+NOT_CHECKED → REVIEW rule, and a separate **Test Program**
+(`pcbx_inspection/test_program.py`) that inspects image files with the same
+pipeline. Public data alone is **not** accurate enough on PCB X (see §5 of that
+document) - your own labeled chamber images are still required.
+
+**V4** (`docs/V4_PCBX_DATASET_AND_RETRAINING.md`): PCB X-specific 12-class
+YOLO26n trained on annotated PCB X images + public SMD data, installed as profile
+`pcb_x_v4` (NCNN). On held-out PCB X parts it detects 14/36 vs 4/36 for V3; more
+real PCB X captures are still required (`docs/V4_PCBX_IMAGE_CAPTURE_PLAN.md`).
+
+**V5** (`docs/V5_PCBX_JMP02_AND_MODEL_IMPROVEMENT.md`): JMP02 jumper added as a
+13th class and checked on Side A (profile `pcb_x_v5`, now the Test Program default;
+V4 kept as backup). Held-out PCB X detection is on par with V4 (17/37 vs 16/37);
+real captures of more boards are needed (`docs/V5_PCBX_IMAGE_CAPTURE_AND_ANNOTATION_GUIDE.md`).
+
 **Final prototype configuration:** Raspberry Pi 5 (4 GB) · **2 × Camera Module 3
 Standard** — lower camera on CAM0, upper camera on CAM1 · 2 × WS2812B strips on
 one SPI data line through a 74AHCT125 level shifter · 7″ HDMI touchscreen ·
@@ -48,6 +66,7 @@ python -m pytest -q tests             # simulated tests (39 + GUI test on a desk
 python tools/test_cameras.py --list   # two imx708 cameras?
 python tools/check_profile.py         # what is still missing (markers, golden, models)
 ./run_pcbx.sh                         # the appliance (shows NOT READY + the list until set up)
+./run_test_program.sh                 # V3: Test Program - inspect image files (no cameras needed)
 ```
 Set-up order: hardware (`docs/A_Hardware.md`) → cameras/LEDs/calibration →
 identification markers and holes (`docs/PCB_IDENTIFICATION_AND_ORIENTATION.md`)

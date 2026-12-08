@@ -1,0 +1,30 @@
+description: Ultralytics YOLO26n model trained on /home/claude/v4/datasets/foldall/data.yaml
+author: Ultralytics
+date: "2026-12-07T11:05:54.504934+08:00"
+version: "8.4.218"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+head: Detect
+batch: 1
+imgsz:
+- 512
+- 1216
+names:
+  0: resistor
+  1: smd_capacitor
+  2: diode
+  3: ic8
+  4: electrolytic_cap
+  5: film_capacitor
+  6: ceramic_capacitor
+  7: varistor
+  8: fuse
+  9: inductor
+  10: transformer
+  11: connector
+args:
+  quantize: null
+channels: 3
+end2end: false

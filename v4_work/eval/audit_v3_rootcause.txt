@@ -1,0 +1,49 @@
+Loading /home/claude/v3/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER-main/pcbx_inspection/models/pcb_x_public_demo/bottom/best_ncnn_model for NCNN inference...
+
+== bottom: 48 raw detections at conf>=0.01
+part    class              | best SAME-class det (conf, dist mm) | best ANY-class det within 3 mm
+R4      resistor           |    0.38, 1.0 | resistor 0.38 1.0
+R3      resistor           |    0.43, 1.3 | resistor 0.43 1.3
+C11     smd_capacitor      |            - | -
+R10     resistor           |            - | capacitor 0.02 0.4
+R1      resistor           |    0.43, 0.6 | resistor 0.43 0.6
+D5      diode              |            - | ic 0.11 2.0
+IC1     ic8                |    0.73, 1.5 | ic 0.73 1.5
+C8      smd_capacitor      |    0.26, 0.1 | capacitor 0.26 0.1
+RSENSE  resistor           |    0.46, 1.4 | resistor 0.46 1.4
+D2      diode              |            - | resistor 0.11 0.1
+D1      diode              |            - | ic 0.24 0.6
+D4      diode              |            - | resistor 0.24 0.4
+D3      diode              |            - | ic 0.29 1.1
+D8      diode              |            - | ic 0.15 1.2
+R9      resistor           |    0.02, 1.6 | resistor 0.02 1.6
+C4      smd_capacitor      |    0.02, 0.3 | capacitor 0.02 0.3
+C7      smd_capacitor      |    0.06, 0.8 | capacitor 0.06 0.8
+RFB2    resistor           |    0.01, 0.9 | capacitor 0.06 2.9
+RFB1    resistor           |    0.23, 0.7 | resistor 0.23 0.7
+R6      resistor           |    0.23, 2.6 | resistor 0.23 2.6
+D7      diode              |            - | capacitor 0.25 0.3
+  detected, low conf (0.25-0.5) -> UNCERTAIN: 5 ['R4', 'R3', 'R1', 'C8', 'RSENSE']
+  no detection at all: 1 ['C11']
+  detected as WRONG class: 8 ['R10', 'D5', 'D2', 'D1', 'D4', 'D3', 'D8', 'D7']
+  detected (conf>=0.5): 1 ['IC1']
+  only very low conf (<0.25) -> MISSING: 6 ['R9', 'C4', 'C7', 'RFB2', 'RFB1', 'R6']
+
+== top: 52 raw detections at conf>=0.01
+part    class              | best SAME-class det (conf, dist mm) | best ANY-class det within 3 mm
+F1      fuse               |            - | -
+L2      inductor           |            - | -
+C2      electrolytic_cap   |            - | capacitor 0.02 0.7
+C1      electrolytic_cap   |            - | capacitor 0.01 1.2
+T1      transformer        |            - | -
+C6      electrolytic_cap   |            - | capacitor 0.02 1.8
+C5      electrolytic_cap   |            - | -
+C13     film_capacitor     |            - | switch 0.91 0.5
+VAR1    varistor           |            - | -
+L1      inductor           |            - | connector 0.17 0.3
+C3      electrolytic_cap   |            - | capacitor 0.02 0.9
+C10     ceramic_capacitor  |            - | -
+C12     electrolytic_cap   |            - | -
+CN1     connector          |            - | -
+PWR1    connector          |            - | connector 0.05 0.7
+  class not covered by model: 15 ['F1', 'L2', 'C2', 'C1', 'T1', 'C6', 'C5', 'C13', 'VAR1', 'L1', 'C3', 'C10', 'C12', 'CN1', 'PWR1']

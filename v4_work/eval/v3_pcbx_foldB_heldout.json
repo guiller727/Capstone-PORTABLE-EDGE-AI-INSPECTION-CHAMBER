@@ -1,0 +1,338 @@
+{
+ "model": "v3_work/weights/best.pt",
+ "fold": "B",
+ "region": "heldout",
+ "imgsz": [
+  512,
+  1216
+ ],
+ "components": 23,
+ "summary": {
+  "n": 23,
+  "OK": 2,
+  "UNCERTAIN": 1,
+  "WRONG": 5,
+  "MISSED": 15
+ },
+ "coverage_conf>=0.25": 0.13,
+ "coverage_conf>=0.5": 0.087,
+ "false_positives_conf>=0.25": 1,
+ "ms_per_canvas_this_machine": 782.7,
+ "per_class": {
+  "fuse": {
+   "n": 1,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 1
+  },
+  "inductor": {
+   "n": 2,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 1,
+   "MISSED": 1
+  },
+  "electrolytic_cap": {
+   "n": 3,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 3
+  },
+  "film_capacitor": {
+   "n": 1,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 1,
+   "MISSED": 0
+  },
+  "varistor": {
+   "n": 1,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 1
+  },
+  "connector": {
+   "n": 1,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 1
+  },
+  "resistor": {
+   "n": 7,
+   "OK": 1,
+   "UNCERTAIN": 1,
+   "WRONG": 0,
+   "MISSED": 5
+  },
+  "smd_capacitor": {
+   "n": 3,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 3
+  },
+  "diode": {
+   "n": 3,
+   "OK": 0,
+   "UNCERTAIN": 0,
+   "WRONG": 3,
+   "MISSED": 0
+  },
+  "ic8": {
+   "n": 1,
+   "OK": 1,
+   "UNCERTAIN": 0,
+   "WRONG": 0,
+   "MISSED": 0
+  }
+ },
+ "components_detail": [
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "F1",
+   "class": "fuse",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "L2",
+   "class": "inductor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C2",
+   "class": "electrolytic_cap",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C1",
+   "class": "electrolytic_cap",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C13",
+   "class": "film_capacitor",
+   "status": "WRONG",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "VAR1",
+   "class": "varistor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "L1",
+   "class": "inductor",
+   "status": "WRONG",
+   "conf": null,
+   "iou": null,
+   "wrong_as": "connector"
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "C3",
+   "class": "electrolytic_cap",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "side": "top",
+   "id": "PWR1",
+   "class": "connector",
+   "status": "MISSED",
+   "conf": 0.088,
+   "iou": 0.836,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R4",
+   "class": "resistor",
+   "status": "OK",
+   "conf": 0.542,
+   "iou": 0.556,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R3",
+   "class": "resistor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C11",
+   "class": "smd_capacitor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R10",
+   "class": "resistor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D5",
+   "class": "diode",
+   "status": "WRONG",
+   "conf": null,
+   "iou": null,
+   "wrong_as": "ic8"
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "IC1",
+   "class": "ic8",
+   "status": "OK",
+   "conf": 0.743,
+   "iou": 0.68,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D8",
+   "class": "diode",
+   "status": "WRONG",
+   "conf": null,
+   "iou": null,
+   "wrong_as": "ic8"
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R9",
+   "class": "resistor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C4",
+   "class": "smd_capacitor",
+   "status": "MISSED",
+   "conf": 0.108,
+   "iou": 0.648,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "C7",
+   "class": "smd_capacitor",
+   "status": "MISSED",
+   "conf": 0.046,
+   "iou": 0.693,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "RFB2",
+   "class": "resistor",
+   "status": "MISSED",
+   "conf": null,
+   "iou": null,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "RFB1",
+   "class": "resistor",
+   "status": "UNCERTAIN",
+   "conf": 0.255,
+   "iou": 0.537,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "R6",
+   "class": "resistor",
+   "status": "MISSED",
+   "conf": 0.019,
+   "iou": 0.584,
+   "wrong_as": null
+  },
+  {
+   "image": "canvas_images/pcbx_B_001_bottom.png",
+   "side": "bottom",
+   "id": "D7",
+   "class": "diode",
+   "status": "WRONG",
+   "conf": null,
+   "iou": null,
+   "wrong_as": "smd_capacitor"
+  }
+ ],
+ "false_positives": [
+  {
+   "image": "canvas_images/pcbx_A_001_top.png",
+   "class": "connector",
+   "conf": 0.491,
+   "box": [
+    355,
+    345,
+    474,
+    498
+   ]
+  }
+ ]
+}

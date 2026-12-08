@@ -33,6 +33,13 @@ def _label(img, text, org, color):
 def draw_side(canvas, side_result, ppm, margin_mm):
     img = canvas.copy()
     for c in side_result.components:
+        if c.status == "NOT_CHECKED":
+            w, h = (c.ref_w_mm or 2.0) * ppm, (c.ref_h_mm or 2.0) * ppm
+            cx, cy = (c.ref_x_mm + margin_mm) * ppm, (c.ref_y_mm + margin_mm) * ppm
+            p1, p2 = (cx - w / 2, cy - h / 2), (cx + w / 2, cy + h / 2)
+            _dashed_rect(img, p1, p2, (170, 170, 170))
+            _label(img, f"{c.id} not checked", (p1[0], p1[1] - 4), (200, 200, 200))
+            continue
         if c.status in ("MISSING", "MISSING_OPTIONAL"):
             col = RED if c.status == "MISSING" else ORANGE
             w = (c.ref_w_mm or 2.0) * ppm
