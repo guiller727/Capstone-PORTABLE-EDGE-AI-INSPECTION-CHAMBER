@@ -141,7 +141,8 @@ def add_public(public_dir, out, split, limit, rng, stats):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--annotations", default=str(HERE / "annotations" / "pcbx_annotations.json"))
-    ap.add_argument("--public", default="/home/claude/v3/datasets/public_std")
+    ap.add_argument("--public", default=str(HERE.parent / "datasets" / "public_std"),
+                    help="public dataset from public_data/prepare_public_dataset.py")
     ap.add_argument("--out", required=True)
     ap.add_argument("--fold", choices=["A", "B", "all"], default="all",
                     help="A: train left halves/test right; B: opposite; all: train on everything")

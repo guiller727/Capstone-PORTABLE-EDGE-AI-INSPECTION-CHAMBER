@@ -11,7 +11,7 @@ import yaml
 HERE = Path(__file__).resolve().parent
 
 # Canonical class lists. The ORDER defines the class IDs (0, 1, 2, ...).
-# Must match pcbx_inspection/models/<profile>/metadata.json -> sides.<side>.classes
+# Must match main_software/models/<profile>/metadata.json -> sides.<side>.classes
 #   "top"    = FRONT = Side A (through-hole parts)  -> dataset folder pcbx_top
 #   "bottom" = BACK  = Side B (SMD parts)            -> dataset folder pcbx_bottom
 # V2 change (from the real PCB X photos): the front has an X2 film capacitor (C13)

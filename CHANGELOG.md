@@ -1,5 +1,33 @@
 # Changelog
 
+## V6 – repository clean-up, V5 validation, Hardware Test Software (2026-12-10)
+
+### Repository (moved, nothing deleted)
+- `pcbx_inspection/` → `main_software/` (Main Software + shared core). `test_program.py`, `gui/test_interface.py`, run scripts, `requirements_pc.txt` → `test_software/`. `tests/` → `tests/unit|integration|hardware|validation`.
+- `v3_work/`, `v4_work/`, `v5_work/` → `training/history/v3|v4|v5/`. Their weights (V4/V5 final + fold checkpoints, V3 public best/last; the `.pt` files were missing from the previous upload) → `training/checkpoints/` with SHA256SUMS (verified).
+- `v5_work/test_images` → `dummy_dataset/real/` (2 real photos) and `dummy_dataset/synthetic/v5_edited/`. Old docs → `docs/history/`; screenshots → `docs/images/`.
+- Removed only duplicates: the root copies of `V5_PCBX_*.md` (identical to the copies in `docs/`). `SESSION_PROGRESS*.md` → `docs/history/`.
+- New: `LICENSE` (MIT), `.gitattributes` (Git LFS for `*.pt`, `*.ncnn.bin`, dataset images), rewritten `.gitignore`, root `requirements.txt`, `pytest.ini`.
+- Paths updated: Test Software launcher (imports `../main_software`, file arguments made absolute), `install_pi.sh`, `deploy/*`, training scripts (`train_v4/5.py`, dataset builders' `--public` default no longer points to a build-machine path), notebook/export text.
+
+### Fix (found by validation)
+- `main_software/inspection/file_inspection.py`: the Test Software's single-side verdict was also applied when **two** images were given and one could not be used (e.g. board not found), so a board could PASS on one side only. Now it is applied only when fewer images than sides are selected. Regression test `tests/integration/test_v3_test_program.py::test_two_files_one_unusable_is_not_a_single_side_pass`.
+
+### New
+- `hardware_test_software/`: camera 0/1, both-camera, LED 0/1, full LED + camera sequence, four-orientation test. Window for 800x400, console mode, `--simulate`. Mapping read from `config.py`; LEDs can never be on together (`SafeLeds`). Tests: `tests/hardware/` (+ physical tests behind `PCBX_PHYSICAL=1`).
+- V5 validation: `dummy_dataset/scenarios/` (53 scenarios, expected results written first), generator `dummy_dataset/tools/`, runner `tests/validation/`, results `evidence/v5_validation/`, regression `tests/integration/test_v6_scenario_regression.py`.
+- Documentation rewritten from the code: `README.md`, `docs/*.md` (overview, architecture, installation, inspection logic, hardware, training, testing, technical handoff), folder READMEs.
+
+### Unchanged on purpose
+- V5 model and NCNN files, golden references, thresholds, tolerances, decision rules, camera/LED/GPIO configuration, GUI layout. No V5.1 was trained (reasons in `evidence/v5_validation/report.md`).
+
+## UI readability for the 7-inch Waveshare HDMI LCD (B), code 10829 (visual only)
+
+- New `pcbx_inspection/gui/theme.py`: text sizes in pixels, in three steps chosen from the window height (800x400/800x480, 1024x600, 1920x1080). Same font families and weights as before (DejaVu Sans; DejaVu Sans Mono in the Settings editors). At 800x400: title 19 px, PASS/FAIL/REVIEW 28, START 27, INSPECT IMAGE 21, side headers 14, findings list and details 13, counts 14, buttons 14, Select image(s) 15, small info 11.
+- `gui/interface.py`, `gui/test_interface.py`, `gui/corner_dialog.py`: font values replaced by the theme sizes; on small screens a few list rows / detail lines / paddings are reduced so every control stays on screen; long side-header and footer text clips instead of widening the window; the Test Program status text is shortened so the TEST PROGRAM label stays visible; SIDE column 6 px wider so "FRONT" fits (same total width).
+- `gui/settings_window.py`, `gui/history_window.py`: window size limited to the screen; the Tolerances list and Golden JSON editor can shrink so their buttons stay visible at 800x400.
+- No buttons, callbacks, colours, layout order, models, inference, thresholds, tolerances, golden references, camera or file-selection code changed. Tests: 65 passed + 2 skipped (no Tk), 67 passed (with Tk) — same as before. Screenshots: `ui_preview_v2/`.
+
 ## V5 — JMP02 jumper + model update
 
 Details: `docs/V5_PCBX_JMP02_AND_MODEL_IMPROVEMENT.md`; capture/annotation guide: `docs/V5_PCBX_IMAGE_CAPTURE_AND_ANNOTATION_GUIDE.md`.
