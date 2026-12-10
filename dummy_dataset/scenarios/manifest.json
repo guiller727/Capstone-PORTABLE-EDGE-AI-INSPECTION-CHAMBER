@@ -1,0 +1,1908 @@
+[
+ {
+  "id": "A01",
+  "category": "A good",
+  "title": "Good board, both sides, 0 deg",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "The real photos are the V5 TRAINING images: PASS here is training fit, not accuracy.",
+  "synthetic": false,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "de13d03154f2e8571a49f252de0f078c594b1d260d4da7e60f5035d6902fbf41",
+   "lower": "372dbec36c0ad8373b27df548bbbb92c1e37a53a446bbdf0234a9948de25e394"
+  }
+ },
+ {
+  "id": "A02",
+  "category": "A good",
+  "title": "Good board rotated 90 deg in the tray",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   90,
+   90
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "65549f70c6ade8a6788fe2afca8b52993c247d2256da154739fb8650ddaa43ba",
+   "lower": "2d551fcb32b0547c006e5216c1b95ddf8f3b4766bd0f8879ccef6faca3918a8f"
+  }
+ },
+ {
+  "id": "A03",
+  "category": "A good",
+  "title": "Good board rotated 180 deg in the tray",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   180,
+   180
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "52c3e4282e7f45d232a6e6806947e70771f01823a9751df06035e32374f1d9d1",
+   "lower": "a9086b82d3519a694c407c8a95b9a8be52ead92296c962ae5486feff166e3b24"
+  }
+ },
+ {
+  "id": "A04",
+  "category": "A good",
+  "title": "Good board rotated 270 deg in the tray",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   270,
+   270
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "73dd24c54b590bfe7d09dd050cc689e71724598d19e6822e9458cc1643c1a564",
+   "lower": "4a66f365ca3c29cd13ffad825d0b0cb247df10cd33ccdeefaf5096d0de429078"
+  }
+ },
+ {
+  "id": "A05",
+  "category": "A good",
+  "title": "Good board inserted flipped (back side faces the upper camera)",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": true,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "bce59504fee907c0cd7059fc8b436d3ddc87253523105205678846c0bbaa3bb3",
+   "lower": "f4e145365a1df17bdcd2d22872d5c8a78419a4890cbed86bc88cf1f1a53f267c"
+  }
+ },
+ {
+  "id": "B01",
+  "category": "B missing",
+  "title": "Missing resistor R1",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "a2bbaa6d82386461a6b010bf9a72551320ab6c677ab651783d88f203cf555d09",
+   "upper": "1eac264a2530279e3aff853c7d9dc967ffd8a4b5db7841ac1442ea7c001ae435",
+   "lower": "ad384c8c84ca0e6c96861e8ed5c7e6f576fa00a2b5c6477e1228df6e21df3f27"
+  }
+ },
+ {
+  "id": "B02",
+  "category": "B missing",
+  "title": "Missing resistor R4 (small, next to R3)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R4"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R4": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "0276c98102bbd0d0e161e53dccf122b549daa7073d17d4cdacd71333114df5d9",
+   "upper": "3453e65dd02b37d41fa5071f4e0779d8ac522ddfa1af33bc54c4fa11661e8578",
+   "lower": "8227c94ad3fcd658fed2b95e79e93c18d2582e19a0d1e41d84ba8328fcac59d1"
+  }
+ },
+ {
+  "id": "B03",
+  "category": "B missing",
+  "title": "Missing resistor R9 (smallest, 1.6 x 1.8 mm)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R9"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R9": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "eae82df1fe901c000137d818cbdf30c7dfec184046088747e778276567bab0ef",
+   "upper": "7256aa4961160f91d793b04a2f415db03261f0548b8dddcfd98dbd04b48416b5",
+   "lower": "873e7ed14ac93d3a01e34ac97271d7d05c7acbf7b8b2f33fa19e59337a7e91ad"
+  }
+ },
+ {
+  "id": "B04",
+  "category": "B missing",
+  "title": "Missing resistor RSENSE (next to the 'RSENSE' silkscreen marker)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "RSENSE"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:RSENSE": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "a964f9d8283897d9a62b95727ff41f21f804a6c6a9e2199ed2b8c63da518b9c3",
+   "upper": "9c447165a7a10d83b0757715a310d0e8e3b0fb3596800506dbef79a9eda677ce",
+   "lower": "1da3fa0a55898598ddd4975e9516096fd2dd237c79e9ce39215aa47e1d7ac8a3"
+  }
+ },
+ {
+  "id": "B05",
+  "category": "B missing",
+  "title": "Missing resistor RFB2 (in a tight cluster with C7/RFB1)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "RFB2"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:RFB2": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "9448606b2a58ad933820a827bfea1aee2f0fab6fdab5e7c08d2260fa47679045",
+   "upper": "aad5d491480faa7e9fc3fcf3b82a255ccdc56ed6f7b1f26cf04187e6c6fcb97b",
+   "lower": "154fcdc3d4924b8c0c283c7a15f027f91ab72a8435f6d1b0ba85ae4289dd37c2"
+  }
+ },
+ {
+  "id": "B06",
+  "category": "B missing",
+  "title": "Missing SMD capacitor C8",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "C8"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:C8": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "45782ca8f7525a66696b3d531ca6eace4e867714cb5861063a8f7b6bb5765aca",
+   "upper": "27ff93ace9379fb7092bf019cde9b685e1d9dfe072e129ad48cd3b25411b2084",
+   "lower": "c987e9f7ff6e72a53e91a1f4e2043da66ebda95785eee59bb7873baa3d967cd6"
+  }
+ },
+ {
+  "id": "B07",
+  "category": "B missing",
+  "title": "Missing SMD capacitor C4",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "C4"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:C4": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "6cb4f49f0d26120a71a7fb6bfecc688dd1cab0836ab70f7a44409ca9d90a50e8",
+   "upper": "281994fe3a31e6b721f4f6588985f1a1955ae178ac9ef1ff548fe2df895dac99",
+   "lower": "c2d17583cd6ebb4fdc6703ae816c562f6e973687e5d2b741624552cea3e6ca47"
+  }
+ },
+ {
+  "id": "B08",
+  "category": "B missing",
+  "title": "Missing diode D5",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "D5"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:D5": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "8ddf57785d4ea9801310a3ed57968455b0438b4084c8b528ba2cfc724adf81c1",
+   "upper": "854f9606da69e7c877e6e051b4b6da04296a99857164fecec74b7b60ca4816ae",
+   "lower": "7464113f226cb2e5363e024e12c5a57b16aaca23c0f4b4095aa5e9799f1b1002"
+  }
+ },
+ {
+  "id": "B09",
+  "category": "B missing",
+  "title": "Missing diode D7 (glass diode)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "D7"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:D7": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "ed5082ced5679cfbab9c035bfea790efb432f6bb4e943f537b2d07e37765dd5d",
+   "upper": "5947a80f37bc235db136c251aec9067f751a0b3280b661219bba7fa60c2f1f93",
+   "lower": "d46eaba0cb38e60ca66e1af45a52e0130013e8b53e47e6e04196e44fc2d6452a"
+  }
+ },
+ {
+  "id": "B10",
+  "category": "B missing",
+  "title": "Missing IC IC1",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "IC1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:IC1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "34e3f12fdbc7767ec29ceca2e585df2aebd08c57d5f735538422110ae6d89882",
+   "upper": "478b6add3d341168b8192fa68eb7f5a803731970e0d7e8f62ef7e6c30acde246",
+   "lower": "e0e7c51c7fae42282fa76108559aee057d49b65453b7b9d436506cb68011766a"
+  }
+ },
+ {
+  "id": "B11",
+  "category": "B missing",
+  "title": "Missing electrolytic capacitor C3 (front)",
+  "front": [
+   [
+    "remove",
+    "C3"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "top:C3": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "2ce2ed9379540ce7846d5a2ab2f72a482057abcb8d7a4cd697b0d0a56b0e15e2",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "ab43e0c890088c7c375587eaa9e4c66f63025c33df66ff4a6a0472d1c3b06b51",
+   "lower": "c8ed789f00fe3e29f979f5a1c36ff6bea1010c3e8b4dc22d46577926c04566d0"
+  }
+ },
+ {
+  "id": "B12",
+  "category": "B missing",
+  "title": "Missing varistor VAR1 (front)",
+  "front": [
+   [
+    "remove",
+    "VAR1"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "top:VAR1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "5699928183edc81100f38dcfb5d01a25300f819877dccc651f45c610c2edd3fb",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "918e118a25da144651668e5ac702845d7c0d8f62f1f1f4a21156a61705c5dc6e",
+   "lower": "3bafb72fe1b93cdde9797dd322400e573b28acfd02db228bd386ba8cda691317"
+  }
+ },
+ {
+  "id": "B13",
+  "category": "B missing",
+  "title": "Missing film capacitor C13 (front)",
+  "front": [
+   [
+    "remove",
+    "C13"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "top:C13": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "300c15148beda113711c81657e3d958a5b92daa074b91c54dcc8f5ac64e4543f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "0af99db1146745d0979b50ce20971a6c5d037e8a5161f381e4d63b636098e425",
+   "lower": "e90d150afdb934767d0e9221214e5b19671222666f4978e89fadec852916a20c"
+  }
+ },
+ {
+  "id": "B14",
+  "category": "B missing",
+  "title": "Missing jumper JMP02 (front)",
+  "front": [
+   [
+    "remove",
+    "JMP02"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "top:JMP02": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "39edd643dc76b0951c46f07360d84109c79bf82a3e686290411b520f53fc9227",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "128ebdaa7b0673b472d04c40bf8800e39f73f3321a71abf755775bf60b776760",
+   "lower": "b366fdc704c92221af40424bbda50636d25af6f3a1aec330ae9353d74fee43ac"
+  }
+ },
+ {
+  "id": "C01",
+  "category": "C misplaced",
+  "title": "Resistor R10 placed 6 mm off its pads (onto empty board)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R10",
+    0.0,
+    6.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R10": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "6 mm is beyond the 4.5 mm match gate (3 x tol): reported MISSING + unexpected resistor.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "8585da16f5fb423517669b428dc35306eb26a2e85be4b473e1f0ad7eff07bedb",
+   "upper": "8f1fad88b0b49fd29ff34aae8ce13f7ba558b7bf8473eebda8eacade27a0adb8",
+   "lower": "07e63e15ea43761089e7c73b18313727dea0b8c225fed79a6b16b6bcdb78ca64"
+  }
+ },
+ {
+  "id": "C02",
+  "category": "C misplaced",
+  "title": "Capacitor C7 placed on RFB2's position (RFB2 absent)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "RFB2"
+   ],
+   [
+    "move",
+    "C7",
+    -0.3,
+    2.8
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "Either C7 MISSING/MISPLACED or RFB2 WRONG_TYPE - any confirmed defect must FAIL.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "f131d513e0fef7c5e515b39adcfeb5565491427178d20fe76feb3a95fea0ead4",
+   "upper": "18aaf36aca2f06f662971cabfa8dd28331e0b8cfe262556510d065d57e1265f3",
+   "lower": "64bb15f589c15b73e6ebdb7e5ee5e0e8e006d9b324b4adca754b7bfdff000212"
+  }
+ },
+ {
+  "id": "C03",
+  "category": "C misplaced",
+  "title": "Resistors R3 and R4 swapped (same package, different value)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R3",
+    -5.1,
+    0.0
+   ],
+   [
+    "move",
+    "R4",
+    5.1,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": "FAIL if the values differ - but the model detects the CLASS 'resistor' only; printed values are not read, so a same-package swap cannot be detected.",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "7b97d8488aa8d64486e8089e495fa183d56bb6412393db653cb442fc0eeed5be",
+   "upper": "88a13072e8b01cf5ce2844767cbff63f4fbaedb4004b95ee1f4c37473dbc11af",
+   "lower": "44cc3ae0887d2a04eb8d726b734a96c1ad3499317dbf16a2fbf8a5a04b2bbc87"
+  }
+ },
+ {
+  "id": "C04",
+  "category": "C misplaced",
+  "title": "Diode D5 rotated 180 deg (reversed polarity)",
+  "front": [],
+  "back": [
+   [
+    "rotate180",
+    "D5"
+   ]
+  ],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": "FAIL (reversed diode) - component orientation/polarity is not inspected.",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "834292602fadb24f27a3eff152354b6c2c365b25801484235f6e7f458718cd33",
+   "upper": "bd5e92b474de0c82a53bdaab059a8ea839cce14c15c8f7dff012a7c28860e006",
+   "lower": "63f7c110a8d4f94e20125bab380d39c8f9996d40bf495f0af6de9c11c47fe0ae"
+  }
+ },
+ {
+  "id": "D01",
+  "category": "D wrong part",
+  "title": "SMD capacitor (C11) fitted at resistor R1",
+  "front": [],
+  "back": [
+   [
+    "replace",
+    "R1",
+    "C11"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R1": "WRONG_TYPE"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "REVIEW (UNCERTAIN) is also acceptable behaviour if the model is not confident.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "3c6592698655d57f9da0799d84306f6a4b574a6fef3bfb0d69369aaf58adfa26",
+   "upper": "cf2cecb3cb83c052eee400d3afa1af264047e52b86f3a24876f9999c85a9e2b0",
+   "lower": "62fd0da64873dbaa643654f52cab2c39ba3694f38c73b070f696ac3b10ac2e8f"
+  }
+ },
+ {
+  "id": "D02",
+  "category": "D wrong part",
+  "title": "Resistor (R9) fitted at SMD capacitor C8",
+  "front": [],
+  "back": [
+   [
+    "replace",
+    "C8",
+    "R9"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:C8": "WRONG_TYPE"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "24307cf616a7e8178570244c42516b1236a273f3e99b122f965e1067ec207ab1",
+   "upper": "0c71738081ee3020af88ad983270b523c48894c0a6c1a5e17ab7b4e3933fea72",
+   "lower": "4cd852c487454da5603cca2736b61040ca03d472d8305f919810996b59189cd4"
+  }
+ },
+ {
+  "id": "D03",
+  "category": "D wrong part",
+  "title": "Glass diode (D7) fitted at resistor R10",
+  "front": [],
+  "back": [
+   [
+    "replace",
+    "R10",
+    "D7"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R10": "WRONG_TYPE"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "8202a1ba96ecc8010e59e9e49a83bb325784072cedac08817b8a6cdc48844b4b",
+   "upper": "5df0f86ae2690854b493b55cc0034058d31f207ef2232431345e09c5bf6d28af",
+   "lower": "ae05a357eb7fef40ca09b1a93e4c3d7813473f3894244538f3e4c1b78259d6a9"
+  }
+ },
+ {
+  "id": "D04",
+  "category": "D wrong part",
+  "title": "Resistor (RFB1) fitted at diode D5",
+  "front": [],
+  "back": [
+   [
+    "replace",
+    "D5",
+    "RFB1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:D5": "WRONG_TYPE"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "400bd90c5f072fb5a2a957ada70d71ed3a14ad5b47c6759844d29d80e46996c7",
+   "upper": "aaa6c8cac9a4dc7402023e5d0ff709a5fe67d001048d91daef9c37c0ca2aed74",
+   "lower": "d1902b73dd2314f0180458c33207b5074897e664f92d821fba09be615abe7d9a"
+  }
+ },
+ {
+  "id": "E01",
+  "category": "E tolerance",
+  "title": "R1 shifted +0.5 mm (inside, 1/3 tol)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R1",
+    0.5,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "PASS",
+   "shift": [
+    "bottom",
+    "R1",
+    0.5,
+    0.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "be139e60776bb1a5da860f0e82d8b3042002105df335cc22ae402ac4532d1bb5",
+   "upper": "48fae5f15b6923685f73341232abd4c48bfabaee383dec52c87c2d45a9b4978e",
+   "lower": "e2ae4684c2f491c6daaa7d63ba8c6df05e9f955926f5d42990a09b304141cce5"
+  }
+ },
+ {
+  "id": "E02",
+  "category": "E tolerance",
+  "title": "R1 shifted +1.0 mm (inside, 2/3 tol)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R1",
+    1.0,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "PASS",
+   "shift": [
+    "bottom",
+    "R1",
+    1.0,
+    0.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "b7bd4d107b2a4b986f3b245fc9376ae699bf8ecc9c21b4e78a57a347a54368f5",
+   "upper": "f6ec2363a874034232c2bb017de85271e37686a5dec650aa870e458d3df3395c",
+   "lower": "a9cc04d1bb7e8141cf4f8d240bb92f6f7c584b1418b0fbd9fdf141796a84f0e4"
+  }
+ },
+ {
+  "id": "E03",
+  "category": "E tolerance",
+  "title": "R1 shifted +1.5 mm (exactly at tolerance)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R1",
+    1.5,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "BY_OFFSET",
+   "shift": [
+    "bottom",
+    "R1",
+    1.5,
+    0.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "67c3e69df2b423ecf049e490f774f815775c167a5202d5ab50219207b5aa2263",
+   "upper": "d5b0da8a047b8eded32c04a7ba5911720d32d2299d7b7725fd792f194a61dbb1",
+   "lower": "4b9e3daa3ef251c631da190586403eaae286ac6ba040a51c2382a1b6b50f3ecc"
+  }
+ },
+ {
+  "id": "E04",
+  "category": "E tolerance",
+  "title": "R1 shifted +1.8 mm (slightly outside, 1.2 x tol)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R1",
+    1.8,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "shift": [
+    "bottom",
+    "R1",
+    1.8,
+    0.0
+   ],
+   "parts": {
+    "bottom:R1": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5b186e35e8c538cc757cf7089013c397a3004f37a4412e783f85c101d6382b8c",
+   "upper": "0a7c39ec944593911b72aa83f2ad474af7ae523137cd6e7fa5325796601c1905",
+   "lower": "1ec8a02f893087d090694523de4a9869db392ee23191984e7cc9e227274ffad0"
+  }
+ },
+ {
+  "id": "E05",
+  "category": "E tolerance",
+  "title": "R1 shifted +3.0 mm (well outside, 2 x tol)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R1",
+    3.0,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "shift": [
+    "bottom",
+    "R1",
+    3.0,
+    0.0
+   ],
+   "parts": {
+    "bottom:R1": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "4886ca1dcd3f8ceb26e9ad8de8535fc999b1a3e7e07990846df621c6e2659726",
+   "upper": "33969cd1b03a4224d44c5d4360c789fd4035876b86e457fda599d20aba13d8f6",
+   "lower": "523e889ce1abbd798f0d03c5a915e909f47ebb4a56edd06bae3513d2569a1e5f"
+  }
+ },
+ {
+  "id": "E06",
+  "category": "E tolerance",
+  "title": "R9 shifted 1.0 mm down (inside)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R9",
+    0.0,
+    1.0
+   ]
+  ],
+  "expect": {
+   "verdict": "PASS",
+   "shift": [
+    "bottom",
+    "R9",
+    0.0,
+    1.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "727311289fbc0592730a8371046c708bbb1cf80443ae0d8dc73d45d132c89754",
+   "upper": "b1319db895250b02e98ef77bdb4092107192b38da8915754a463abd5e8c1c90e",
+   "lower": "c4282237bac9fbfe502fb14ddfb342b95772d507eed079c2c2b7fe1af28098fb"
+  }
+ },
+ {
+  "id": "E07",
+  "category": "E tolerance",
+  "title": "R9 shifted 2.5 mm down (outside)",
+  "front": [],
+  "back": [
+   [
+    "move",
+    "R9",
+    0.0,
+    2.5
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "shift": [
+    "bottom",
+    "R9",
+    0.0,
+    2.5
+   ],
+   "parts": {
+    "bottom:R9": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "6b38f39c099992fe4e99e1a7e335eda1d110706728bf926aeda2d13404a5947e",
+   "upper": "0865842b6da209fcc9fec55ac04f04c782e751728894f2054ded122b656357d6",
+   "lower": "c7b79274b8397eaff28a8bd36f5c24edbc6d3351f8baadbad848f2fb7ba069df"
+  }
+ },
+ {
+  "id": "E08",
+  "category": "E tolerance",
+  "title": "C3 shifted +1.0 mm (inside, tol 2.0)",
+  "front": [
+   [
+    "move",
+    "C3",
+    1.0,
+    0.0
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "PASS",
+   "shift": [
+    "top",
+    "C3",
+    1.0,
+    0.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "a8c5ce5d96911af422c2f049965cd1ea41d5255cf80c6fefafe7f04e4db8ea1d",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "946fe764680e2fe525dd6c04f52080573e1365dbf2aa6d02fb8b5b0146c1b980",
+   "lower": "0bd10cadfd3679172e3a9462505876c1d50d8b5f03f14593b7fcaf05a3a81a5e"
+  }
+ },
+ {
+  "id": "E09",
+  "category": "E tolerance",
+  "title": "C3 shifted +2.0 mm (exactly at tolerance)",
+  "front": [
+   [
+    "move",
+    "C3",
+    2.0,
+    0.0
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "BY_OFFSET",
+   "shift": [
+    "top",
+    "C3",
+    2.0,
+    0.0
+   ]
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "1f0db71fefe77122f5f0ec8fec5203e870437da6ea3e6828f1ec537fb5a6ca7e",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "d9a745cba42763c3fab4ea40a2a3e642c52eb275efabdae8496fa46395ce863a",
+   "lower": "38b6057e3ee075c48160254217a996d6b30dcf934df0fff90ab552082f558563"
+  }
+ },
+ {
+  "id": "E10",
+  "category": "E tolerance",
+  "title": "C3 shifted +3.0 mm (outside)",
+  "front": [
+   [
+    "move",
+    "C3",
+    3.0,
+    0.0
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "FAIL",
+   "shift": [
+    "top",
+    "C3",
+    3.0,
+    0.0
+   ],
+   "parts": {
+    "top:C3": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "6db6ad86d8feb5b8ff7724d362cd82aa39ee8adfe1ab24ae6e3026aba3a84067",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "211bdd6c79177b23abe197a5fe4ead213cb6ed853380edb3e7e1d36be25cbaef",
+   "lower": "c3be4568f9c4de918f482b3e0e2ff0f960525af089ced0dd78c1d28c615851c0"
+  }
+ },
+ {
+  "id": "F01",
+  "category": "F resistor",
+  "title": "Extra resistor copy 2.5 mm beside R9 (on bare board / silkscreen)",
+  "front": [],
+  "back": [
+   [
+    "duplicate",
+    "R9",
+    2.6,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "REVIEW",
+   "parts": {
+    "bottom:R9": "OK"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "Unexpected part -> EXTRA (R7) -> REVIEW; R9 itself must still be matched OK.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "6ca941a5a46e41218e0d2739b4c2ee72ff09918889a290d5507821fcca399f64",
+   "upper": "f42a42363926478e66dfe8569e81db5370ce61b75f5b478d1ae3a7cb51d6c9ef",
+   "lower": "7eb44d4c0f26a90321b6c050609779f8755ca6136f27aa1100574eae5037066f"
+  }
+ },
+ {
+  "id": "F02",
+  "category": "F resistor",
+  "title": "R4 and R3 both missing (silkscreen 'R4'/'R3' text left behind)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R4"
+   ],
+   [
+    "remove",
+    "R3"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R4": "MISSING",
+    "bottom:R3": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "Checks that the printed labels are not detected as resistors.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "fde76db8ed7fd375f79be94c2778f13f0ad6b4f36a9ad62abdc2319317f7caad",
+   "upper": "bfa2420ed49a7e41e87d775287da181d682c656092509c036a36d4c39a9281c6",
+   "lower": "d20d94394b62bad266a0662a44e6a2d99a34e4abf548650244aaa4645337adef"
+  }
+ },
+ {
+  "id": "G01",
+  "category": "G combined",
+  "title": "Missing R3 + C7 shifted 3 mm",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R3"
+   ],
+   [
+    "move",
+    "C7",
+    3.0,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R3": "MISSING",
+    "bottom:C7": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "8093ba4534c3ecac703d983fc7efe0d1b8ae7c332f12baff23958b45ca5e5d40",
+   "upper": "154f8347bc49a8d252a3e03decfc7435b4fdbb285f5adc0e8f4bd20d76605b83",
+   "lower": "d1cff6b58f641d078335c568ef37b873a9141ff81063bf722565a9712805a126"
+  }
+ },
+ {
+  "id": "G02",
+  "category": "G combined",
+  "title": "Missing D2 + R1 shifted 2.5 mm",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "D2"
+   ],
+   [
+    "move",
+    "R1",
+    2.5,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:D2": "MISSING",
+    "bottom:R1": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "1c1e899a7ee1ee51f9b992a24692af776c6ce7a3d72c5c051e38189d3310899a",
+   "upper": "66cb0153d2f6337acaa20c5d4d1624893291406b2253a0bfbfd2e135396f9050",
+   "lower": "9b731f5da70f33baa366c6734f2209852689b4b8571e0ce4a98c2cf1fd7ddd83"
+  }
+ },
+ {
+  "id": "G03",
+  "category": "G combined",
+  "title": "Wrong part at R1 + JMP02 low contrast (front)",
+  "front": [
+   [
+    "low_contrast",
+    "JMP02",
+    0.75
+   ]
+  ],
+  "back": [
+   [
+    "replace",
+    "R1",
+    "C11"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "FAIL must win over any REVIEW on the other side.",
+  "synthetic": true,
+  "files": {
+   "front": "d30b0965006f5aa4ff093602bd79eda64d87bc6465744cff3696608355450ec2",
+   "back": "3c6592698655d57f9da0799d84306f6a4b574a6fef3bfb0d69369aaf58adfa26",
+   "upper": "65db8ed7216295295af11b7f4223942a73034f2ee573848f9b29b9a11c5e2c29",
+   "lower": "ebe0ee6da05a56833abf2ffc5bf5cbaafc12644d06b9d25f6c3621b9ec0597b4"
+  }
+ },
+ {
+  "id": "G04",
+  "category": "G combined",
+  "title": "Multiple missing: R1, R9, D1",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R1"
+   ],
+   [
+    "remove",
+    "R9"
+   ],
+   [
+    "remove",
+    "D1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R1": "MISSING",
+    "bottom:R9": "MISSING",
+    "bottom:D1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "49f81cc3ae27ca619b54ead4d59e2a8cae0cfee917df10ad89f7db30f930a3a7",
+   "upper": "09e7e0fd3a78c2084bd5b8f3bfc63740b3fd5cea6cbffe4d54c8d631332728a1",
+   "lower": "beb15a0a4a1357914783fefccf7a6ba2502ffab88e815a86aac7d0848ec0d67f"
+  }
+ },
+ {
+  "id": "G05",
+  "category": "G combined",
+  "title": "Missing JMP02 (front) + R10 shifted 3 mm (back)",
+  "front": [
+   [
+    "remove",
+    "JMP02"
+   ]
+  ],
+  "back": [
+   [
+    "move",
+    "R10",
+    3.0,
+    0.0
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "top:JMP02": "MISSING",
+    "bottom:R10": "MISPLACED"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "39edd643dc76b0951c46f07360d84109c79bf82a3e686290411b520f53fc9227",
+   "back": "32e04c44e5d617b90916f737cf1bb8026506c84894473c405579df170ca0da52",
+   "upper": "39e7fc7a1835839e9a1141c5a59f056de6ddd5278832471c44ace8562f278059",
+   "lower": "b92bf34ee7e82a70f8449b0a9c4e69c0f37158c3be060ea71674a9888d289951"
+  }
+ },
+ {
+  "id": "G06",
+  "category": "G combined",
+  "title": "Blurred front + missing R1 (back)",
+  "front": [
+   [
+    "blur",
+    6.0
+   ]
+  ],
+  "back": [
+   [
+    "remove",
+    "R1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "Precedence FAIL > REVIEW.",
+  "synthetic": true,
+  "files": {
+   "front": "7f5012dad245ed13dab569f14932555811b41182084fc7123b1354097cde43e7",
+   "back": "a2bbaa6d82386461a6b010bf9a72551320ab6c677ab651783d88f203cf555d09",
+   "upper": "08f3fa27567bc7d242b18ceac870c1a7141f13fc2626531b67f421ef1b0aa021",
+   "lower": "2bb8fc7bbf1a46805cc576393049160499a09fb540a3b04ab292070bfea11438"
+  }
+ },
+ {
+  "id": "H01",
+  "category": "H review",
+  "title": "Blurred back image (Gaussian sigma 6 px)",
+  "front": [],
+  "back": [
+   [
+    "blur",
+    6.0
+   ]
+  ],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": "REVIEW (never PASS/FAIL on an unusable image)",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "266f24387c78801139d8ea13f2f191522d5c9c0862fd62472f1be204ff4d195d",
+   "upper": "9407ac12a8bd88ab708459f40e490f412ccc0c2c21382d0ed9393019ee0862db",
+   "lower": "aa887b7afcd2b65f14e2f65b669dfc86a19e8ad2a4aae190bd8d48625221e07a"
+  }
+ },
+ {
+  "id": "H02",
+  "category": "H review",
+  "title": "Dark back image (30 % exposure)",
+  "front": [],
+  "back": [
+   [
+    "exposure",
+    0.3
+   ]
+  ],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "2b0d1c7358e0fa0e286816a98a6cd3845bfd515c7e7e57eb3957717f30bf2b86",
+   "upper": "cf0ae0912e7ed3664ffd20b06977915997f34889a4dd8d00a0a659bbba878c74",
+   "lower": "319dd67e8d31fa453bac263988b3e4256c720442dbad32961f15a7d0f2e3d386"
+  }
+ },
+ {
+  "id": "H03",
+  "category": "H review",
+  "title": "IC1 half covered by a foreign object (grey tape)",
+  "front": [],
+  "back": [
+   [
+    "obscure",
+    "IC1",
+    0.5
+   ]
+  ],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": "REVIEW (part partly hidden - cannot be verified)",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "e77ce737f0714fec9c05cb266e5146ea12236a67fac692186e39fa4daba5760b",
+   "upper": "1d180bf802ffcb551075ce9ceb18b3355c8a1e5335e5818a9008b91589ebf6fe",
+   "lower": "20a7f7de176629d12481b2c4e14e969f31bd79771a4c647fccf60175fe2bed7a"
+  }
+ },
+ {
+  "id": "H04",
+  "category": "H review",
+  "title": "JMP02 half hidden (upper half painted out)",
+  "front": [
+   [
+    "obscure_board",
+    "JMP02"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": "REVIEW (V5 report section 6 known issue: gave FAIL)",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "105280a791f329f7f68a1b038a3bbc5cde077b1819e5d4fc3357879d6db423dc",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "2c538d72f38ca36d2b6f56af0bf49d460bdfa5675f58e1ca3639e610941d31df",
+   "lower": "78144ff56a3aaff3b8086b9d8dd178da1a7adae30396160904228765f5da5ca2"
+  }
+ },
+ {
+  "id": "H05",
+  "category": "H review",
+  "title": "C11 low contrast (75 % blended into the board)",
+  "front": [],
+  "back": [
+   [
+    "low_contrast",
+    "C11",
+    0.75
+   ]
+  ],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": "REVIEW if the detection becomes uncertain; PASS acceptable if still confidently detected",
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "32725142d6163bdca8c327650db7895079577258b037b07971b0038c7dd97e16",
+   "upper": "0a694221b8ec687ccc7542cbbe75f678387989a19cc4f271a42272e3b7c6ab40",
+   "lower": "825fc5c77df5ebc426372444b0ce37634f8bf67e95b371179040175a48197600"
+  }
+ },
+ {
+  "id": "H06",
+  "category": "H review",
+  "title": "Front identification markers hidden (orientation uncertain)",
+  "front": [
+   [
+    "hide_markers"
+   ]
+  ],
+  "back": [],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": true,
+  "note": "Whole-board template fallback may still identify the side; then PASS is legitimate.",
+  "synthetic": true,
+  "files": {
+   "front": "7a2a70356ada8049dc64d38c9cf6a5f4c936b8ffdeb6410f31052cd2f95d5023",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "70ba8116bf7d767ac90d785f62794cb9e205625dec52a97d5538db8925de7ef1",
+   "lower": "b9e13124faae4b46854b12528558bfad594658f01bc0b7ef8584f89adb88d883"
+  }
+ },
+ {
+  "id": "H07",
+  "category": "H review",
+  "title": "Incomplete inspection: lower camera returns no image",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "REVIEW",
+   "parts": {
+    "bottom:*": "S2"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": "lower",
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": false,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "4b353bc5b0caa2154e9a35d6b55740271579130e131aaf285e365d7456150d8a",
+   "lower": "7bf67ac38bbac56a4a9a614734c2365c3334bba5730a058957f0659d99895020"
+  }
+ },
+ {
+  "id": "H08",
+  "category": "H review",
+  "title": "Unsupported classes: good board with the V3 public-data profile",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "REVIEW"
+  },
+  "requirement": null,
+  "orient": [
+   0,
+   0
+  ],
+  "flipped": false,
+  "main_drop": null,
+  "profile": "pcb_x_public_demo",
+  "photo_runs": true,
+  "note": "Classes the model cannot detect are NOT_CHECKED (R10) -> never PASS.",
+  "synthetic": false,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "21db71e66b2069cb679d2d5375d8d75548af03a76dcede0a33f013bc5144775d",
+   "lower": "aceb47a1c8e959f9516300a00494cc2d2e11b1d19345f7bcaa74d8358873b15f"
+  }
+ }
+]

@@ -12,9 +12,9 @@
   `canvas/bottom` by **identifying** the side, so flipped/rotated insertions
   land in the right dataset.
 * Install trained models straight into the PCB profile:
-  `python export.py --side top --weights ... --profile-dir ../pcbx_inspection/models/pcb_x`
-* Beginner guides: `docs/DATASET_LABELING.md`, `docs/MODEL_TRAINING.md`,
-  `docs/MODEL_INTEGRATION.md`.
+  `python export.py --side top --weights ... --profile-dir ../main_software/models/pcb_x`
+* Beginner guides: `docs/history/DATASET_LABELING.md`, `docs/history/MODEL_TRAINING.md`,
+  `docs/history/MODEL_INTEGRATION.md`.
 
 
 Everything needed to go from **chamber photos → labelled dataset → trained
@@ -154,7 +154,7 @@ are overfitting.
 `smd_capacitor` (they are the small classes) printed by `validate.py`, at the
 confusion matrix (missed small parts appear in the *background* column), and
 — most important — at the **component-level results of the full system on the
-test boards** (`pcbx_inspection/tools/run_offline.py`). A part missed by YOLO
+test boards** (`main_software/tools/run_offline.py`). A part missed by YOLO
 becomes a MISSING → FAIL, so recall of small classes directly drives false
 rejects.
 
@@ -194,8 +194,8 @@ both in Chapter 4 — that comparison is a good contribution.
 3. Cell 16 downloads `pcbx_models_<model>_<date>.zip` (also saved in Drive):
    `pcb_x/top/best.pt`, `pcb_x/top/best_ncnn_model/`, the same for `bottom`,
    and the evidence (curves, confusion matrices, metrics JSON).
-4. Copy `pcb_x/top` and `pcb_x/bottom` into `pcbx_inspection/models/pcb_x/` on
-   the Pi and run `python tools/check_profile.py` (docs/MODEL_INTEGRATION.md).
+4. Copy `pcb_x/top` and `pcb_x/bottom` into `main_software/models/pcb_x/` on
+   the Pi and run `python tools/check_profile.py` (docs/history/MODEL_INTEGRATION.md).
 
 ## 6. Local training on Windows (same files, same dataset folder)
 
@@ -218,7 +218,7 @@ python tools/check_dataset.py --side top
 python train.py --side top
 python train.py --side bottom
 python validate.py --side top --weights weights_out/top_yolov8n_best.pt
-python export.py  --side top --weights weights_out/top_yolov8n_best.pt --profile-dir ..\pcbx_inspection\models\pcb_x
+python export.py  --side top --weights weights_out/top_yolov8n_best.pt --profile-dir ..\main_software\models\pcb_x
 ```
 
 **Without an NVIDIA GPU:** install the CPU build

@@ -1,0 +1,51 @@
+PCB X Hardware Test - SIMULATION - output /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_105442
+  Camera 0 = 'lower' (CAM0), lit by LED 0 = 'bottom' strip
+  Camera 1 = 'upper' (CAM1), lit by LED 1 = 'top' strip
+  LED backend dummy, settle 0.3 s
+
+[PASS  ] Camera 0 test: Camera 0 (lower, CAM0) detected, opened, previewed, captured and released
+     0.000s    detect Camera 0 (lower, CAM0): simulated camera
+     0.000s    opened (exposure/focus/white balance applied from config)
+     1.014s    live preview: 1 frames in 0.5 s
+     1.332s    still captured 2304x1296
+     1.332s    camera released
+     1.337s    image quality OK
+
+[PASS  ] Camera 1 test: Camera 1 (upper, CAM1) detected, opened, previewed, captured and released
+     0.000s    detect Camera 1 (upper, CAM1): simulated camera
+     0.000s    opened (exposure/focus/white balance applied from config)
+     0.513s    live preview: 2 frames in 0.5 s
+     0.833s    still captured 2304x1296
+     0.833s    camera released
+     0.838s    image quality OK
+
+[PASS  ] Both cameras accessible: Camera 0 and Camera 1 open in the same session; sequential capture works
+     0.000s    detect Camera 0: simulated camera
+     0.000s    detect Camera 1: simulated camera
+     0.000s    Camera 0 open
+     0.000s    Camera 1 open (Camera 0 still open)
+     0.319s    Camera 0 frame 2304x1296 (other camera still open)
+     0.645s    Camera 1 frame 2304x1296 (other camera still open)
+     0.964s    Camera 0 captured again after Camera 1 (no interference)
+
+[PASS  ] LED 0 test: LED 0 lights Camera 0's view (+119) and switches off
+     0.033s    LED 0 ON ('bottom' strip); other strip off
+     0.567s    LED 0 OFF after 0.5 s
+     0.908s    Camera 0 brightness off 7 -> on 126 -> off 7
+
+[PASS  ] LED 1 test: LED 1 lights Camera 1's view (+141) and switches off
+     0.040s    LED 1 ON ('top' strip); other strip off
+     0.578s    LED 1 OFF after 0.5 s
+     0.904s    Camera 1 brightness off 8 -> on 149 -> off 8
+
+[PASS  ] Full LED + camera sequence: LED 0 -> Camera 0 -> LED 1 -> Camera 1 completed; both LEDs off
+     0.000s    both cameras open
+     0.000s    Step 1: LED 0 ON
+     0.300s    Step 1: Camera 0 capture (after 0.30 s)
+     0.317s    Step 1: LED 0 OFF
+     0.317s    Step 2: LED 1 ON
+     0.617s    Step 2: Camera 1 capture (after 0.30 s)
+     0.636s    Step 2: LED 1 OFF
+     0.636s    Step 3: both LEDs OFF; images shown
+
+LEDs off, cameras released. Overall: PASS (SIMULATION). Results: /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_105442

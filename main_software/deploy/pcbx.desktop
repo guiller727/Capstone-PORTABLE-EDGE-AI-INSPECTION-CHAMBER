@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PCB X Inspection
+Comment=Start the PCB X inspection appliance after login
+# Edit the path if you cloned the project somewhere else
+Exec=/home/pi/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/main_software/run_pcbx.sh
+Terminal=false
+X-GNOME-Autostart-enabled=true
