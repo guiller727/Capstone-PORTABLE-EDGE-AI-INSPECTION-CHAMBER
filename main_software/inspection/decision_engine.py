@@ -80,6 +80,11 @@ class ComponentResult:
     ref_w_mm: float = None
     ref_h_mm: float = None
     box_px: tuple = None
+    # Detected box size (mm, canvas-aligned). Information only - recorded so that a
+    # partial-visibility check can later be calibrated on real chamber captures
+    # (docs/v5_weakness_review.md, section 2). NOT used by any rule.
+    det_w_mm: float = None
+    det_h_mm: float = None
     message: str = ""
 
 
@@ -150,7 +155,8 @@ def evaluate_side(side, components, observed, matches, t_high, duplicate_iou=0.4
         dx, dy = o.x_mm - c["x_mm"], o.y_mm - c["y_mm"]
         det = dict(detected_class=o.cls, conf=round(o.conf, 3), x_mm=round(o.x_mm, 3),
                    y_mm=round(o.y_mm, 3), dx_mm=round(dx, 3), dy_mm=round(dy, 3),
-                   offset_mm=round(dist, 3), box_px=o.box_px)
+                   offset_mm=round(dist, 3), box_px=o.box_px,
+                   det_w_mm=round(o.w_mm, 3), det_h_mm=round(o.h_mm, 3))
         if o.conf < t_high:
             results.append(ComponentResult(status=UNCERTAIN, rule="R2",
                            message=f"{c['id']} uncertain ({o.cls} {o.conf:.2f})", **base, **det))

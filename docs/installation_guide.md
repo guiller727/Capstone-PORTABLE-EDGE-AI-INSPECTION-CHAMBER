@@ -23,6 +23,8 @@ chmod +x install_pi.sh run_pcbx.sh ../hardware_test_software/run_hardware_test.s
 sudo reboot
 ```
 
+**Lighting (current):** plug the two USB light bars into their **own** two-port USB wall charger, not into the Pi (`hardware/usb_lighting.md`). `config.py` is already set to `LIGHTING["backend"] = "dummy"`, so nothing else is needed. `install_pi.sh` still enables SPI for the inactive WS2812B alternative; that is harmless.
+
 Then:
 ```bash
 source ~/pcbx-venv/bin/activate

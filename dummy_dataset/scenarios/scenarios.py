@@ -179,4 +179,17 @@ SCENARIOS = [
     S("H08", "H review", "Unsupported classes: good board with the V3 public-data profile",
       profile="pcb_x_public_demo", expect={"verdict": "REVIEW"},
       note="Classes the model cannot detect are NOT_CHECKED (R10) -> never PASS."),
+
+    # ---------------------------------------------------------------- added in V7 (appended so the
+    # generator's per-position jitter of the earlier 53 scenarios stays identical)
+    S("A06", "A good", "Good board flipped AND rotated 90 deg", flipped=True, orient=(90, 90),
+      photo_runs=False, expect={"verdict": "PASS"}),
+    S("A07", "A good", "Good board flipped AND rotated 180 deg", flipped=True, orient=(180, 180),
+      photo_runs=False, expect={"verdict": "PASS"}),
+    S("A08", "A good", "Good board flipped AND rotated 270 deg", flipped=True, orient=(270, 270),
+      photo_runs=False, expect={"verdict": "PASS"}),
+    S("A09", "A good", "Missing R1 on a board flipped and rotated 90 deg (back faces the upper camera)",
+      back=[("remove", "R1")], flipped=True, orient=(90, 90), photo_runs=False,
+      expect={"verdict": "FAIL", "parts": missing(B, "R1")},
+      note="Checks that the BACK golden reference is applied to the upper camera's image after a flip."),
 ]

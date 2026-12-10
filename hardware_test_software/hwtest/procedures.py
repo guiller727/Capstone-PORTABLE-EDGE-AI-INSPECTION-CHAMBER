@@ -20,6 +20,7 @@ import cv2
 import numpy as np
 
 import config as C
+from hwtest.hardware import external_lighting_configured
 from vision.quality import check_quality
 
 PASS, FAIL, REVIEW = "PASS", "FAIL", "REVIEW"
@@ -59,6 +60,8 @@ def save(result: TestResult, out_dir):
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = result.name.lower().replace(" ", "_").replace("/", "-")
     for label, img in result.images.items():
+        if label in result.data.get("files", {}):
+            continue                                   # already saved + verified by _store()
         cv2.imwrite(str(out_dir / f"{stem}_{label}.jpg"), img, [cv2.IMWRITE_JPEG_QUALITY, 92])
     with open(out_dir / "results.jsonl", "a") as f:
         f.write(json.dumps({"time": datetime.now().isoformat(timespec="seconds"),
@@ -72,14 +75,42 @@ def _mean_center(img):
     return float(g[h // 4: 3 * h // 4, w // 4: 3 * w // 4].mean())
 
 
+def _stem(name):
+    for ch in "()+/":
+        name = name.replace(ch, " ")
+    return "_".join(name.lower().split())
+
+
+def _store(r, label, img, out_dir):
+    """Check the frame is a real picture, save it as PNG and READ IT BACK.
+    Returns (status, text): PASS, REVIEW (blank-looking frame) or FAIL."""
+    if img is None or getattr(img, "size", 0) == 0 or img.ndim < 2:
+        return FAIL, f"{label}: empty frame"
+    if float(img.std()) < 2.0:
+        return REVIEW, f"{label}: frame is uniform (std {float(img.std()):.1f}) - lens covered or no light?"
+    if out_dir is None:
+        return PASS, f"{label}: {img.shape[1]}x{img.shape[0]} (not saved: no output folder)"
+    path = Path(out_dir) / f"{_stem(r.name)}_{label}.png"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not cv2.imwrite(str(path), img):
+        return FAIL, f"{label}: could not write {path}"
+    back = cv2.imread(str(path), cv2.IMREAD_UNCHANGED)
+    if back is None or back.shape != img.shape:
+        return FAIL, f"{label}: saved file {path} cannot be read back"
+    r.data.setdefault("files", {})[label] = str(path)
+    return PASS, f"{label}: saved and re-read OK -> {path}"
+
+
 def _quality(img):
     ok, metrics, reasons = check_quality(img, C.QUALITY)
     return ok, {k: round(float(v), 3) for k, v in metrics.items()}, reasons
 
 
 # ------------------------------------------------------------------ A/B camera N
-def camera_test(rig, index, preview_s=2.0, light=True, on_frame=None):
-    """Detect -> open -> live preview -> still capture -> (save/display by caller) -> release."""
+def camera_test(rig, index, preview_s=2.0, light=True, on_frame=None, out_dir=None):
+    """Detect -> open -> live preview -> still capture -> save + read back -> release.
+    A camera is only PASS when a real, readable picture was saved - not when it merely opens.
+    External lighting (USB bars): no LED command is sent; the bars must already be on."""
     slot = rig.slots[index]
     r = TestResult(f"Camera {index} test")
     r.data["camera"] = slot.label
@@ -87,16 +118,20 @@ def camera_test(rig, index, preview_s=2.0, light=True, on_frame=None):
     r.step(f"detect {slot.label}: {detail}", found)
     if not found:
         return r.done(FAIL, f"{slot.label} not detected - {detail}")
+    switch = light and not rig.external
+    r.data["lighting"] = rig.leds.backend
     try:
         rig.release(index)
+        t0 = time.perf_counter()
         rig.open(index)
-        r.step("opened (exposure/focus/white balance applied from config)")
+        r.data["open_s"] = round(time.perf_counter() - t0, 3)
+        r.step(f"opened in {r.data['open_s']:.2f} s (exposure/focus/white balance from config)")
     except Exception as exc:
         r.step(f"open failed: {exc}", False)
         return r.done(FAIL, f"{slot.label} detected but cannot be opened: {exc}")
     try:
         frames, t_end = 0, time.perf_counter() + preview_s
-        if light:
+        if switch:
             rig.leds.on(slot.led, f"LED {index} on for preview")
         while time.perf_counter() < t_end:
             img = rig.cams[index].capture(fresh=False)
@@ -107,32 +142,38 @@ def camera_test(rig, index, preview_s=2.0, light=True, on_frame=None):
         r.data["preview_frames"] = frames
         r.data["preview_fps"] = round(frames / max(preview_s, 1e-6), 1)
         r.step(f"live preview: {frames} frames in {preview_s:.1f} s")
-        img = rig.capture(index, light=light)
+        t0 = time.perf_counter()
+        img = rig.capture(index, light=switch)
+        r.data["capture_s"] = round(time.perf_counter() - t0, 3)
         r.images["still"] = img
-        r.step(f"still captured {img.shape[1]}x{img.shape[0]}")
+        r.step(f"still captured {img.shape[1]}x{img.shape[0]} in {r.data['capture_s']:.2f} s")
     except Exception as exc:
         rig.leds.all_off("error")
         r.step(f"capture failed: {exc}", False)
         rig.release(index)
         return r.done(FAIL, f"{slot.label} opened but did not deliver a frame: {exc}")
+    st, text = _store(r, "still", img, out_dir)
+    r.step(text, st == PASS)
     try:
         rig.release(index)
         r.step("camera released")
     except Exception as exc:
         r.step(f"release failed: {exc}", False)
         return r.done(REVIEW, f"{slot.label} captured, but did not close cleanly: {exc}")
+    if st != PASS:
+        return r.done(st, f"{slot.label}: {text}")
     ok, metrics, reasons = _quality(img)
     r.data["quality"] = metrics
     if not ok:
         r.step("image quality: " + "; ".join(reasons), False)
         return r.done(REVIEW, f"{slot.label} works, but the image is not usable yet: "
-                              + "; ".join(reasons) + " (focus / exposure / LED)")
+                              + "; ".join(reasons) + " (focus / exposure / lighting)")
     r.step("image quality OK")
-    return r.done(PASS, f"{slot.label} detected, opened, previewed, captured and released")
+    return r.done(PASS, f"{slot.label} detected, opened, previewed, captured, saved + re-read, released")
 
 
 # ------------------------------------------------------------------ C both cameras
-def both_cameras_test(rig, light=True):
+def both_cameras_test(rig, light=True, out_dir=None):
     """Both cameras OPEN at the same time in one session; frames captured one after the other."""
     r = TestResult("Both cameras accessible")
     for i in (0, 1):
@@ -155,15 +196,23 @@ def both_cameras_test(rig, light=True):
     try:
         imgs = {}
         for i in (0, 1):
-            imgs[i] = rig.capture(i, light=light)
+            t0 = time.perf_counter()
+            imgs[i] = rig.capture(i, light=light and not rig.external)
+            r.data[f"camera{i}_capture_s"] = round(time.perf_counter() - t0, 3)
             r.images[f"camera{i}"] = imgs[i]
-            r.step(f"Camera {i} frame {imgs[i].shape[1]}x{imgs[i].shape[0]} (other camera still open)")
-        again = rig.capture(0, light=light)
+            r.step(f"Camera {i} frame {imgs[i].shape[1]}x{imgs[i].shape[0]} in "
+                   f"{r.data[f'camera{i}_capture_s']:.2f} s (other camera still open)")
+        again = rig.capture(0, light=light and not rig.external)
         r.step("Camera 0 captured again after Camera 1 (no interference)")
     except Exception as exc:
         rig.leds.all_off("error")
         r.step(f"capture failed: {exc}", False)
         return r.done(FAIL, f"both cameras opened, but sequential capture failed: {exc}")
+    for i in (0, 1):
+        st, text = _store(r, f"camera{i}", imgs[i], out_dir)
+        r.step(text, st == PASS)
+        if st != PASS:
+            return r.done(st, text)
     same = imgs[0].shape == imgs[1].shape and float(np.abs(imgs[0].astype(int) - imgs[1]).mean()) < 1.0
     r.data["frames_identical"] = bool(same)
     r.data["camera0_repeat_shape"] = list(again.shape)
@@ -180,6 +229,9 @@ def led_test(rig, index, hold_s=2.0, confirm=None):
     slot = rig.slots[index]
     strip = slot.led
     r = TestResult(f"LED {index} test")
+    if rig.external:
+        return r.done(REVIEW, "not applicable: the USB light bars are powered externally and cannot be "
+                              "switched by the Pi - use the Lighting checklist")
     r.data["strip"] = strip
     cam_ok = True
     try:
@@ -237,6 +289,9 @@ def sequence_test(rig, settle_s=None, on_step=None):
     """LED 0 ON -> Camera 0 -> LED 0 OFF -> LED 1 ON -> Camera 1 -> LED 1 OFF -> show both."""
     settle = C.LED_SETTLE_S if settle_s is None else float(settle_s)
     r = TestResult("Full LED + camera sequence")
+    if rig.external:
+        return r.done(REVIEW, "not applicable with external always-on lighting - use the combined "
+                              "capture test")
     r.data["settle_s"] = settle
 
     def say(text, ok=True):
@@ -283,6 +338,103 @@ def sequence_test(rig, settle_s=None, on_step=None):
     if problems:
         return r.done(REVIEW, "sequence ran, but " + " | ".join(problems))
     return r.done(PASS, "LED 0 -> Camera 0 -> LED 1 -> Camera 1 completed; both LEDs off")
+
+
+# ------------------------------------------------------------------ external lighting (current)
+def combined_capture_test(rig, settle_s=None, on_step=None, out_dir=None):
+    """CURRENT PROTOTYPE: both USB light bars ON externally -> stabilization delay ->
+    Camera 0 capture -> Camera 1 capture -> both bars stay ON. No LED command is sent.
+    PASS = both cameras delivered readable, saved, usable pictures. It does NOT prove the
+    bars are lit as intended or that the lighting is good - that is the Lighting
+    checklist and the optical validation (docs/hardware/usb_lighting.md)."""
+    settle = C.LED_SETTLE_S if settle_s is None else float(settle_s)
+    r = TestResult("Combined capture (both lights on)")
+    r.data.update(settle_s=settle, lighting=rig.leds.backend)
+
+    def say(text, ok=True):
+        r.step(text, ok)
+        if on_step:
+            on_step(text)
+
+    if not rig.external:
+        return r.done(REVIEW, "this test is for external always-on lighting (config LIGHTING backend "
+                              "'dummy'); with switched LEDs use the full sequence")
+    n_cmd = getattr(rig.leds, "commands", 0)
+    say("Both USB light bars must be ON (external USB charger) - not controlled by this software")
+    try:
+        for i in (0, 1):
+            t0 = time.perf_counter()
+            rig.open(i)
+            r.data[f"camera{i}_open_s"] = round(time.perf_counter() - t0, 3)
+        say("Camera 0 and Camera 1 open")
+    except Exception as exc:
+        say(f"camera initialisation / access error: {exc}", False)
+        return r.done(FAIL, f"cameras could not be opened: {exc}")
+    say(f"stabilization delay {settle:.2f} s")
+    time.sleep(settle)
+    for i in (0, 1):
+        try:
+            t0 = time.perf_counter()
+            img = rig.cams[i].capture(fresh=True)
+            r.data[f"camera{i}_capture_s"] = round(time.perf_counter() - t0, 3)
+        except Exception as exc:
+            say(f"Camera {i} capture failed: {exc}", False)
+            return r.done(FAIL, f"Camera {i} capture failed: {exc} (lights stay on - nothing switched)")
+        r.images[f"camera{i}"] = img
+        say(f"Camera {i} captured {img.shape[1]}x{img.shape[0]} in {r.data[f'camera{i}_capture_s']:.2f} s")
+        st, text = _store(r, f"camera{i}", img, out_dir)
+        say(text, st == PASS)
+        if st != PASS:
+            return r.done(st, text)
+    say("both light bars remain ON (no LED command was sent)")
+    r.data["led_commands_sent"] = getattr(rig.leds, "commands", 0) - n_cmd
+    problems = []
+    for i in (0, 1):
+        ok, metrics, reasons = _quality(r.images[f"camera{i}"])
+        r.data[f"camera{i}_quality"] = metrics
+        if not ok:
+            problems.append(f"Camera {i}: " + "; ".join(reasons))
+    if problems:
+        return r.done(REVIEW, "pictures captured, but not usable: " + " | ".join(problems)
+                      + " - check that both light bars are ON, focus and exposure")
+    return r.done(PASS, "Camera 0 and Camera 1 captured readable, usable pictures with the external "
+                        "lights on (illumination itself: see the Lighting checklist)")
+
+
+CHECKLIST = [
+    ("software", "Software lighting configuration: LIGHTING backend is 'dummy' (no LED control)"),
+    ("charger", "The separate two-port USB wall charger is plugged in and switched on "
+                "(it is NOT the Raspberry Pi's power supply)"),
+    ("not_on_pi", "Neither light bar is connected to the Raspberry Pi's USB ports or GPIO pins"),
+    ("bar0", "LED Bar 0 (Camera 0's side) is lit: cool white, even along its length, no visible flicker"),
+    ("bar1", "LED Bar 1 (Camera 1's side) is lit: cool white, even along its length, no visible flicker"),
+    ("images", "Saved combined-capture images reviewed: board evenly lit, no glare hiding small parts, "
+               "no strong light from the other side, no bright holes"),
+]
+
+
+def lighting_checklist(rig, answer):
+    """Manual verification of the external lighting. `answer(item_text)` returns True / False / None
+    (None = not checked). Only the software item is checked automatically."""
+    r = TestResult("Lighting checklist")
+    states = {}
+    for key, text in CHECKLIST:
+        if key == "software":
+            ok = rig.external and external_lighting_configured()
+            states[key] = "software-verified" if ok else "WRONG"
+            r.step(f"{text}: {'verified in software' if ok else 'NOT dummy - check config.py'}", ok)
+            continue
+        a = answer(text)
+        states[key] = {True: "confirmed by operator", False: "NOT OK (operator)", None: "not checked"}[a]
+        r.step(f"{text}: {states[key]}", a is True)
+    r.data["items"] = states
+    if any(v.startswith("NOT") or v == "WRONG" for v in states.values()):
+        return r.done(FAIL, "lighting not as specified: " + ", ".join(k for k, v in states.items()
+                                                                     if v.startswith("NOT") or v == "WRONG"))
+    if any(v == "not checked" for v in states.values()):
+        return r.done(REVIEW, "not all lighting items were checked by a person")
+    return r.done(PASS, "lighting configuration verified in software; charger, both bars and image "
+                        "illumination confirmed by the operator")
 
 
 # ------------------------------------------------------------------ G orientation

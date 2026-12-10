@@ -10,8 +10,8 @@ The original mechanical/electrical design notes are in `history/A_Hardware.md`.
 |---|---|
 | Raspberry Pi 5, 4 GB | runs everything (NCNN inference on the CPU) |
 | 2 × Raspberry Pi Camera Module 3 (IMX708) | `lower` on **CAM/DISP0** (looks up), `upper` on **CAM/DISP1** (looks down). Pi 5 needs the *Standard-Mini* (22-pin) camera cables. |
-| 2 × WS2812B strip, 24 LEDs each | `top` strip lights the upper camera's view, `bottom` strip the lower camera's view |
-| 5 V LED supply + 3.3 V→5 V level shifter (data) | LED power; common ground with the Pi |
+| 2 × USB COB/LED light bar, cool white ≈ 6000–6500 K, frosted diffuser | **current lighting**: LED Bar 0 on Camera 0's side, LED Bar 1 on Camera 1's side, always on |
+| 1 × two-port USB wall charger (separate from the Pi supply) | powers the two light bars; not connected to the Pi |
 | Push button, drawer/door switch, status LED | START (GPIO17, pin 11), door (GPIO27, pin 13), status LED (GPIO22, pin 15) |
 | Waveshare 7 inch HDMI LCD (B), code 10829 | 800 × 480 panel (the UI is checked at 800 × 400 and 800 × 480) |
 | Matte nest / tray | **near-white or near-black** (see §5) |
@@ -23,22 +23,25 @@ The original mechanical/electrical design notes are in `history/A_Hardware.md`.
 | connector / `camera_num` | CAM1 / 1 | CAM0 / 0 |
 | still size | 2304 × 1296 (2 × 2 binned) | same |
 | controls | ExposureTime 8000 µs, AnalogueGain 1.0, AWB off with ColourGains (1.8, 1.6), manual focus LensPosition 8.0 dioptres (= 0.125 m) | same |
-| LED strip (`led`) | `top` | `bottom` |
-| flush frames after LED on | 2 | 2 |
+| LED strip (`led`) – only used by the inactive switched-LED backends | `top` | `bottom` |
+| frames discarded before each capture (`flush_frames`) | 2 | 2 |
 
 * Check the numbering on the Pi with `rpicam-hello --list-cameras`. libcamera normally reports CAM0 as 0 and CAM1 as 1.
 * If the numbering differs, change `camera_num`. The Hardware Test Software shows which camera is which.
-* Both cameras are **opened once and stay open** for the session. Captures are **sequential**: upper, then lower, one LED strip at a time (`CAMERA_ORDER`).
+* Both cameras are **opened once and stay open** for the session. Captures are **sequential**: upper, then lower (`CAMERA_ORDER`), with both USB light bars on (current lighting).
 
-## 3. Lighting (`config.LIGHTING`)
+## 3. Lighting (current prototype: always-on USB light bars)
 
-* Backend `ws2812_spi`: one data line from **SPI0 MOSI = GPIO10 (pin 19)** at 6.4 MHz.
-  * The WS2812 waveform is generated as SPI bytes (`lighting/led_controller.py`), because the PWM/DMA method does not work the same way on the Pi 5's RP1 chip.
-  * Enable SPI (`install_pi.sh` does it).
-* The two strips are **chained**: LEDs 1–24 = `top`, LEDs 25–48 = `bottom`, colour order GRB, white at brightness 0.6 (keep < 0.8 for current and heat).
-* `LedController.light(side)` sends **one frame** with only that strip on. The Main Software never lights both strips during inspection.
-* `LED_SETTLE_S = 0.30` s between LED on and capture (TUNE).
-* Alternative backend `gpio_mosfet` (two plain white strips on GPIO12/13 through MOSFETs) and `dummy` (no hardware).
+Full details, power checks and the optical validation: **`hardware/usb_lighting.md`**.
+
+* Two USB light bars on their own two-port USB wall charger, ON continuously. They are not connected to the Pi (no USB, no GPIO).
+* `config.py`: `LIGHTING["backend"] = "dummy"`. The software never switches lights. The capture sequence's LED calls are no-ops, and `LED_SETTLE_S` (0.30 s) acts as a stabilization delay before each capture.
+* Cameras still capture one after the other (upper, then lower) with both lights on.
+* **Must be verified in the chamber:** light leaking to the opposite camera, glare and bright holes (`hardware/usb_lighting.md` §4).
+
+**Inactive alternatives** (code kept, not used): `ws2812_spi` and `gpio_mosfet`. Their settings stay in `config.LIGHTING`. See `hardware/LED_SYNCHRONIZATION_FUTURE.md`.
+* `ws2812_spi`: two chained WS2812B strips (24 + 24 LEDs, GRB) on SPI0 MOSI GPIO10, 6.4 MHz.
+* `gpio_mosfet`: two plain strips on GPIO12/13 through MOSFET modules.
 
 ## 4. Display
 
@@ -57,22 +60,32 @@ A 90°-rotated board needs 115 mm + margin of vertical field of view. At 2304 ×
 
 ## 6. Hardware Test Software (check before inspection)
 
-`hardware_test_software/run_hardware_test.sh`. Stop the Main Software first: only one program can own the cameras and the SPI LEDs.
+`hardware_test_software/run_hardware_test.sh`. Stop the Main Software first: only one program can own the cameras.
+
+With the current lighting (`dummy` backend) the program runs in **external-lighting mode**:
+
+| Test | Checks |
+|---|---|
+| Camera 0 / Camera 1 | detected (libcamera), opened, live preview, still captured, **saved as PNG and read back**, released; open/capture time; quality values |
+| Both cameras | both open at once, sequential capture, Camera 0 again after Camera 1, pictures differ, both saved and read back |
+| **Combined capture** | both lights on (externally) → stabilization delay → Camera 0 → Camera 1 → lights stay on. Durations, image paths, quality values; **0 LED commands sent** |
+| **Lighting checklist** | software config (automatic) + operator confirms: charger on, bars not on the Pi, LED Bar 0 lit, LED Bar 1 lit, saved images reviewed |
+| Orientation test | 8 guided placements (front up / back up – physically flipped – × 0/90/180/270°). Each runs the combined capture and the Main Software's analysis: side per camera, rotation correction, inspection verdict |
 
 | Name in the program | Hardware (from config) |
 |---|---|
 | Camera 0 | `lower` camera, CAM0 |
 | Camera 1 | `upper` camera, CAM1 |
-| LED 0 | `bottom` strip, LEDs 25–48 (lights Camera 0's view) |
-| LED 1 | `top` strip, LEDs 1–24 (lights Camera 1's view) |
+| LED Bar 0 | the bar on Camera 0's side |
+| LED Bar 1 | the bar on Camera 1's side |
 
-Tests:
-* Camera 0, Camera 1 (detect, open, live preview, still, save, release);
-* Both cameras (open together, capture one after the other, no interference);
-* LED 0 / LED 1 on, off and test (verified by the brightness of the paired camera, else by the operator);
-* **Full sequence:** LED 0 ON → Camera 0 → LED 0 OFF → LED 1 ON → Camera 1 → LED 1 OFF → both images shown. A failed capture switches all LEDs off. Both strips are never on together; this is enforced by `SafeLeds` and recorded.
-* **Orientation test:** 8 guided placements (front up / back up – physically flipped – × 0/90/180/270°). Each runs the full sequence and the Main Software's own analysis (side identification, rotation, inspection verdict).
+**Status meanings:**
+* **PASS** = the operation succeeded and was verified.
+* **FAIL** = it failed.
+* **REVIEW** = the hardware was found but the result could not be completed or verified. Example: lights cannot be confirmed by software, so the checklist stays REVIEW until a person answers.
 
-Note: the user-facing step order (Camera 0 first) differs from the Main Software's inspection order (`CAMERA_ORDER` = upper/Camera 1 first). Both are sequential with one strip on at a time. Sides are identified from the markings, not from the camera.
+A camera is never PASS just because it opens; it must deliver a readable, saved picture.
 
-Results: `hardware_test_software/output/<date_time>/` (images, `results.jsonl`) and `output/hardware_test.log`.
+Results: `hardware_test_software/output/<date_time>/` (PNG images, `results.jsonl`) and `output/hardware_test.log`.
+
+With a switched-LED backend (inactive alternative), the program shows the LED 0/1 ON/OFF/test buttons and the LED 0 → Camera 0 → LED 1 → Camera 1 sequence instead.

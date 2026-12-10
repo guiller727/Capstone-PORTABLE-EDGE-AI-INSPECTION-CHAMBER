@@ -19,9 +19,9 @@ Capstone project: a portable chamber that inspects the **PCB X** power-supply bo
 
 | Program | Folder | Use | Hardware |
 |---|---|---|---|
-| **Main Software** | `main_software/` | The chamber application: START button → LEDs + both cameras → inspection → verdict | Raspberry Pi 5, 2 × Camera Module 3, WS2812B LEDs, 7" LCD |
+| **Main Software** | `main_software/` | The chamber application: START button → both cameras → inspection → verdict | Raspberry Pi 5, 2 × Camera Module 3, WS2812B LEDs, 7" LCD |
 | **Test Software** | `test_software/` | Inspect photos chosen from files (same models, golden reference and code as the Main Software) | Any PC (Windows/Linux/macOS) or the Pi |
-| **Hardware Test Software** | `hardware_test_software/` | Check cameras, LED strips, the LED + camera sequence and the 4 placement orientations | Raspberry Pi (or `--simulate` on a PC) |
+| **Hardware Test Software** | `hardware_test_software/` | Check both cameras, a combined capture with the lights on, the lighting (checklist) and the 4 placement orientations | Raspberry Pi (or `--simulate` on a PC) |
 
 The Test Software and the Hardware Test Software **import their inspection code, models and configuration from `main_software/`**, so all three always use the same code. Each program starts independently.
 
@@ -43,7 +43,7 @@ Details of every folder and important file: [`docs/technical_handoff.md`](docs/t
 
 ## Requirements
 
-**Hardware (chamber):** Raspberry Pi 5 (4 GB); 2 × Raspberry Pi Camera Module 3 (CSI CAM0 and CAM1); 2 × WS2812B LED strips, 24 + 24 LEDs, chained on one data line from SPI0 MOSI (GPIO10); 5 V LED supply with level shifter; START button (GPIO17), drawer switch (GPIO27), optional status LED (GPIO22); Waveshare 7 inch HDMI LCD (B), code 10829 (800 × 480; the UI is also checked at 800 × 400). See `docs/hardware_guide.md`.
+**Hardware (chamber):** Raspberry Pi 5 (4 GB) with its own 27 W supply; 2 × Raspberry Pi Camera Module 3 (CSI CAM0 and CAM1); **lighting: 2 × USB COB/LED light bars (cool white, diffused) on a separate two-port USB wall charger, always on, not connected to the Pi** (`LIGHTING` backend `dummy`; details `docs/hardware/usb_lighting.md`); START button (GPIO17), drawer switch (GPIO27), optional status LED (GPIO22); Waveshare 7 inch HDMI LCD (B), code 10829 (800 × 480; the UI is also checked at 800 × 400). See `docs/hardware_guide.md`.
 
 **Software:**
 * Pi: Raspberry Pi OS 64-bit (Bookworm) and Python 3.11+; packages from `main_software/install_pi.sh`.

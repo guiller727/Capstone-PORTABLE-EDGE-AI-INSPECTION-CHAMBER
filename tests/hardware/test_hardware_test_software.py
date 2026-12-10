@@ -1,4 +1,6 @@
-"""Hardware Test Software logic, on SIMULATED cameras/LEDs (hwtest/sim.py).
+"""Hardware Test Software logic for the INACTIVE switched-LED alternative (ws2812_spi /
+gpio_mosfet), on SIMULATED cameras/LEDs (hwtest/sim.py). The current lighting (external
+USB bars, backend "dummy") is tested in test_v7_external_lighting.py.
 These prove the program's behaviour (order, LED safety, error handling), not the hardware."""
 import pytest
 
@@ -30,7 +32,7 @@ def test_mapping_rejects_duplicate_camera_numbers():
 
 
 def test_sequence_exact_order_and_never_both_on():
-    rig = make_sim_rig()
+    rig = make_sim_rig(external=False)
     try:
         res = P.sequence_test(rig, settle_s=0.0)
         assert res.status == "PASS", res.summary
@@ -47,7 +49,7 @@ def test_sequence_exact_order_and_never_both_on():
 
 
 def test_capture_failure_switches_leds_off_and_fails():
-    rig = make_sim_rig(broken_cameras={1})
+    rig = make_sim_rig(external=False, broken_cameras={1})
     try:
         res = P.sequence_test(rig, settle_s=0.0)
         assert res.status == "FAIL" and "camera0" in res.images and "camera1" not in res.images
@@ -57,7 +59,7 @@ def test_capture_failure_switches_leds_off_and_fails():
 
 
 def test_led_verified_by_camera_and_dead_led_fails():
-    rig = make_sim_rig(dead_leds={"top"})
+    rig = make_sim_rig(external=False, dead_leds={"top"})
     try:
         ok = P.led_test(rig, [i for i in (0, 1) if rig.slots[i].led == "bottom"][0], hold_s=0.0)
         dead = P.led_test(rig, [i for i in (0, 1) if rig.slots[i].led == "top"][0], hold_s=0.0)
@@ -68,7 +70,7 @@ def test_led_verified_by_camera_and_dead_led_fails():
 
 
 def test_led_without_camera_needs_operator():
-    rig = make_sim_rig(missing_cameras={0, 1})
+    rig = make_sim_rig(external=False, missing_cameras={0, 1})
     try:
         assert P.led_test(rig, 0, hold_s=0.0).status == "REVIEW"
         assert P.led_test(rig, 0, hold_s=0.0, confirm=lambda q: True).status == "PASS"
@@ -79,7 +81,7 @@ def test_led_without_camera_needs_operator():
 
 
 def test_camera_tests_and_both_cameras():
-    rig = make_sim_rig(missing_cameras={1})
+    rig = make_sim_rig(external=False, missing_cameras={1})
     try:
         assert P.camera_test(rig, 0, preview_s=0.0).status == "PASS"
         assert P.camera_test(rig, 1, preview_s=0.0).status == "FAIL"
@@ -90,7 +92,7 @@ def test_camera_tests_and_both_cameras():
 
 def test_orientation_analysis_uses_main_software():
     pytest.importorskip("ncnn")
-    rig = make_sim_rig()
+    rig = make_sim_rig(external=False)
     an = P.Analyzer()
     assert not an.problems, an.problems
     recs = []

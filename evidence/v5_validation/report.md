@@ -130,3 +130,20 @@ Capture with the **chamber cameras** (Hardware Test Software → "Full sequence"
 4. Keep 3 good boards and half of the defect images **out of training** as the validation set.
 
 Annotation: use `training/pcbx_v5/label_studio/` (13 classes). Retrain from `training/checkpoints/v5/v5_pcbx_yolo26n.pt` with `training/pcbx_v5/train_v5.py` and call the result V5.1.
+
+
+---
+
+## V7 addendum (2026-12-10)
+
+* **4 scenarios added** (appended, so the earlier 53 images are byte-identical, per the SHA-256 in `manifest.json`):
+  * A06–A08: good board **physically flipped and rotated** 90/180/270°;
+  * A09: missing R1 on a flipped + 90° board.
+* **Results:** A06–A09 correct in both applications.
+  * After a flip, the upper camera's image is identified as Side B (bottom) and inspected against the **back** golden reference, with the rotation corrected (270/180/90). In A09, R1 is reported MISSING.
+  * Rotating one side by 180° (A03) and flipping (A05) are handled as different cases, as they should be.
+* **Re-run of all 57 scenarios after the V7 changes:** verdicts and part statuses of the original 53 are **identical** to V6. Main vs Test agree on 56/57 (H01 by design).
+* **Main Software outcomes (57):** 42 correct, 5 correct verdict with a different reason, 1 safe REVIEW, **6 false PASS (unchanged)**, 2 false FAIL, 1 other.
+* **Root-cause review of every weakness, with new regression tests:** `docs/v5_weakness_review.md`.
+  * Correction to W6 above: the quality gate measures the **central 60 % of the frame** (background included), not the whole frame.
+  * Correction to the stale V6 manifest: C03, G06, H01 and H02 had been regenerated after the V6 harness fixes; `manifest.json` now lists their current checksums.

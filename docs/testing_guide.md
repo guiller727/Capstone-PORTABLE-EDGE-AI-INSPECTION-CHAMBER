@@ -63,8 +63,8 @@ python tests/validation/make_report_table.py        # -> results_table.md
 |---|---|---|
 | H1 | Camera 0, Camera 1 | PASS: detected, preview, still sharp and exposed (quality gate) |
 | H2 | Both cameras | PASS: both open together, sequential capture, different pictures |
-| H3 | LED 0, LED 1 | PASS: brightness rise ≥ 12 grey levels in the paired camera, and back off. Note the cross-talk value (light reaching the other camera) |
-| H4 | Full sequence | PASS: order LED0 → Cam0 → LED1 → Cam1, both LEDs never on, images sharp |
+| H3 | Lighting checklist (external USB bars) | PASS only when a person confirmed: separate charger on, bars not on the Pi, LED Bar 0 lit, LED Bar 1 lit, saved images reviewed |
+| H4 | Combined capture (both lights on) | PASS: both cameras deliver readable, saved, usable images; 0 LED commands; then optical checks O1–O10 in `hardware/usb_lighting.md` §4 |
 | H5 | 8 placements | PASS: correct side per camera, 4 different rotation corrections per face, verdict PASS for a good board |
 | H6 | Main Software, 10 good boards × 4 orientations | all PASS (or REVIEW with a stated reason) |
 | H7 | Main Software, real defect boards (capture list in the validation report) | FAIL for each confirmed defect |

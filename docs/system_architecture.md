@@ -8,7 +8,7 @@
  (Picamera2,     |          fiducials) -> preprocessing -> component_detection (NCNN)  |
   file, uvc)     |          -> coordinate_extraction (px -> mm)                        |
  lighting/ ----> | inspection/: runner.InspectionSystem (capture sequence, sides)      |
- (WS2812 SPI)    |              component_matching (Hungarian) -> decision_engine      |
+ (dummy = USB)   |              component_matching (Hungarian) -> decision_engine      |
  hardware/ ----> |              golden_reference, profile                              |
  (button, door)  | storage/: result_logger (CSV/JSON), image_logger, report (HTML)     |
                  | gui/: interface.App, settings, history, overlay, theme              |

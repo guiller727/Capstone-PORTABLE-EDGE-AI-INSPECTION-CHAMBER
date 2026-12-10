@@ -1,51 +1,54 @@
-PCB X Hardware Test - SIMULATION - output /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_105442
-  Camera 0 = 'lower' (CAM0), lit by LED 0 = 'bottom' strip
-  Camera 1 = 'upper' (CAM1), lit by LED 1 = 'top' strip
-  LED backend dummy, settle 0.3 s
+PCB X Hardware Test - SIMULATION - output /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805
+  Camera 0 = 'lower' (CAM0), Camera 1 = 'upper' (CAM1)
+  Lighting: dummy (external USB light bars, always on) - both USB light bars must be ON from their own charger;
+  this program cannot switch them and sends no LED commands.
+  stabilization / LED settle delay 0.3 s
 
-[PASS  ] Camera 0 test: Camera 0 (lower, CAM0) detected, opened, previewed, captured and released
+[PASS  ] Camera 0 test: Camera 0 (lower, CAM0) detected, opened, previewed, captured, saved + re-read, released
      0.000s    detect Camera 0 (lower, CAM0): simulated camera
-     0.000s    opened (exposure/focus/white balance applied from config)
-     1.014s    live preview: 1 frames in 0.5 s
-     1.332s    still captured 2304x1296
-     1.332s    camera released
-     1.337s    image quality OK
+     0.000s    opened in 0.00 s (exposure/focus/white balance from config)
+     0.885s    live preview: 1 frames in 0.3 s
+     0.899s    still captured 2304x1296 in 0.01 s
+     1.023s    still: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/camera_0_test_still.png
+     1.023s    camera released
+     1.029s    image quality OK
 
-[PASS  ] Camera 1 test: Camera 1 (upper, CAM1) detected, opened, previewed, captured and released
+[PASS  ] Camera 1 test: Camera 1 (upper, CAM1) detected, opened, previewed, captured, saved + re-read, released
      0.000s    detect Camera 1 (upper, CAM1): simulated camera
-     0.000s    opened (exposure/focus/white balance applied from config)
-     0.513s    live preview: 2 frames in 0.5 s
-     0.833s    still captured 2304x1296
-     0.833s    camera released
-     0.838s    image quality OK
+     0.000s    opened in 0.00 s (exposure/focus/white balance from config)
+     0.387s    live preview: 1 frames in 0.3 s
+     0.402s    still captured 2304x1296 in 0.01 s
+     0.529s    still: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/camera_1_test_still.png
+     0.529s    camera released
+     0.535s    image quality OK
 
 [PASS  ] Both cameras accessible: Camera 0 and Camera 1 open in the same session; sequential capture works
      0.000s    detect Camera 0: simulated camera
      0.000s    detect Camera 1: simulated camera
      0.000s    Camera 0 open
      0.000s    Camera 1 open (Camera 0 still open)
-     0.319s    Camera 0 frame 2304x1296 (other camera still open)
-     0.645s    Camera 1 frame 2304x1296 (other camera still open)
-     0.964s    Camera 0 captured again after Camera 1 (no interference)
+     0.020s    Camera 0 frame 2304x1296 in 0.02 s (other camera still open)
+     0.036s    Camera 1 frame 2304x1296 in 0.02 s (other camera still open)
+     0.050s    Camera 0 captured again after Camera 1 (no interference)
+     0.174s    camera0: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/both_cameras_accessible_camera0.png
+     0.310s    camera1: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/both_cameras_accessible_camera1.png
 
-[PASS  ] LED 0 test: LED 0 lights Camera 0's view (+119) and switches off
-     0.033s    LED 0 ON ('bottom' strip); other strip off
-     0.567s    LED 0 OFF after 0.5 s
-     0.908s    Camera 0 brightness off 7 -> on 126 -> off 7
+[PASS  ] Combined capture (both lights on): Camera 0 and Camera 1 captured readable, usable pictures with the external lights on (illumination itself: see the Lighting checklist)
+     0.000s    Both USB light bars must be ON (external USB charger) - not controlled by this software
+     0.000s    Camera 0 and Camera 1 open
+     0.000s    stabilization delay 0.30 s
+     0.317s    Camera 0 captured 2304x1296 in 0.02 s
+     0.447s    camera0: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/combined_capture_both_lights_on_camera0.png
+     0.464s    Camera 1 captured 2304x1296 in 0.02 s
+     0.591s    camera1: saved and re-read OK -> /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805/combined_capture_both_lights_on_camera1.png
+     0.591s    both light bars remain ON (no LED command was sent)
 
-[PASS  ] LED 1 test: LED 1 lights Camera 1's view (+141) and switches off
-     0.040s    LED 1 ON ('top' strip); other strip off
-     0.578s    LED 1 OFF after 0.5 s
-     0.904s    Camera 1 brightness off 8 -> on 149 -> off 8
+[REVIEW] Lighting checklist: not all lighting items were checked by a person
+     0.000s    Software lighting configuration: LIGHTING backend is 'dummy' (no LED control): verified in software
+     0.000s !! The separate two-port USB wall charger is plugged in and switched on (it is NOT the Raspberry Pi's power supply): not checked
+     0.000s !! Neither light bar is connected to the Raspberry Pi's USB ports or GPIO pins: not checked
+     0.000s !! LED Bar 0 (Camera 0's side) is lit: cool white, even along its length, no visible flicker: not checked
+     0.000s !! LED Bar 1 (Camera 1's side) is lit: cool white, even along its length, no visible flicker: not checked
+     0.000s !! Saved combined-capture images reviewed: board evenly lit, no glare hiding small parts, no strong light from the other side, no bright holes: not checked
 
-[PASS  ] Full LED + camera sequence: LED 0 -> Camera 0 -> LED 1 -> Camera 1 completed; both LEDs off
-     0.000s    both cameras open
-     0.000s    Step 1: LED 0 ON
-     0.300s    Step 1: Camera 0 capture (after 0.30 s)
-     0.317s    Step 1: LED 0 OFF
-     0.317s    Step 2: LED 1 ON
-     0.617s    Step 2: Camera 1 capture (after 0.30 s)
-     0.636s    Step 2: LED 1 OFF
-     0.636s    Step 3: both LEDs OFF; images shown
-
-LEDs off, cameras released. Overall: PASS (SIMULATION). Results: /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_105442
+Cameras released, lights not controlled (external). Overall: REVIEW (SIMULATION). Results: /home/claude/v6/repo/Capstone-PORTABLE-EDGE-AI-INSPECTION-CHAMBER/hardware_test_software/output/20261210_171805

@@ -1,5 +1,33 @@
 # Changelog
 
+## V7 – weakness review, always-on USB lighting, hardware-test preparation (2026-12-10)
+
+### Changed (software)
+- `main_software/config.py`: `LIGHTING["backend"] = "dummy"`. The current lighting is two USB light bars on their own charger, always on, not connected to the Pi. The `ws2812_spi`/`gpio_mosfet` settings are kept, inactive. With `dummy`, no GPIO/SPI is opened and LED calls in the capture sequence are no-ops.
+- `main_software/inspection/decision_engine.py`: `ComponentResult` records the detected box size (`det_w_mm`, `det_h_mm`). **Information only:** no rule uses it; it is evidence for a future partial-visibility rule.
+- `hardware_test_software/`:
+  - external-lighting mode, selected from config: no LED controls; `ExternalLighting` refuses LED commands; COMBINED CAPTURE test; Lighting checklist (manual, nothing assumed);
+  - every captured picture is saved as PNG and read back before a camera counts as working; open/capture durations and the stabilization delay are reported;
+  - the orientation test uses the combined capture;
+  - the switched-LED tests remain for the inactive backends.
+
+### Added
+- Tests:
+  - `tests/unit/test_v7_inspection_behaviour.py`: partial-visibility scenarios 1–7 (3 strict `xfail` = wanted but not implemented) and wrong-component handling;
+  - `tests/unit/test_v7_image_quality.py`;
+  - `tests/integration/test_v7_board_visibility.py`;
+  - `tests/hardware/test_v7_external_lighting.py`.
+- Validation scenarios A06–A09 (flip + rotation), appended. The earlier 53 results are unchanged.
+- Docs:
+  - `docs/v5_weakness_review.md` (W1–W11 root causes);
+  - `docs/hardware/usb_lighting.md` (arrangement, connection diagram, power checklist, optical validation);
+  - `docs/hardware/LED_SYNCHRONIZATION_FUTURE.md` (documentation only);
+  - `docs/v5_1_capture_and_comparison_plan.md`;
+  - updated handoff, hardware, testing and installation guides, READMEs, V7 addendum to the validation report.
+
+### Unchanged on purpose
+- V5 model, NCNN files and checkpoints (SHA-256 verified), golden references, tolerances, thresholds, class mappings, decision rules, camera configuration, Main/Test Software UI. No retraining.
+
 ## V6 – repository clean-up, V5 validation, Hardware Test Software (2026-12-10)
 
 ### Repository (moved, nothing deleted)

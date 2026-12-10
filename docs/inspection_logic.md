@@ -74,7 +74,7 @@ Per unmatched detection:
   * model not available;
   * conflicting identification.
 * **Board:** FAIL > REVIEW > PASS. A confirmed defect is never hidden by an uncertainty elsewhere.
-* **Main Software capture quality gate** (`config.QUALITY`, marked TUNE): sharpness ≥ 60 (variance of Laplacian), mean 40–215, ≤ 2 % saturated pixels. It is checked on the whole frame, with 2 retries.
+* **Main Software capture quality gate** (`config.QUALITY`, marked TUNE): sharpness ≥ 60 (variance of Laplacian), mean 40–215, ≤ 2 % saturated pixels. It is measured on the **central 60 % of the camera frame** (background included), with 2 retries. Limits: `v5_weakness_review.md` §3.
 * The Test Software only warns about quality. With **fewer images than sides** and "Verdict from the given side(s) only" ticked, the verdict covers the given side only. (V6 fix: if an image was given for every side, an unusable one stays REVIEW.)
 
 ## 7. Tolerances and thresholds (pcb_x_v5)

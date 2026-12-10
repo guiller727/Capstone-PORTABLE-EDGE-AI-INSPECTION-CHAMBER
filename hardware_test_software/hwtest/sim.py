@@ -7,7 +7,9 @@ LED safety, error handling, orientation analysis), never the hardware.
 
 A simulated camera shows the real PCB X photo (dummy_dataset/real/) placed in a
 simulated chamber (dummy_dataset/tools/scenario_lib.chamber_capture) and is dark
-unless the LED strip paired with it is on - so the LED tests can be exercised.
+unless the LED strip paired with it is on - so the LED tests can be exercised. In
+external-lighting mode (USB bars always on) it is always lit unless that bar is
+"dead" (simulated unplugged bar).
 Faults can be injected: dead_leds={"bottom"}, broken_cameras={1}, missing_cameras={0}.
 """
 import sys
@@ -60,14 +62,19 @@ class SimCamera(BaseCamera):
         if self.broken:
             raise CameraError(f"{self.name}: no frame from camera (simulated fault)")
         img = self.scene.frame(self.name).astype(np.float32)
-        lit = self.rig.leds.state.get(self.slot.led) and self.slot.led not in self.rig.sim_dead_leds
+        if self.rig.external:                       # always-on USB bars; a "dead" bar = unplugged
+            lit = self.slot.led not in self.rig.sim_dead_leds
+        else:
+            lit = self.rig.leds.state.get(self.slot.led) and self.slot.led not in self.rig.sim_dead_leds
         return (img * (1.0 if lit else 0.06)).astype(np.uint8)    # closed chamber: dark without its LED
 
     def close(self):
         self.is_open = False
 
 
-def make_sim_rig(dead_leds=(), broken_cameras=(), missing_cameras=(), scene=None):
+def make_sim_rig(dead_leds=(), broken_cameras=(), missing_cameras=(), scene=None, external=None):
+    """external=None: from config (backend "dummy" -> always-on external lights).
+    dead_leds: strip names ("top"/"bottom") whose light is dead / bar unplugged."""
     from hwtest.hardware import Rig
     scene = scene or SimScene()
     holder = {}
@@ -77,7 +84,7 @@ def make_sim_rig(dead_leds=(), broken_cameras=(), missing_cameras=(), scene=None
             raise CameraError(f"CSI camera {slot.index} not detected (simulated fault)")
         return SimCamera(slot, holder["rig"], scene, broken=slot.index in broken_cameras)
 
-    rig = Rig(simulate=True, camera_factory=factory)
+    rig = Rig(simulate=True, camera_factory=factory, external=external)
     rig.sim_dead_leds, rig.scene = set(dead_leds), scene
     rig.sim_missing = set(missing_cameras)
     orig_detect = rig.detect

@@ -15,6 +15,11 @@ The WS2812B strips are ONE data line (SPI0 MOSI, GPIO10, pin 19): the first
 `top_count` LEDs are the "top" strip, the next `bottom_count` the "bottom" strip.
 "Independent channels" therefore means independently addressed LED ranges on that
 one line, switched by one SPI frame each (LedController.light()).
+
+CURRENT PROTOTYPE (config LIGHTING backend "dummy"): two USB COB/LED light bars on
+their own USB wall charger, ON continuously, not connected to the Pi. The program
+then runs in EXTERNAL-LIGHTING mode: it never issues an LED command (ExternalLighting
+raises if one is attempted), and "LED Bar N" means the bar on Camera N's side.
 """
 import logging
 import time
@@ -104,6 +109,31 @@ class SafeLeds:
             self.ctrl.close()
 
 
+class ExternalLighting:
+    """Lights powered and switched outside the Pi (USB charger). No commands exist:
+    on() is a programming error; all_off()/close() do nothing (nothing to switch).
+    `commands` stays 0 - the tests check this."""
+    backend = "dummy (external USB light bars, always on)"
+
+    def __init__(self):
+        self.state, self.events, self.commands = {}, [], 0
+
+    def on(self, strip, why=""):
+        raise RuntimeError("LED switching is disabled: the USB light bars are powered externally "
+                           "and cannot be controlled by the Raspberry Pi")
+
+    def all_off(self, why=""):
+        pass
+
+    def close(self):
+        pass
+
+
+def external_lighting_configured(lighting=None):
+    """True when config LIGHTING selects the dummy backend (= external always-on lights)."""
+    return (lighting if lighting is not None else C.LIGHTING).get("backend") == "dummy"
+
+
 @dataclass
 class Rig:
     """Cameras (opened on demand, kept open for the session) + LEDs."""
@@ -113,10 +143,13 @@ class Rig:
     slots: dict = field(default_factory=dict)
     cams: dict = field(default_factory=dict)
     leds: SafeLeds = None
+    external: bool = None                  # None = from config (backend "dummy" -> True)
 
     def __post_init__(self):
         self.slots = camera_slots()
-        self.leds = SafeLeds(self.lighting, simulate=self.simulate)
+        if self.external is None:
+            self.external = external_lighting_configured(self.lighting)
+        self.leds = ExternalLighting() if self.external else SafeLeds(self.lighting, simulate=self.simulate)
 
     def detect(self, index):
         """(found, detail). Real hardware: libcamera's camera list."""
@@ -150,7 +183,9 @@ class Rig:
     def capture(self, index, light=True, settle_s=None, fresh=True):
         """Capture from camera `index`; with light=True its LED is on only for the capture."""
         cam = self.open(index)
-        if not light:
+        if not light or self.external:           # external lights: nothing to switch
+            if self.external and settle_s:
+                time.sleep(settle_s)
             return cam.capture(fresh=fresh)
         try:
             self.leds.on(self.slots[index].led, f"LED {index} on for Camera {index}")
@@ -168,4 +203,5 @@ class Rig:
         self.leds.close()
 
 
-__all__ = ["CameraError", "CameraSlot", "Rig", "SafeLeds", "camera_slots", "led_ranges"]
+__all__ = ["CameraError", "CameraSlot", "ExternalLighting", "Rig", "SafeLeds", "camera_slots",
+           "external_lighting_configured", "led_ranges"]

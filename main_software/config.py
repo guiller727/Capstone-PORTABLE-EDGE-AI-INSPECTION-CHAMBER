@@ -110,8 +110,14 @@ CAMERA_RETRIES = 2                  # recapture attempts if the quality check fa
 # --------------------------------------------------------------------------
 # Lighting.  backend: "ws2812_spi" | "gpio_mosfet" | "dummy"
 # --------------------------------------------------------------------------
+# CURRENT LIGHTING (V7, prototype): two USB COB/LED light bars powered by their OWN
+# two-port USB wall charger, ON continuously. They are NOT connected to the Pi's USB
+# ports or GPIO, so the software cannot and does not switch them: backend "dummy"
+# (no GPIO/SPI is touched; LED calls in the capture sequence are no-ops).
+# The settings below stay for the inactive alternatives "ws2812_spi" / "gpio_mosfet"
+# (see docs/hardware/LED_SYNCHRONIZATION_FUTURE.md).
 LIGHTING = {
-    "backend": "ws2812_spi",
+    "backend": "dummy",            # was "ws2812_spi"; options: dummy | ws2812_spi | gpio_mosfet
     "spi_bus": 0,                  # SPI0 -> GPIO10 (physical pin 19)
     "spi_device": 0,
     "spi_hz": 6_400_000,

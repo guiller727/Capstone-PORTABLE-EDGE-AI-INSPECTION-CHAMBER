@@ -1111,7 +1111,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.64,
+    "seconds": 0.54,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -1859,7 +1859,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.52,
+    "seconds": 0.43,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -2607,7 +2607,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.51,
+    "seconds": 0.45,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -3355,7 +3355,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.55,
+    "seconds": 0.48,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -4105,7 +4105,7 @@
     "notes": [
      "Board inserted flipped (back side up) - sides identified from the markings and inspected normally."
     ],
-    "seconds": 0.46,
+    "seconds": 0.49,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -5225,7 +5225,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.54,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -6345,7 +6345,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.56,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -7465,7 +7465,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.51,
+    "seconds": 0.53,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -10825,7 +10825,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.5,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -11945,7 +11945,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.48,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -13065,7 +13065,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.45,
+    "seconds": 0.48,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -14185,7 +14185,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.44,
+    "seconds": 0.48,
     "correct": false,
     "why": "verdict PASS (expected FAIL)",
     "outcome": "false_pass"
@@ -15305,7 +15305,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.57,
+    "seconds": 0.51,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -16425,7 +16425,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.46,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -17545,7 +17545,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.47,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -18665,7 +18665,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.46,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -19785,7 +19785,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.45,
+    "seconds": 0.51,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -20905,7 +20905,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.45,
+    "seconds": 0.49,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -22025,7 +22025,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.5,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -24265,7 +24265,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.5,
+    "seconds": 0.49,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -26505,7 +26505,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.48,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -27625,7 +27625,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.47,
     "correct": false,
     "why": "verdict REVIEW (expected FAIL)",
     "outcome": "safe_review"
@@ -28745,7 +28745,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.52,
     "correct": false,
     "why": "D5 MISSING (expected WRONG_TYPE)",
     "outcome": "reason_differs"
@@ -29865,7 +29865,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.37,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -30985,7 +30985,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.36,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -32105,7 +32105,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.52,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -33225,7 +33225,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.48,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -34345,7 +34345,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.45,
+    "seconds": 0.38,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -35465,7 +35465,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.51,
     "correct": false,
     "why": "verdict REVIEW (expected PASS)",
     "outcome": "other"
@@ -36585,7 +36585,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.51,
     "correct": false,
     "why": "R9 MISSING (expected MISPLACED)",
     "outcome": "reason_differs"
@@ -37705,7 +37705,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.5,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -38825,7 +38825,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.44,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -39945,7 +39945,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.55,
+    "seconds": 0.49,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -41065,7 +41065,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.48,
+    "seconds": 0.36,
     "correct": false,
     "why": "verdict PASS (expected REVIEW)",
     "outcome": "false_pass"
@@ -42185,7 +42185,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.51,
+    "seconds": 0.47,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -43305,7 +43305,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.53,
     "correct": false,
     "why": "C7 UNCERTAIN (expected MISPLACED)",
     "outcome": "reason_differs"
@@ -44425,7 +44425,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.53,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -45545,7 +45545,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.53,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -46665,7 +46665,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.51,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -47785,7 +47785,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.48,
     "correct": false,
     "why": "R10 MISSING (expected MISPLACED)",
     "outcome": "reason_differs"
@@ -48764,7 +48764,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.38,
+    "seconds": 0.35,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -49699,7 +49699,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.36,
+    "seconds": 0.35,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -50820,7 +50820,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.51,
     "correct": false,
     "why": "verdict PASS (expected REVIEW)",
     "outcome": "false_pass"
@@ -51940,7 +51940,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.51,
     "correct": false,
     "why": "verdict PASS (expected REVIEW)",
     "outcome": "false_pass"
@@ -53060,7 +53060,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.49,
+    "seconds": 0.52,
     "correct": false,
     "why": "verdict FAIL (expected REVIEW)",
     "outcome": "false_fail"
@@ -54180,7 +54180,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.53,
     "correct": false,
     "why": "verdict PASS (expected REVIEW)",
     "outcome": "false_pass"
@@ -55300,7 +55300,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.46,
+    "seconds": 0.4,
     "correct": false,
     "why": "verdict PASS (expected REVIEW)",
     "outcome": "false_pass"
@@ -55672,7 +55672,7 @@
      }
     },
     "notes": [],
-    "seconds": 0.23,
+    "seconds": 0.19,
     "correct": true,
     "why": "",
     "outcome": "correct"
@@ -56809,10 +56809,3010 @@
      }
     },
     "notes": [],
-    "seconds": 0.47,
+    "seconds": 0.5,
     "correct": false,
     "why": "verdict FAIL (expected REVIEW)",
     "outcome": "false_fail"
+   }
+  },
+  "consistent_main_vs_test": true
+ },
+ {
+  "id": "A06",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 90 deg",
+  "expected": "PASS",
+  "requirement": null,
+  "note": "",
+  "runs": {
+   "TS-chamber": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.941,
+        "dx_mm": -0.032,
+        "dy_mm": 0.002,
+        "offset_mm": 0.032,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.959,
+        "dx_mm": 0.051,
+        "dy_mm": 0.101,
+        "offset_mm": 0.114,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.045,
+        "dy_mm": 0.143,
+        "offset_mm": 0.15,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.001,
+        "dy_mm": 0.077,
+        "offset_mm": 0.077,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.947,
+        "dx_mm": -0.113,
+        "dy_mm": -0.012,
+        "offset_mm": 0.114,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.081,
+        "dy_mm": 0.164,
+        "offset_mm": 0.183,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.958,
+        "dx_mm": -0.993,
+        "dy_mm": 0.126,
+        "offset_mm": 1.001,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.979,
+        "dx_mm": -0.005,
+        "dy_mm": 0.002,
+        "offset_mm": 0.005,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.99,
+        "dx_mm": -0.085,
+        "dy_mm": 0.045,
+        "offset_mm": 0.096,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.955,
+        "dx_mm": -0.015,
+        "dy_mm": 0.008,
+        "offset_mm": 0.018,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.964,
+        "dx_mm": -0.026,
+        "dy_mm": -0.007,
+        "offset_mm": 0.027,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.949,
+        "dx_mm": 0.048,
+        "dy_mm": -0.043,
+        "offset_mm": 0.065,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.836,
+        "dx_mm": 0.04,
+        "dy_mm": 0.083,
+        "offset_mm": 0.092,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.888,
+        "dx_mm": 0.381,
+        "dy_mm": -0.015,
+        "offset_mm": 0.381,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.897,
+        "dx_mm": -0.014,
+        "dy_mm": -0.065,
+        "offset_mm": 0.067,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.866,
+        "dx_mm": 0.013,
+        "dy_mm": 0.015,
+        "offset_mm": 0.02,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.97",
+      "id_method": "markers",
+      "camera": "lower.png"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.867,
+        "dx_mm": -0.102,
+        "dy_mm": -0.069,
+        "offset_mm": 0.124,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.892,
+        "dx_mm": -0.201,
+        "dy_mm": -0.042,
+        "offset_mm": 0.206,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.866,
+        "dx_mm": -0.167,
+        "dy_mm": -0.031,
+        "offset_mm": 0.17,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.845,
+        "dx_mm": 0.067,
+        "dy_mm": 0.057,
+        "offset_mm": 0.088,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.894,
+        "dx_mm": -0.206,
+        "dy_mm": -0.06,
+        "offset_mm": 0.215,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.915,
+        "dx_mm": -0.066,
+        "dy_mm": -0.056,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.941,
+        "dx_mm": 0.0,
+        "dy_mm": -0.08,
+        "offset_mm": 0.08,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.876,
+        "dx_mm": -0.067,
+        "dy_mm": -0.03,
+        "offset_mm": 0.074,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.907,
+        "dx_mm": -0.143,
+        "dy_mm": 0.075,
+        "offset_mm": 0.162,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.931,
+        "dx_mm": -0.143,
+        "dy_mm": 0.081,
+        "offset_mm": 0.164,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.922,
+        "dx_mm": -0.157,
+        "dy_mm": -0.085,
+        "offset_mm": 0.179,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.942,
+        "dx_mm": -0.075,
+        "dy_mm": 0.022,
+        "offset_mm": 0.078,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.884,
+        "dx_mm": -0.068,
+        "dy_mm": -0.006,
+        "offset_mm": 0.068,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.956,
+        "dx_mm": 0.052,
+        "dy_mm": 0.069,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.731,
+        "dx_mm": -0.022,
+        "dy_mm": 0.115,
+        "offset_mm": 0.118,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.69,
+        "dx_mm": 0.026,
+        "dy_mm": 0.058,
+        "offset_mm": 0.064,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.822,
+        "dx_mm": -0.038,
+        "dy_mm": 0.017,
+        "offset_mm": 0.041,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.876,
+        "dx_mm": -0.117,
+        "dy_mm": 0.039,
+        "offset_mm": 0.123,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.875,
+        "dx_mm": -0.114,
+        "dy_mm": 0.04,
+        "offset_mm": 0.121,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.835,
+        "dx_mm": -0.011,
+        "dy_mm": 0.014,
+        "offset_mm": 0.018,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.95,
+        "dx_mm": -0.058,
+        "dy_mm": 0.062,
+        "offset_mm": 0.085,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.96, jmp02_label 0.97",
+      "id_method": "markers",
+      "camera": "upper.png"
+     }
+    },
+    "notes": [],
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   },
+   "MAIN": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.941,
+        "dx_mm": -0.032,
+        "dy_mm": 0.002,
+        "offset_mm": 0.032,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.959,
+        "dx_mm": 0.051,
+        "dy_mm": 0.101,
+        "offset_mm": 0.114,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.045,
+        "dy_mm": 0.143,
+        "offset_mm": 0.15,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.001,
+        "dy_mm": 0.077,
+        "offset_mm": 0.077,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.947,
+        "dx_mm": -0.113,
+        "dy_mm": -0.012,
+        "offset_mm": 0.114,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.081,
+        "dy_mm": 0.164,
+        "offset_mm": 0.183,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.958,
+        "dx_mm": -0.993,
+        "dy_mm": 0.126,
+        "offset_mm": 1.001,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.979,
+        "dx_mm": -0.005,
+        "dy_mm": 0.002,
+        "offset_mm": 0.005,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.99,
+        "dx_mm": -0.085,
+        "dy_mm": 0.045,
+        "offset_mm": 0.096,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.955,
+        "dx_mm": -0.015,
+        "dy_mm": 0.008,
+        "offset_mm": 0.018,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.964,
+        "dx_mm": -0.026,
+        "dy_mm": -0.007,
+        "offset_mm": 0.027,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.949,
+        "dx_mm": 0.048,
+        "dy_mm": -0.043,
+        "offset_mm": 0.065,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.836,
+        "dx_mm": 0.04,
+        "dy_mm": 0.083,
+        "offset_mm": 0.092,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.888,
+        "dx_mm": 0.381,
+        "dy_mm": -0.015,
+        "offset_mm": 0.381,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.897,
+        "dx_mm": -0.014,
+        "dy_mm": -0.065,
+        "offset_mm": 0.067,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.866,
+        "dx_mm": 0.013,
+        "dy_mm": 0.015,
+        "offset_mm": 0.02,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.97",
+      "id_method": "markers",
+      "camera": "lower"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.867,
+        "dx_mm": -0.102,
+        "dy_mm": -0.069,
+        "offset_mm": 0.124,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.892,
+        "dx_mm": -0.201,
+        "dy_mm": -0.042,
+        "offset_mm": 0.206,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.866,
+        "dx_mm": -0.167,
+        "dy_mm": -0.031,
+        "offset_mm": 0.17,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.845,
+        "dx_mm": 0.067,
+        "dy_mm": 0.057,
+        "offset_mm": 0.088,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.894,
+        "dx_mm": -0.206,
+        "dy_mm": -0.06,
+        "offset_mm": 0.215,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.915,
+        "dx_mm": -0.066,
+        "dy_mm": -0.056,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.941,
+        "dx_mm": 0.0,
+        "dy_mm": -0.08,
+        "offset_mm": 0.08,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.876,
+        "dx_mm": -0.067,
+        "dy_mm": -0.03,
+        "offset_mm": 0.074,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.907,
+        "dx_mm": -0.143,
+        "dy_mm": 0.075,
+        "offset_mm": 0.162,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.931,
+        "dx_mm": -0.143,
+        "dy_mm": 0.081,
+        "offset_mm": 0.164,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.922,
+        "dx_mm": -0.157,
+        "dy_mm": -0.085,
+        "offset_mm": 0.179,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.942,
+        "dx_mm": -0.075,
+        "dy_mm": 0.022,
+        "offset_mm": 0.078,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.884,
+        "dx_mm": -0.068,
+        "dy_mm": -0.006,
+        "offset_mm": 0.068,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.956,
+        "dx_mm": 0.052,
+        "dy_mm": 0.069,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.731,
+        "dx_mm": -0.022,
+        "dy_mm": 0.115,
+        "offset_mm": 0.118,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.69,
+        "dx_mm": 0.026,
+        "dy_mm": 0.058,
+        "offset_mm": 0.064,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.822,
+        "dx_mm": -0.038,
+        "dy_mm": 0.017,
+        "offset_mm": 0.041,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.876,
+        "dx_mm": -0.117,
+        "dy_mm": 0.039,
+        "offset_mm": 0.123,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.875,
+        "dx_mm": -0.114,
+        "dy_mm": 0.04,
+        "offset_mm": 0.121,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.835,
+        "dx_mm": -0.011,
+        "dy_mm": 0.014,
+        "offset_mm": 0.018,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.95,
+        "dx_mm": -0.058,
+        "dy_mm": 0.062,
+        "offset_mm": 0.085,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.96, jmp02_label 0.97",
+      "id_method": "markers",
+      "camera": "upper"
+     }
+    },
+    "notes": [
+     "Board inserted flipped (back side up) - sides identified from the markings and inspected normally."
+    ],
+    "seconds": 0.51,
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   }
+  },
+  "consistent_main_vs_test": true
+ },
+ {
+  "id": "A07",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 180 deg",
+  "expected": "PASS",
+  "requirement": null,
+  "note": "",
+  "runs": {
+   "TS-chamber": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.939,
+        "dx_mm": -0.034,
+        "dy_mm": -0.018,
+        "offset_mm": 0.039,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.956,
+        "dx_mm": 0.053,
+        "dy_mm": 0.054,
+        "offset_mm": 0.076,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.961,
+        "dx_mm": 0.039,
+        "dy_mm": 0.101,
+        "offset_mm": 0.109,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.013,
+        "dy_mm": 0.036,
+        "offset_mm": 0.038,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.95,
+        "dx_mm": -0.106,
+        "dy_mm": -0.058,
+        "offset_mm": 0.12,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": 0.056,
+        "dy_mm": 0.125,
+        "offset_mm": 0.137,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.957,
+        "dx_mm": -0.972,
+        "dy_mm": 0.072,
+        "offset_mm": 0.975,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.981,
+        "dx_mm": -0.009,
+        "dy_mm": -0.018,
+        "offset_mm": 0.02,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.064,
+        "dy_mm": 0.042,
+        "offset_mm": 0.077,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.954,
+        "dx_mm": -0.022,
+        "dy_mm": -0.018,
+        "offset_mm": 0.029,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.956,
+        "dx_mm": -0.026,
+        "dy_mm": 0.017,
+        "offset_mm": 0.032,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.955,
+        "dx_mm": 0.034,
+        "dy_mm": -0.027,
+        "offset_mm": 0.043,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.836,
+        "dx_mm": 0.134,
+        "dy_mm": 0.048,
+        "offset_mm": 0.142,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.888,
+        "dx_mm": 0.404,
+        "dy_mm": 0.002,
+        "offset_mm": 0.404,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.908,
+        "dx_mm": 0.02,
+        "dy_mm": -0.032,
+        "offset_mm": 0.037,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.858,
+        "dx_mm": 0.009,
+        "dy_mm": -0.008,
+        "offset_mm": 0.012,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 180,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.99, ul_mark_EP08_94V0 0.96",
+      "id_method": "markers",
+      "camera": "lower.png"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.872,
+        "dx_mm": 0.01,
+        "dy_mm": 0.142,
+        "offset_mm": 0.142,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.869,
+        "dx_mm": -0.061,
+        "dy_mm": 0.177,
+        "offset_mm": 0.187,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.897,
+        "dx_mm": -0.071,
+        "dy_mm": 0.09,
+        "offset_mm": 0.115,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.86,
+        "dx_mm": 0.075,
+        "dy_mm": 0.099,
+        "offset_mm": 0.124,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.914,
+        "dx_mm": 0.037,
+        "dy_mm": 0.049,
+        "offset_mm": 0.062,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.931,
+        "dx_mm": 0.022,
+        "dy_mm": 0.063,
+        "offset_mm": 0.067,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.941,
+        "dx_mm": 0.153,
+        "dy_mm": -0.1,
+        "offset_mm": 0.183,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.8,
+        "dx_mm": 0.052,
+        "dy_mm": -0.099,
+        "offset_mm": 0.112,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.912,
+        "dx_mm": 0.106,
+        "dy_mm": 0.021,
+        "offset_mm": 0.108,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.932,
+        "dx_mm": 0.075,
+        "dy_mm": 0.066,
+        "offset_mm": 0.099,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.905,
+        "dx_mm": 0.05,
+        "dy_mm": 0.036,
+        "offset_mm": 0.062,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.939,
+        "dx_mm": 0.152,
+        "dy_mm": -0.061,
+        "offset_mm": 0.164,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.895,
+        "dx_mm": 0.067,
+        "dy_mm": -0.12,
+        "offset_mm": 0.137,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.961,
+        "dx_mm": 0.072,
+        "dy_mm": 0.104,
+        "offset_mm": 0.126,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.738,
+        "dx_mm": 0.053,
+        "dy_mm": 0.03,
+        "offset_mm": 0.06,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.77,
+        "dx_mm": 0.111,
+        "dy_mm": -0.063,
+        "offset_mm": 0.128,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.818,
+        "dx_mm": 0.118,
+        "dy_mm": 0.005,
+        "offset_mm": 0.118,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.852,
+        "dx_mm": 0.097,
+        "dy_mm": -0.058,
+        "offset_mm": 0.113,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.904,
+        "dx_mm": 0.123,
+        "dy_mm": -0.08,
+        "offset_mm": 0.147,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.825,
+        "dx_mm": 0.085,
+        "dy_mm": -0.089,
+        "offset_mm": 0.123,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.922,
+        "dx_mm": 0.125,
+        "dy_mm": -0.064,
+        "offset_mm": 0.141,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 180,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.95, jmp02_label 0.97",
+      "id_method": "markers",
+      "camera": "upper.png"
+     }
+    },
+    "notes": [],
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   },
+   "MAIN": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.939,
+        "dx_mm": -0.034,
+        "dy_mm": -0.018,
+        "offset_mm": 0.039,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.956,
+        "dx_mm": 0.053,
+        "dy_mm": 0.054,
+        "offset_mm": 0.076,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.961,
+        "dx_mm": 0.039,
+        "dy_mm": 0.101,
+        "offset_mm": 0.109,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.013,
+        "dy_mm": 0.036,
+        "offset_mm": 0.038,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.95,
+        "dx_mm": -0.106,
+        "dy_mm": -0.058,
+        "offset_mm": 0.12,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": 0.056,
+        "dy_mm": 0.125,
+        "offset_mm": 0.137,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.957,
+        "dx_mm": -0.972,
+        "dy_mm": 0.072,
+        "offset_mm": 0.975,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.981,
+        "dx_mm": -0.009,
+        "dy_mm": -0.018,
+        "offset_mm": 0.02,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.064,
+        "dy_mm": 0.042,
+        "offset_mm": 0.077,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.954,
+        "dx_mm": -0.022,
+        "dy_mm": -0.018,
+        "offset_mm": 0.029,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.956,
+        "dx_mm": -0.026,
+        "dy_mm": 0.017,
+        "offset_mm": 0.032,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.955,
+        "dx_mm": 0.034,
+        "dy_mm": -0.027,
+        "offset_mm": 0.043,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.836,
+        "dx_mm": 0.134,
+        "dy_mm": 0.048,
+        "offset_mm": 0.142,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.888,
+        "dx_mm": 0.404,
+        "dy_mm": 0.002,
+        "offset_mm": 0.404,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.908,
+        "dx_mm": 0.02,
+        "dy_mm": -0.032,
+        "offset_mm": 0.037,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.858,
+        "dx_mm": 0.009,
+        "dy_mm": -0.008,
+        "offset_mm": 0.012,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 180,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.99, ul_mark_EP08_94V0 0.96",
+      "id_method": "markers",
+      "camera": "lower"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.872,
+        "dx_mm": 0.01,
+        "dy_mm": 0.142,
+        "offset_mm": 0.142,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.869,
+        "dx_mm": -0.061,
+        "dy_mm": 0.177,
+        "offset_mm": 0.187,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.897,
+        "dx_mm": -0.071,
+        "dy_mm": 0.09,
+        "offset_mm": 0.115,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.86,
+        "dx_mm": 0.075,
+        "dy_mm": 0.099,
+        "offset_mm": 0.124,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.914,
+        "dx_mm": 0.037,
+        "dy_mm": 0.049,
+        "offset_mm": 0.062,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.931,
+        "dx_mm": 0.022,
+        "dy_mm": 0.063,
+        "offset_mm": 0.067,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.941,
+        "dx_mm": 0.153,
+        "dy_mm": -0.1,
+        "offset_mm": 0.183,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.8,
+        "dx_mm": 0.052,
+        "dy_mm": -0.099,
+        "offset_mm": 0.112,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.912,
+        "dx_mm": 0.106,
+        "dy_mm": 0.021,
+        "offset_mm": 0.108,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.932,
+        "dx_mm": 0.075,
+        "dy_mm": 0.066,
+        "offset_mm": 0.099,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.905,
+        "dx_mm": 0.05,
+        "dy_mm": 0.036,
+        "offset_mm": 0.062,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.939,
+        "dx_mm": 0.152,
+        "dy_mm": -0.061,
+        "offset_mm": 0.164,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.895,
+        "dx_mm": 0.067,
+        "dy_mm": -0.12,
+        "offset_mm": 0.137,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.961,
+        "dx_mm": 0.072,
+        "dy_mm": 0.104,
+        "offset_mm": 0.126,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.738,
+        "dx_mm": 0.053,
+        "dy_mm": 0.03,
+        "offset_mm": 0.06,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.77,
+        "dx_mm": 0.111,
+        "dy_mm": -0.063,
+        "offset_mm": 0.128,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.818,
+        "dx_mm": 0.118,
+        "dy_mm": 0.005,
+        "offset_mm": 0.118,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.852,
+        "dx_mm": 0.097,
+        "dy_mm": -0.058,
+        "offset_mm": 0.113,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.904,
+        "dx_mm": 0.123,
+        "dy_mm": -0.08,
+        "offset_mm": 0.147,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.825,
+        "dx_mm": 0.085,
+        "dy_mm": -0.089,
+        "offset_mm": 0.123,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.922,
+        "dx_mm": 0.125,
+        "dy_mm": -0.064,
+        "offset_mm": 0.141,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 180,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.95, jmp02_label 0.97",
+      "id_method": "markers",
+      "camera": "upper"
+     }
+    },
+    "notes": [
+     "Board inserted flipped (back side up) - sides identified from the markings and inspected normally."
+    ],
+    "seconds": 0.48,
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   }
+  },
+  "consistent_main_vs_test": true
+ },
+ {
+  "id": "A08",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 270 deg",
+  "expected": "PASS",
+  "requirement": null,
+  "note": "",
+  "runs": {
+   "TS-chamber": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.94,
+        "dx_mm": 0.019,
+        "dy_mm": 0.004,
+        "offset_mm": 0.019,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.958,
+        "dx_mm": 0.05,
+        "dy_mm": 0.086,
+        "offset_mm": 0.099,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.961,
+        "dx_mm": 0.046,
+        "dy_mm": 0.112,
+        "offset_mm": 0.121,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.009,
+        "dy_mm": 0.078,
+        "offset_mm": 0.078,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.949,
+        "dx_mm": -0.117,
+        "dy_mm": -0.053,
+        "offset_mm": 0.129,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.962,
+        "dx_mm": 0.089,
+        "dy_mm": 0.141,
+        "offset_mm": 0.167,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.956,
+        "dx_mm": -0.99,
+        "dy_mm": 0.097,
+        "offset_mm": 0.995,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.978,
+        "dx_mm": -0.031,
+        "dy_mm": -0.01,
+        "offset_mm": 0.033,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.078,
+        "dy_mm": 0.044,
+        "offset_mm": 0.09,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.953,
+        "dx_mm": -0.021,
+        "dy_mm": 0.034,
+        "offset_mm": 0.04,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.964,
+        "dx_mm": -0.023,
+        "dy_mm": -0.009,
+        "offset_mm": 0.025,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.952,
+        "dx_mm": 0.018,
+        "dy_mm": -0.025,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.815,
+        "dx_mm": 0.175,
+        "dy_mm": 0.015,
+        "offset_mm": 0.175,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.88,
+        "dx_mm": 0.372,
+        "dy_mm": 0.008,
+        "offset_mm": 0.372,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.905,
+        "dx_mm": -0.01,
+        "dy_mm": -0.058,
+        "offset_mm": 0.059,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.863,
+        "dx_mm": 0.004,
+        "dy_mm": 0.022,
+        "offset_mm": 0.022,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 90,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.98",
+      "id_method": "markers",
+      "camera": "lower.png"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.893,
+        "dx_mm": 0.278,
+        "dy_mm": -0.062,
+        "offset_mm": 0.285,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.911,
+        "dx_mm": 0.243,
+        "dy_mm": -0.01,
+        "offset_mm": 0.244,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.885,
+        "dx_mm": 0.303,
+        "dy_mm": -0.063,
+        "offset_mm": 0.31,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.847,
+        "dx_mm": 0.145,
+        "dy_mm": 0.069,
+        "offset_mm": 0.16,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.909,
+        "dx_mm": 0.226,
+        "dy_mm": 0.028,
+        "offset_mm": 0.227,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.941,
+        "dx_mm": 0.255,
+        "dy_mm": 0.061,
+        "offset_mm": 0.263,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.942,
+        "dx_mm": 0.178,
+        "dy_mm": -0.121,
+        "offset_mm": 0.215,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.87,
+        "dx_mm": 0.225,
+        "dy_mm": -0.112,
+        "offset_mm": 0.251,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.91,
+        "dx_mm": 0.244,
+        "dy_mm": 0.106,
+        "offset_mm": 0.266,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.932,
+        "dx_mm": 0.192,
+        "dy_mm": 0.037,
+        "offset_mm": 0.196,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.902,
+        "dx_mm": 0.157,
+        "dy_mm": -0.014,
+        "offset_mm": 0.157,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.929,
+        "dx_mm": 0.268,
+        "dy_mm": -0.008,
+        "offset_mm": 0.268,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.902,
+        "dx_mm": 0.151,
+        "dy_mm": -0.042,
+        "offset_mm": 0.157,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.957,
+        "dx_mm": 0.196,
+        "dy_mm": 0.184,
+        "offset_mm": 0.269,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.761,
+        "dx_mm": 0.19,
+        "dy_mm": 0.145,
+        "offset_mm": 0.239,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.811,
+        "dx_mm": 0.168,
+        "dy_mm": 0.137,
+        "offset_mm": 0.216,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.848,
+        "dx_mm": 0.368,
+        "dy_mm": 0.054,
+        "offset_mm": 0.372,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.866,
+        "dx_mm": 0.269,
+        "dy_mm": 0.032,
+        "offset_mm": 0.271,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.909,
+        "dx_mm": 0.215,
+        "dy_mm": 0.07,
+        "offset_mm": 0.226,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.826,
+        "dx_mm": 0.308,
+        "dy_mm": 0.06,
+        "offset_mm": 0.314,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.936,
+        "dx_mm": 0.223,
+        "dy_mm": 0.024,
+        "offset_mm": 0.224,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 90,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.99, jmp02_label 0.98",
+      "id_method": "markers",
+      "camera": "upper.png"
+     }
+    },
+    "notes": [],
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   },
+   "MAIN": {
+    "verdict": "PASS",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.94,
+        "dx_mm": 0.019,
+        "dy_mm": 0.004,
+        "offset_mm": 0.019,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.958,
+        "dx_mm": 0.05,
+        "dy_mm": 0.086,
+        "offset_mm": 0.099,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.961,
+        "dx_mm": 0.046,
+        "dy_mm": 0.112,
+        "offset_mm": 0.121,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.968,
+        "dx_mm": 0.009,
+        "dy_mm": 0.078,
+        "offset_mm": 0.078,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.949,
+        "dx_mm": -0.117,
+        "dy_mm": -0.053,
+        "offset_mm": 0.129,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.962,
+        "dx_mm": 0.089,
+        "dy_mm": 0.141,
+        "offset_mm": 0.167,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.956,
+        "dx_mm": -0.99,
+        "dy_mm": 0.097,
+        "offset_mm": 0.995,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.978,
+        "dx_mm": -0.031,
+        "dy_mm": -0.01,
+        "offset_mm": 0.033,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.078,
+        "dy_mm": 0.044,
+        "offset_mm": 0.09,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.953,
+        "dx_mm": -0.021,
+        "dy_mm": 0.034,
+        "offset_mm": 0.04,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.964,
+        "dx_mm": -0.023,
+        "dy_mm": -0.009,
+        "offset_mm": 0.025,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.952,
+        "dx_mm": 0.018,
+        "dy_mm": -0.025,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.815,
+        "dx_mm": 0.175,
+        "dy_mm": 0.015,
+        "offset_mm": 0.175,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.88,
+        "dx_mm": 0.372,
+        "dy_mm": 0.008,
+        "offset_mm": 0.372,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.905,
+        "dx_mm": -0.01,
+        "dy_mm": -0.058,
+        "offset_mm": 0.059,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.863,
+        "dx_mm": 0.004,
+        "dy_mm": 0.022,
+        "offset_mm": 0.022,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 90,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.98",
+      "id_method": "markers",
+      "camera": "lower"
+     },
+     "bottom": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.893,
+        "dx_mm": 0.278,
+        "dy_mm": -0.062,
+        "offset_mm": 0.285,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.911,
+        "dx_mm": 0.243,
+        "dy_mm": -0.01,
+        "offset_mm": 0.244,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.885,
+        "dx_mm": 0.303,
+        "dy_mm": -0.063,
+        "offset_mm": 0.31,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.847,
+        "dx_mm": 0.145,
+        "dy_mm": 0.069,
+        "offset_mm": 0.16,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.909,
+        "dx_mm": 0.226,
+        "dy_mm": 0.028,
+        "offset_mm": 0.227,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.941,
+        "dx_mm": 0.255,
+        "dy_mm": 0.061,
+        "offset_mm": 0.263,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.942,
+        "dx_mm": 0.178,
+        "dy_mm": -0.121,
+        "offset_mm": 0.215,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.87,
+        "dx_mm": 0.225,
+        "dy_mm": -0.112,
+        "offset_mm": 0.251,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.91,
+        "dx_mm": 0.244,
+        "dy_mm": 0.106,
+        "offset_mm": 0.266,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.932,
+        "dx_mm": 0.192,
+        "dy_mm": 0.037,
+        "offset_mm": 0.196,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.902,
+        "dx_mm": 0.157,
+        "dy_mm": -0.014,
+        "offset_mm": 0.157,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.929,
+        "dx_mm": 0.268,
+        "dy_mm": -0.008,
+        "offset_mm": 0.268,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.902,
+        "dx_mm": 0.151,
+        "dy_mm": -0.042,
+        "offset_mm": 0.157,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.957,
+        "dx_mm": 0.196,
+        "dy_mm": 0.184,
+        "offset_mm": 0.269,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.761,
+        "dx_mm": 0.19,
+        "dy_mm": 0.145,
+        "offset_mm": 0.239,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.811,
+        "dx_mm": 0.168,
+        "dy_mm": 0.137,
+        "offset_mm": 0.216,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.848,
+        "dx_mm": 0.368,
+        "dy_mm": 0.054,
+        "offset_mm": 0.372,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.866,
+        "dx_mm": 0.269,
+        "dy_mm": 0.032,
+        "offset_mm": 0.271,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.909,
+        "dx_mm": 0.215,
+        "dy_mm": 0.07,
+        "offset_mm": 0.226,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.826,
+        "dx_mm": 0.308,
+        "dy_mm": 0.06,
+        "offset_mm": 0.314,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.936,
+        "dx_mm": 0.223,
+        "dy_mm": 0.024,
+        "offset_mm": 0.224,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 90,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.99, jmp02_label 0.98",
+      "id_method": "markers",
+      "camera": "upper"
+     }
+    },
+    "notes": [
+     "Board inserted flipped (back side up) - sides identified from the markings and inspected normally."
+    ],
+    "seconds": 0.5,
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   }
+  },
+  "consistent_main_vs_test": true
+ },
+ {
+  "id": "A09",
+  "category": "A good",
+  "title": "Missing R1 on a board flipped and rotated 90 deg (back faces the upper camera)",
+  "expected": "FAIL",
+  "requirement": null,
+  "note": "Checks that the BACK golden reference is applied to the upper camera's image after a flip.",
+  "runs": {
+   "TS-chamber": {
+    "verdict": "FAIL",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.934,
+        "dx_mm": 0.003,
+        "dy_mm": -0.021,
+        "offset_mm": 0.022,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.959,
+        "dx_mm": 0.054,
+        "dy_mm": 0.059,
+        "offset_mm": 0.08,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.038,
+        "dy_mm": 0.093,
+        "offset_mm": 0.1,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.969,
+        "dx_mm": 0.004,
+        "dy_mm": 0.031,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.951,
+        "dx_mm": -0.11,
+        "dy_mm": -0.05,
+        "offset_mm": 0.121,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": 0.065,
+        "dy_mm": 0.094,
+        "offset_mm": 0.114,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.958,
+        "dx_mm": -1.015,
+        "dy_mm": 0.061,
+        "offset_mm": 1.017,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.98,
+        "dx_mm": -0.01,
+        "dy_mm": -0.005,
+        "offset_mm": 0.011,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.062,
+        "dy_mm": 0.064,
+        "offset_mm": 0.09,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.951,
+        "dx_mm": -0.026,
+        "dy_mm": -0.005,
+        "offset_mm": 0.027,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": -0.028,
+        "dy_mm": 0.013,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.948,
+        "dx_mm": 0.01,
+        "dy_mm": -0.019,
+        "offset_mm": 0.021,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.817,
+        "dx_mm": 0.0,
+        "dy_mm": 0.064,
+        "offset_mm": 0.064,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.892,
+        "dx_mm": 0.371,
+        "dy_mm": 0.003,
+        "offset_mm": 0.371,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.89,
+        "dx_mm": 0.03,
+        "dy_mm": -0.062,
+        "offset_mm": 0.069,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.864,
+        "dx_mm": 0.014,
+        "dy_mm": -0.01,
+        "offset_mm": 0.017,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.98",
+      "id_method": "markers",
+      "camera": "lower.png"
+     },
+     "bottom": {
+      "verdict": "FAIL",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.87,
+        "dx_mm": 0.066,
+        "dy_mm": 0.155,
+        "offset_mm": 0.169,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.899,
+        "dx_mm": 0.018,
+        "dy_mm": 0.201,
+        "offset_mm": 0.202,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.892,
+        "dx_mm": -0.017,
+        "dy_mm": 0.112,
+        "offset_mm": 0.113,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.853,
+        "dx_mm": 0.09,
+        "dy_mm": 0.117,
+        "offset_mm": 0.147,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "MISSING",
+        "detected_class": null,
+        "conf": null,
+        "dx_mm": null,
+        "dy_mm": null,
+        "offset_mm": null,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.934,
+        "dx_mm": 0.004,
+        "dy_mm": 0.041,
+        "offset_mm": 0.041,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.942,
+        "dx_mm": 0.073,
+        "dy_mm": -0.063,
+        "offset_mm": 0.096,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.835,
+        "dx_mm": 0.017,
+        "dy_mm": -0.082,
+        "offset_mm": 0.084,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.907,
+        "dx_mm": 0.029,
+        "dy_mm": 0.042,
+        "offset_mm": 0.051,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.937,
+        "dx_mm": 0.007,
+        "dy_mm": 0.095,
+        "offset_mm": 0.095,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.912,
+        "dx_mm": 0.009,
+        "dy_mm": 0.046,
+        "offset_mm": 0.047,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.938,
+        "dx_mm": 0.006,
+        "dy_mm": -0.004,
+        "offset_mm": 0.007,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.895,
+        "dx_mm": -0.039,
+        "dy_mm": -0.111,
+        "offset_mm": 0.117,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.958,
+        "dx_mm": 0.081,
+        "dy_mm": 0.052,
+        "offset_mm": 0.096,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.762,
+        "dx_mm": -0.024,
+        "dy_mm": 0.05,
+        "offset_mm": 0.055,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.708,
+        "dx_mm": 0.015,
+        "dy_mm": -0.035,
+        "offset_mm": 0.037,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.801,
+        "dx_mm": 0.027,
+        "dy_mm": -0.01,
+        "offset_mm": 0.029,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.852,
+        "dx_mm": 0.017,
+        "dy_mm": -0.068,
+        "offset_mm": 0.07,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.886,
+        "dx_mm": -0.042,
+        "dy_mm": -0.077,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.841,
+        "dx_mm": -0.102,
+        "dy_mm": -0.123,
+        "offset_mm": 0.159,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.947,
+        "dx_mm": -0.01,
+        "dy_mm": -0.065,
+        "offset_mm": 0.065,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.97, jmp02_label 0.96",
+      "id_method": "markers",
+      "camera": "upper.png"
+     }
+    },
+    "notes": [],
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
+   },
+   "MAIN": {
+    "verdict": "FAIL",
+    "sides": {
+     "top": {
+      "verdict": "PASS",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "F1": {
+        "status": "OK",
+        "detected_class": "fuse",
+        "conf": 0.934,
+        "dx_mm": 0.003,
+        "dy_mm": -0.021,
+        "offset_mm": 0.022,
+        "tol_mm": 2.0
+       },
+       "L2": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.959,
+        "dx_mm": 0.054,
+        "dy_mm": 0.059,
+        "offset_mm": 0.08,
+        "tol_mm": 2.0
+       },
+       "C2": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.96,
+        "dx_mm": 0.038,
+        "dy_mm": 0.093,
+        "offset_mm": 0.1,
+        "tol_mm": 2.0
+       },
+       "C1": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.969,
+        "dx_mm": 0.004,
+        "dy_mm": 0.031,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "T1": {
+        "status": "OK",
+        "detected_class": "transformer",
+        "conf": 0.951,
+        "dx_mm": -0.11,
+        "dy_mm": -0.05,
+        "offset_mm": 0.121,
+        "tol_mm": 2.5
+       },
+       "C6": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": 0.065,
+        "dy_mm": 0.094,
+        "offset_mm": 0.114,
+        "tol_mm": 2.0
+       },
+       "C5": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.958,
+        "dx_mm": -1.015,
+        "dy_mm": 0.061,
+        "offset_mm": 1.017,
+        "tol_mm": 2.0
+       },
+       "C13": {
+        "status": "OK",
+        "detected_class": "film_capacitor",
+        "conf": 0.98,
+        "dx_mm": -0.01,
+        "dy_mm": -0.005,
+        "offset_mm": 0.011,
+        "tol_mm": 2.0
+       },
+       "VAR1": {
+        "status": "OK",
+        "detected_class": "varistor",
+        "conf": 0.987,
+        "dx_mm": -0.062,
+        "dy_mm": 0.064,
+        "offset_mm": 0.09,
+        "tol_mm": 2.0
+       },
+       "L1": {
+        "status": "OK",
+        "detected_class": "inductor",
+        "conf": 0.951,
+        "dx_mm": -0.026,
+        "dy_mm": -0.005,
+        "offset_mm": 0.027,
+        "tol_mm": 2.0
+       },
+       "C3": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.963,
+        "dx_mm": -0.028,
+        "dy_mm": 0.013,
+        "offset_mm": 0.031,
+        "tol_mm": 2.0
+       },
+       "C10": {
+        "status": "OK",
+        "detected_class": "ceramic_capacitor",
+        "conf": 0.948,
+        "dx_mm": 0.01,
+        "dy_mm": -0.019,
+        "offset_mm": 0.021,
+        "tol_mm": 2.0
+       },
+       "C12": {
+        "status": "OK",
+        "detected_class": "electrolytic_cap",
+        "conf": 0.817,
+        "dx_mm": 0.0,
+        "dy_mm": 0.064,
+        "offset_mm": 0.064,
+        "tol_mm": 2.0
+       },
+       "CN1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.892,
+        "dx_mm": 0.371,
+        "dy_mm": 0.003,
+        "offset_mm": 0.371,
+        "tol_mm": 2.0
+       },
+       "PWR1": {
+        "status": "OK",
+        "detected_class": "connector",
+        "conf": 0.89,
+        "dx_mm": 0.03,
+        "dy_mm": -0.062,
+        "offset_mm": 0.069,
+        "tol_mm": 2.0
+       },
+       "JMP02": {
+        "status": "OK",
+        "detected_class": "jumper",
+        "conf": 0.864,
+        "dx_mm": 0.014,
+        "dy_mm": -0.01,
+        "offset_mm": 0.017,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "top identified by sharp_logo 0.98, ul_mark_EP08_94V0 0.98",
+      "id_method": "markers",
+      "camera": "lower"
+     },
+     "bottom": {
+      "verdict": "FAIL",
+      "inspected": true,
+      "flags": [],
+      "parts": {
+       "R4": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.87,
+        "dx_mm": 0.066,
+        "dy_mm": 0.155,
+        "offset_mm": 0.169,
+        "tol_mm": 1.5
+       },
+       "R3": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.899,
+        "dx_mm": 0.018,
+        "dy_mm": 0.201,
+        "offset_mm": 0.202,
+        "tol_mm": 1.5
+       },
+       "C11": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.892,
+        "dx_mm": -0.017,
+        "dy_mm": 0.112,
+        "offset_mm": 0.113,
+        "tol_mm": 1.5
+       },
+       "R10": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.853,
+        "dx_mm": 0.09,
+        "dy_mm": 0.117,
+        "offset_mm": 0.147,
+        "tol_mm": 1.5
+       },
+       "R1": {
+        "status": "MISSING",
+        "detected_class": null,
+        "conf": null,
+        "dx_mm": null,
+        "dy_mm": null,
+        "offset_mm": null,
+        "tol_mm": 1.5
+       },
+       "D5": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.934,
+        "dx_mm": 0.004,
+        "dy_mm": 0.041,
+        "offset_mm": 0.041,
+        "tol_mm": 1.5
+       },
+       "IC1": {
+        "status": "OK",
+        "detected_class": "ic8",
+        "conf": 0.942,
+        "dx_mm": 0.073,
+        "dy_mm": -0.063,
+        "offset_mm": 0.096,
+        "tol_mm": 2.0
+       },
+       "C8": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.835,
+        "dx_mm": 0.017,
+        "dy_mm": -0.082,
+        "offset_mm": 0.084,
+        "tol_mm": 1.5
+       },
+       "RSENSE": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.907,
+        "dx_mm": 0.029,
+        "dy_mm": 0.042,
+        "offset_mm": 0.051,
+        "tol_mm": 1.5
+       },
+       "D2": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.937,
+        "dx_mm": 0.007,
+        "dy_mm": 0.095,
+        "offset_mm": 0.095,
+        "tol_mm": 1.5
+       },
+       "D1": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.912,
+        "dx_mm": 0.009,
+        "dy_mm": 0.046,
+        "offset_mm": 0.047,
+        "tol_mm": 1.5
+       },
+       "D4": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.938,
+        "dx_mm": 0.006,
+        "dy_mm": -0.004,
+        "offset_mm": 0.007,
+        "tol_mm": 1.5
+       },
+       "D3": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.895,
+        "dx_mm": -0.039,
+        "dy_mm": -0.111,
+        "offset_mm": 0.117,
+        "tol_mm": 1.5
+       },
+       "D8": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.958,
+        "dx_mm": 0.081,
+        "dy_mm": 0.052,
+        "offset_mm": 0.096,
+        "tol_mm": 1.5
+       },
+       "R9": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.762,
+        "dx_mm": -0.024,
+        "dy_mm": 0.05,
+        "offset_mm": 0.055,
+        "tol_mm": 1.5
+       },
+       "C4": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.708,
+        "dx_mm": 0.015,
+        "dy_mm": -0.035,
+        "offset_mm": 0.037,
+        "tol_mm": 1.5
+       },
+       "C7": {
+        "status": "OK",
+        "detected_class": "smd_capacitor",
+        "conf": 0.801,
+        "dx_mm": 0.027,
+        "dy_mm": -0.01,
+        "offset_mm": 0.029,
+        "tol_mm": 1.5
+       },
+       "RFB2": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.852,
+        "dx_mm": 0.017,
+        "dy_mm": -0.068,
+        "offset_mm": 0.07,
+        "tol_mm": 1.5
+       },
+       "RFB1": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.886,
+        "dx_mm": -0.042,
+        "dy_mm": -0.077,
+        "offset_mm": 0.087,
+        "tol_mm": 1.5
+       },
+       "R6": {
+        "status": "OK",
+        "detected_class": "resistor",
+        "conf": 0.841,
+        "dx_mm": -0.102,
+        "dy_mm": -0.123,
+        "offset_mm": 0.159,
+        "tol_mm": 1.5
+       },
+       "D7": {
+        "status": "OK",
+        "detected_class": "diode",
+        "conf": 0.947,
+        "dx_mm": -0.01,
+        "dy_mm": -0.065,
+        "offset_mm": 0.065,
+        "tol_mm": 1.5
+       }
+      },
+      "extras": [],
+      "rotation": 270,
+      "status": "ok",
+      "id": "bottom identified by rsense_label 0.97, jmp02_label 0.96",
+      "id_method": "markers",
+      "camera": "upper"
+     }
+    },
+    "notes": [
+     "Board inserted flipped (back side up) - sides identified from the markings and inspected normally."
+    ],
+    "seconds": 0.43,
+    "correct": true,
+    "why": "",
+    "outcome": "correct"
    }
   },
   "consistent_main_vs_test": true

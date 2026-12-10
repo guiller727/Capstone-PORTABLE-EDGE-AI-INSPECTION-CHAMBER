@@ -706,16 +706,9 @@
   "front": [],
   "back": [
    [
-    "move",
+    "swap",
     "R3",
-    -5.1,
-    0.0
-   ],
-   [
-    "move",
-    "R4",
-    5.1,
-    0.0
+    "R4"
    ]
   ],
   "expect": {
@@ -734,9 +727,9 @@
   "synthetic": true,
   "files": {
    "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
-   "back": "7b97d8488aa8d64486e8089e495fa183d56bb6412393db653cb442fc0eeed5be",
+   "back": "14d21865381a9c1056b5dac301967cbb4aa5ec5c4918655db85bd3a164006a4e",
    "upper": "88a13072e8b01cf5ce2844767cbff63f4fbaedb4004b95ee1f4c37473dbc11af",
-   "lower": "44cc3ae0887d2a04eb8d726b734a96c1ad3499317dbf16a2fbf8a5a04b2bbc87"
+   "lower": "c858f594379a15efddb360364d266ebdf0559122e22314c7beaeb28e4a90d89f"
   }
  },
  {
@@ -1651,7 +1644,7 @@
   "files": {
    "front": "7f5012dad245ed13dab569f14932555811b41182084fc7123b1354097cde43e7",
    "back": "a2bbaa6d82386461a6b010bf9a72551320ab6c677ab651783d88f203cf555d09",
-   "upper": "08f3fa27567bc7d242b18ceac870c1a7141f13fc2626531b67f421ef1b0aa021",
+   "upper": "4b624435008ddc7bd162fc1452719a679a34d76f8180c6713959a8eeb1359470",
    "lower": "2bb8fc7bbf1a46805cc576393049160499a09fb540a3b04ab292070bfea11438"
   }
  },
@@ -1684,7 +1677,7 @@
    "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
    "back": "266f24387c78801139d8ea13f2f191522d5c9c0862fd62472f1be204ff4d195d",
    "upper": "9407ac12a8bd88ab708459f40e490f412ccc0c2c21382d0ed9393019ee0862db",
-   "lower": "aa887b7afcd2b65f14e2f65b669dfc86a19e8ad2a4aae190bd8d48625221e07a"
+   "lower": "b2e4594be26aecbfcbd238d0d9d2f801404a6073abf5fcc249faf180a5e075a8"
   }
  },
  {
@@ -1716,7 +1709,7 @@
    "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
    "back": "2b0d1c7358e0fa0e286816a98a6cd3845bfd515c7e7e57eb3957717f30bf2b86",
    "upper": "cf0ae0912e7ed3664ffd20b06977915997f34889a4dd8d00a0a659bbba878c74",
-   "lower": "319dd67e8d31fa453bac263988b3e4256c720442dbad32961f15a7d0f2e3d386"
+   "lower": "4704163c1ffed4a93ec99f641497512397093f3c127be36438ff327053806047"
   }
  },
  {
@@ -1903,6 +1896,122 @@
    "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
    "upper": "21db71e66b2069cb679d2d5375d8d75548af03a76dcede0a33f013bc5144775d",
    "lower": "aceb47a1c8e959f9516300a00494cc2d2e11b1d19345f7bcaa74d8358873b15f"
+  }
+ },
+ {
+  "id": "A06",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 90 deg",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   90,
+   90
+  ],
+  "flipped": true,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "640a61895fcbf5d5d2ca037f54703a74ecd0e1ce653dc46bd3d008a07ebc941b",
+   "lower": "da2043a894328e9e06a547f48a3f063c3c3ccf5821128039120024553655a4c4"
+  }
+ },
+ {
+  "id": "A07",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 180 deg",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   180,
+   180
+  ],
+  "flipped": true,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "39c483041c31fd2fa570fb81bd8b9813fbea0ee53ad5c3c0d95562e4857e0ff1",
+   "lower": "35901b67d22115836d50989bcfd66a7db7c1d285c0c515c00b3e34d5a2ecff38"
+  }
+ },
+ {
+  "id": "A08",
+  "category": "A good",
+  "title": "Good board flipped AND rotated 270 deg",
+  "front": [],
+  "back": [],
+  "expect": {
+   "verdict": "PASS"
+  },
+  "requirement": null,
+  "orient": [
+   270,
+   270
+  ],
+  "flipped": true,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "5bf32ec612f2fa8bc6bb0ab24c8face9727796c23f52213d336f36d1bfc2dcd5",
+   "upper": "1ddb470e391f62825ba2c4c008845697524e53593568162c088e318201c06239",
+   "lower": "321babf2ff3269e09e19dd8141587d34330db7ad3ad25e676e08c9e35ae66d5d"
+  }
+ },
+ {
+  "id": "A09",
+  "category": "A good",
+  "title": "Missing R1 on a board flipped and rotated 90 deg (back faces the upper camera)",
+  "front": [],
+  "back": [
+   [
+    "remove",
+    "R1"
+   ]
+  ],
+  "expect": {
+   "verdict": "FAIL",
+   "parts": {
+    "bottom:R1": "MISSING"
+   }
+  },
+  "requirement": null,
+  "orient": [
+   90,
+   90
+  ],
+  "flipped": true,
+  "main_drop": null,
+  "profile": "pcb_x_v5",
+  "photo_runs": false,
+  "note": "Checks that the BACK golden reference is applied to the upper camera's image after a flip.",
+  "synthetic": true,
+  "files": {
+   "front": "8273ba8cf64d1ff7f63d14e82a7240090799f2bc477e888636d321c8687ac40f",
+   "back": "a2bbaa6d82386461a6b010bf9a72551320ab6c677ab651783d88f203cf555d09",
+   "upper": "74040dbe53a43232aad52283a577880d707ce9468fb393931537c36f9dd5bf32",
+   "lower": "74e9da01f960950d3ccd6516ce6a4a3194ebc78517d5d03ec139d3a51678ce2f"
   }
  }
 ]

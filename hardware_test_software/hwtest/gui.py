@@ -51,9 +51,14 @@ class HardwareTestApp:
         threading.Thread(target=self._worker, daemon=True).start()
         self.root.after(50, self._poll)
         s = rig.slots
-        self.log(f"Camera 0 = {s[0].name} (CAM0), LED 0 = '{s[0].led}' strip | "
-                 f"Camera 1 = {s[1].name} (CAM1), LED 1 = '{s[1].led}' strip")
-        self.log(f"LED backend: {rig.leds.backend}. Output: {self.out_dir}")
+        if rig.external:
+            self.log(f"Camera 0 = {s[0].name} (CAM0) | Camera 1 = {s[1].name} (CAM1)")
+            self.log("Lighting: external USB bars (always on) - this program sends no LED commands")
+        else:
+            self.log(f"Camera 0 = {s[0].name} (CAM0), LED 0 = '{s[0].led}' strip | "
+                     f"Camera 1 = {s[1].name} (CAM1), LED 1 = '{s[1].led}' strip")
+            self.log(f"LED backend: {rig.leds.backend}")
+        self.log(f"Output: {self.out_dir}")
 
     # ------------------------------------------------------------------ layout
     def _build(self):
@@ -82,7 +87,9 @@ class HardwareTestApp:
             hdr = tk.Frame(left, bg=BG)
             hdr.pack(fill="x")
             tk.Label(hdr, text=f"Camera {i}", fg="white", bg=BG, font=F_SIDE).pack(side="left")
-            tk.Label(hdr, text=f"{s.name} camera (CAM{i}) - lit by LED {i} ('{s.led}' strip)",
+            how = (f"LED Bar {i} side (external, always on)" if self.rig.external
+                   else f"lit by LED {i} ('{s.led}' strip)")
+            tk.Label(hdr, text=f"{s.name} camera (CAM{i}) - {how}",
                      fg="#b0bec5", bg=BG, font=F_SMALL, anchor="w", width=1).pack(
                 side="left", padx=6, fill="x", expand=True)
             lab = tk.Label(left, bg=PANEL, text="no image yet", fg="#90a4ae", font=F_SMALL)
@@ -99,28 +106,49 @@ class HardwareTestApp:
             b.pack(side="left", expand=True, fill="x")
             return b
 
+        out = self.out_dir
         f = row()
-        btn(f, "Camera 0", lambda: self.start_test(P.camera_test, self.rig, 0, on_frame=self.frame))
-        btn(f, "Camera 1", lambda: self.start_test(P.camera_test, self.rig, 1, on_frame=self.frame))
-        btn(f, "Both cameras", lambda: self.start_test(P.both_cameras_test, self.rig))
-        for i in (0, 1):
+        btn(f, "Camera 0", lambda: self.start_test(P.camera_test, self.rig, 0, on_frame=self.frame, out_dir=out))
+        btn(f, "Camera 1", lambda: self.start_test(P.camera_test, self.rig, 1, on_frame=self.frame, out_dir=out))
+        btn(f, "Both cameras", lambda: self.start_test(P.both_cameras_test, self.rig, out_dir=out))
+        if self.rig.external:
+            # CURRENT: USB light bars on their own charger - nothing to switch, no LED controls
+            tk.Label(right, text="Lighting: external USB light bars, always ON (backend dummy). "
+                                 "Not switched by this program - check them by eye.",
+                     fg="#ffd54f", bg=BG, font=F_SMALL, justify="left", anchor="w",
+                     wraplength=theme.RIGHT_W - 10).pack(fill="x", pady=1)
             f = row()
-            btn(f, f"LED {i} ON", lambda i=i: self.led(i, True))
-            btn(f, f"LED {i} OFF", lambda i=i: self.led(i, False))
-            btn(f, f"LED {i} test", lambda i=i: self.start_test(P.led_test, self.rig, i, hold_s=self.hold.get(),
-                                                                confirm=self.ask))
-        self.seq_btn = tk.Button(right, text="FULL SEQUENCE", font=F_START, bg="#1565c0", fg="white",
-                                 activebackground="#0d47a1", height=1,
-                                 command=lambda: self.start_test(P.sequence_test, self.rig,
-                                                                 settle_s=self.settle.get(), on_step=self.status_msg))
+            btn(f, "Lighting checklist...", self.checklist)
+            self.preview_btn = btn(f, "Preview: off", self.toggle_preview)
+            self.seq_btn = tk.Button(right, text="COMBINED CAPTURE", font=F_START, bg="#1565c0", fg="white",
+                                     activebackground="#0d47a1", height=1,
+                                     command=lambda: self.start_test(P.combined_capture_test, self.rig,
+                                                                     settle_s=self.settle.get(),
+                                                                     on_step=self.status_msg, out_dir=out))
+        else:
+            # inactive alternative: switched WS2812B / MOSFET LEDs
+            for i in (0, 1):
+                f = row()
+                btn(f, f"LED {i} ON", lambda i=i: self.led(i, True))
+                btn(f, f"LED {i} OFF", lambda i=i: self.led(i, False))
+                btn(f, f"LED {i} test", lambda i=i: self.start_test(P.led_test, self.rig, i,
+                                                                    hold_s=self.hold.get(), confirm=self.ask))
+            self.seq_btn = tk.Button(right, text="FULL SEQUENCE", font=F_START, bg="#1565c0", fg="white",
+                                     activebackground="#0d47a1", height=1,
+                                     command=lambda: self.start_test(P.sequence_test, self.rig,
+                                                                     settle_s=self.settle.get(),
+                                                                     on_step=self.status_msg))
         self.seq_btn.pack(fill="x", pady=theme.PAD["start"])
         f = row()
         btn(f, "Orientation test...", self.orientation)
-        self.preview_btn = btn(f, "Preview: off", self.toggle_preview)
+        if not self.rig.external:
+            self.preview_btn = btn(f, "Preview: off", self.toggle_preview)
         f = row()
         self.settle = tk.DoubleVar(value=C.LED_SETTLE_S)
         self.hold = tk.DoubleVar(value=2.0)
-        for text, var, hi in (("settle s", self.settle, 3.0), ("LED hold s", self.hold, 30.0)):
+        spins = (("settle s", self.settle, 3.0),) if self.rig.external else \
+            (("settle s", self.settle, 3.0), ("LED hold s", self.hold, 30.0))
+        for text, var, hi in spins:
             tk.Label(f, text=text, fg="white", bg=BG, font=F_SMALL).pack(side="left", padx=(4, 2))
             tk.Spinbox(f, from_=0.0, to=hi, increment=0.1, textvariable=var, width=4,
                        font=F_SMALL).pack(side="left")
@@ -129,7 +157,8 @@ class HardwareTestApp:
         self.logbox.pack(fill="both", expand=True, pady=(2, 1))
         f = row()
         btn(f, "Open output", self.open_output)
-        btn(f, "All LEDs OFF", lambda: self.led(None, False))
+        if not self.rig.external:
+            btn(f, "All LEDs OFF", lambda: self.led(None, False))
         btn(f, "Exit", self.exit)
         self.buttons = [w for w in right.winfo_children()]
 
@@ -203,6 +232,10 @@ class HardwareTestApp:
         except Exception:
             messagebox.showinfo("Output", path, parent=self.root)
 
+    def checklist(self):
+        if not self.busy:
+            ChecklistDialog(self)
+
     def orientation(self):
         if self.busy:
             return
@@ -227,7 +260,8 @@ class HardwareTestApp:
                     self.ui.put(("log", job[1]()))
                 elif job[0] == "preview":
                     idx = job[1]
-                    self.rig.leds.on(self.rig.slots[idx].led, f"preview Camera {idx}")
+                    if not self.rig.external:
+                        self.rig.leds.on(self.rig.slots[idx].led, f"preview Camera {idx}")
                     while self.preview_on == idx:
                         self.frame(idx, self.rig.open(idx).capture(fresh=False))
                         time.sleep(1.0 / max(1, C.PREVIEW_FPS))
@@ -286,6 +320,49 @@ class HardwareTestApp:
         self.root.mainloop()
 
 
+class ChecklistDialog:
+    """Manual lighting checklist (external USB light bars). Each item: Yes / No / Not checked."""
+
+    def __init__(self, app):
+        self.app = app
+        self.top = tk.Toplevel(app.root, bg=BG)
+        self.top.title("Lighting checklist")
+        self.top.transient(app.root)
+        W, H = theme.SCREEN
+        self.top.geometry(f"{min(780, W - 10)}x{min(380, H - 20)}+5+10")
+        self.vars = {}
+        for key, text in P.CHECKLIST:
+            f = tk.Frame(self.top, bg=BG)
+            f.pack(fill="x", padx=6, pady=1)
+            if key == "software":
+                ok = app.rig.external
+                tk.Label(f, text=("OK  " if ok else "NO  ") + text + " (checked automatically)",
+                         fg="#a5d6a7" if ok else "#ef9a9a", bg=BG, font=F_SMALL, anchor="w",
+                         justify="left", wraplength=min(760, W - 30)).pack(fill="x")
+                continue
+            v = tk.StringVar(value="?")
+            self.vars[key] = v
+            for val, lab in (("y", "Yes"), ("n", "No"), ("?", "Not checked")):
+                tk.Radiobutton(f, text=lab, variable=v, value=val, bg=BG, fg="white", selectcolor=PANEL,
+                               font=F_SMALL, activebackground=BG).pack(side="right")
+            tk.Label(f, text=text, fg="white", bg=BG, font=F_SMALL, anchor="w", justify="left",
+                     wraplength=min(500, W - 280)).pack(side="left", fill="x", expand=True)
+        b = tk.Frame(self.top, bg=BG)
+        b.pack(fill="x", padx=6, pady=6)
+        tk.Button(b, text="Save checklist", font=F_BAR_BOLD, bg="#1565c0", fg="white",
+                  command=self.finish).pack(side="left", expand=True, fill="x")
+        tk.Button(b, text="Cancel", command=self.top.destroy).pack(side="left", expand=True, fill="x")
+
+    def finish(self):
+        texts = {text: key for key, text in P.CHECKLIST}
+        conv = {"y": True, "n": False, "?": None}
+        res = P.lighting_checklist(self.app.rig, lambda text: conv[self.vars[texts[text]].get()])
+        res.data["mode"] = "SIMULATION" if self.app.simulate else "HARDWARE"
+        P.save(res, self.app.out_dir)
+        self.app.ui.put(("result", res))
+        self.top.destroy()
+
+
 class OrientationDialog:
     """Guides the operator through 8 placements: FRONT up and BACK up (physically
     flipped), each at 0/90/180/270 deg (rotated in the tray). Each placement runs the
@@ -338,7 +415,10 @@ class OrientationDialog:
             app.rig.scene.face_up, app.rig.scene.angle = p["face_up"], p["angle"]
 
         def job():
-            seq = P.sequence_test(app.rig, settle_s=settle)
+            if app.rig.external:
+                seq = P.combined_capture_test(app.rig, settle_s=settle, out_dir=app.out_dir)
+            else:
+                seq = P.sequence_test(app.rig, settle_s=settle)
             if self.analyzer is None:
                 self.analyzer = P.Analyzer()
             if self.analyzer.problems:
@@ -362,7 +442,7 @@ class OrientationDialog:
         self.cap.configure(state="normal")
         if seq is not None:
             for i in (0, 1):
-                if f"camera{i}" in seq.images:
+                if seq.images.get(f"camera{i}") is not None:
                     self.app._show(i, seq.images[f"camera{i}"])
         self.records.append(rec)
         cams = "; ".join(f"{k}: {v['side']} rot {v['rotation_deg']} ({v['status']})"

@@ -53,3 +53,7 @@
 | H06 | Front identification markers hidden (orientation uncertain) | REVIEW | **PASS** | **PASS** | **PASS** | ❌ false PASS | yes |
 | H07 | Incomplete inspection: lower camera returns no image | REVIEW | – | **REVIEW** (S2: side not captured) | **REVIEW** (S2: capture unusable) | ✅ correct | yes |
 | H08 | Unsupported classes: good board with the V3 public-data profile | REVIEW | **FAIL** (F1 NOT_CHECKED, L2 NOT_CHECKED, C2 NOT_CHECKED…) | **FAIL** (F1 NOT_CHECKED, L2 NOT_CHECKED, C2 NOT_CHECKED…) | **FAIL** (F1 NOT_CHECKED, L2 NOT_CHECKED, C2 NOT_CHECKED…) | ❌ false FAIL | yes |
+| A06 | Good board flipped AND rotated 90 deg | PASS | – | **PASS** | **PASS** | ✅ correct | yes |
+| A07 | Good board flipped AND rotated 180 deg | PASS | – | **PASS** | **PASS** | ✅ correct | yes |
+| A08 | Good board flipped AND rotated 270 deg | PASS | – | **PASS** | **PASS** | ✅ correct | yes |
+| A09 | Missing R1 on a board flipped and rotated 90 deg (back faces the upper camera) | FAIL | – | **FAIL** (R1 MISSING) | **FAIL** (R1 MISSING) | ✅ correct | yes |
