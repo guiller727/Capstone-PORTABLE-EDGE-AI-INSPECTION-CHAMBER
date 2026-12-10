@@ -15,14 +15,14 @@ import argparse
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-V3 = HERE.parent.parent / "v4_work" / "weights" / "v4_pcbx_yolo26n.pt"   # V5 starts from the V4 model
+V3 = HERE.parent / "checkpoints" / "v4" / "v4_pcbx_yolo26n.pt"   # V5 starts from the V4 model
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
     ap.add_argument("--name", required=True)
-    ap.add_argument("--project", default=str(HERE.parent.parent / "v5_work" / "runs"))
+    ap.add_argument("--project", default=str(HERE.parent / "runs" / "v5"))
     ap.add_argument("--model", default=str(V3))
     ap.add_argument("--epochs", type=int, default=25)
     ap.add_argument("--imgsz", type=int, default=640)

@@ -1,20 +1,49 @@
+# ---- Python / tools
 __pycache__/
+*.py[cod]
 .pytest_cache/
-*.pyc
+.ipynb_checkpoints/
 .venv/
-pcbx_inspection/logs/*
-!pcbx_inspection/logs/.gitkeep
-pcbx_inspection/test_output/
-pcbx_inspection/dataset_capture/
-pcbx_inspection/sim_images/
-pcbx_inspection/constraints.txt
-pcbx_inspection/deploy/pcbx.local.desktop
+venv/
+env/
+pcbx-venv/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Main Software: per-machine and generated files (never commit)
+main_software/logs/*
+!main_software/logs/.gitkeep
+# GUI settings of one machine
+main_software/config/settings.json
+# written by install_pi.sh
+main_software/constraints.txt
+main_software/deploy/pcbx.local.desktop
+# local simulation input
+main_software/sim_images/
+# raw chamber captures (share via Drive, see docs/training_guide.md)
+main_software/dataset_capture/
+main_software/test_output/
+# golden-reference backups made by the Settings window
+main_software/models/*/backups/
+main_software/references/calibration/*.json # per-chamber lens calibration (re-measure per Pi)
+
+# ---- Hardware Test Software output
+hardware_test_software/output/
+
+# ---- Training: datasets, runs and exports are rebuilt from scripts
 training/datasets/
 training/runs/
 training/weights_out/
 training/export_out/
 training/*.zip
-*.pt
-!pcbx_inspection/models/**/best.pt
-pcbx_inspection/models/*/backups/
-pcbx_inspection/config/settings.json
+
+# ---- Secrets / credentials (none are needed by this project)
+.env
+*.pem
+*.key
+credentials*.json
+secrets*.json
+dummy_dataset/scenarios/generated/

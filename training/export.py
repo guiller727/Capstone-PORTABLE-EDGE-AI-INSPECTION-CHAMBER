@@ -11,11 +11,11 @@ Output: export_out/<side>_best_ncnn_model/
 
 V2 - install straight into a PCB profile (recommended):
   python export.py --side top --weights weights_out/top_yolov8n_best.pt \
-         --profile-dir ../pcbx_inspection/models/pcb_x
+         --profile-dir ../main_software/models/pcb_x
   -> models/pcb_x/top/best.pt + models/pcb_x/top/best_ncnn_model/, and
      metadata.json (imgsz, training info) updated. Class names are checked
      against metadata.json (use --update-classes only if you changed classes
-     on purpose). Then copy the pcbx_inspection/models/pcb_x folder to the Pi
+     on purpose). Then copy the main_software/models/pcb_x folder to the Pi
      and run tools/check_profile.py there.
 
 NCNN files (.param/.bin) are platform-independent, so exporting on Colab or
@@ -82,7 +82,7 @@ def main():
         install(args, target, imgsz, train_imgsz)
     else:
         shape = tuple(imgsz) if isinstance(imgsz, list) else (imgsz, imgsz)
-        print(f"\nNext: copy {target.name} to pcbx_inspection/models/<profile>/{args.side}/"
+        print(f"\nNext: copy {target.name} to main_software/models/<profile>/{args.side}/"
               f"best_ncnn_model and set imgsz {list(shape)} in metadata.json "
               "(or re-run with --profile-dir to do it automatically).")
 

@@ -1,0 +1,6 @@
+# Which requirements file to install:
+#   Raspberry Pi 5 (Main Software, Hardware Test Software): run main_software/install_pi.sh
+#        (it installs apt packages and then main_software/requirements.txt)
+#   Laptop / PC (Test Software, tests, development): this file
+#   Training (GPU / Colab): training/requirements.txt
+-r test_software/requirements_pc.txt

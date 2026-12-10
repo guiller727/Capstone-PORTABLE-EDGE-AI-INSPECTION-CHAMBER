@@ -3,7 +3,7 @@
 # (pick your OS + CUDA version; CPU-only if you have no NVIDIA GPU), then:
 #     pip install -r requirements.txt
 #
-# Same ultralytics version as on the Raspberry Pi (pcbx_inspection/requirements.txt).
+# Same ultralytics version as on the Raspberry Pi (main_software/requirements.txt).
 ultralytics==8.4.218
 pyyaml
 ncnn          # needed by the NCNN export
